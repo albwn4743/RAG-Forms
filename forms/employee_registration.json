@@ -1,0 +1,26 @@
+{
+  "form_id": "employee_registration",
+  "name": "Employee Registration",
+  "type": "hr",
+  "description": "Employee onboarding form",
+  "sections": [
+    {
+      "name": "Personal Details",
+      "fields": [
+        "Employee Name",
+        "Email",
+        "Phone",
+        "Date Of Birth"
+      ]
+    },
+    {
+      "name": "Employment Details",
+      "fields": [
+        "Department",
+        "Manager",
+        "Date Of Joining"
+      ]
+    }
+  ],
+  "tags": ["employee", "hr", "onboarding"]
+}

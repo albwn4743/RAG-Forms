@@ -1,0 +1,18 @@
+{
+  "form_id": "customer_satisfaction_survey",
+  "name": "Customer Satisfaction Survey",
+  "type": "survey",
+  "description": "Measure customer satisfaction",
+  "sections": [
+    {
+      "name": "Survey",
+      "fields": [
+        "Customer Name",
+        "Service Rating",
+        "Recommend Us",
+        "Comments"
+      ]
+    }
+  ],
+  "tags": ["survey", "customer", "rating"]
+}

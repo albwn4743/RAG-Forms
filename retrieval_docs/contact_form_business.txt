@@ -1,0 +1,16 @@
+Form Name: Business Contact Form
+Type: contact
+Description:
+Business enquiry form
+Sections:
+Business Details
+Fields:
+Name
+Email
+Company
+Budget
+Requirements
+Tags:
+business
+contact
+sales

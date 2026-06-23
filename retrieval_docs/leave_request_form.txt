@@ -1,0 +1,16 @@
+Form Name: Leave Request Form
+Type: hr
+Description:
+Employee leave application
+Sections:
+Leave Details
+Fields:
+Employee Name
+Leave Type
+Start Date
+End Date
+Reason
+Tags:
+leave
+hr
+employee

@@ -1,0 +1,19 @@
+{
+  "form_id": "product_feedback_form",
+  "name": "Product Feedback Form",
+  "type": "feedback",
+  "description": "Product review and feedback",
+  "sections": [
+    {
+      "name": "Product Feedback",
+      "fields": [
+        "Product Name",
+        "Rating",
+        "Pros",
+        "Cons",
+        "Comments"
+      ]
+    }
+  ],
+  "tags": ["product", "feedback", "review"]
+}

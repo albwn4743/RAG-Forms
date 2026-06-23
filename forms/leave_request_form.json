@@ -1,0 +1,19 @@
+{
+  "form_id": "leave_request_form",
+  "name": "Leave Request Form",
+  "type": "hr",
+  "description": "Employee leave application",
+  "sections": [
+    {
+      "name": "Leave Details",
+      "fields": [
+        "Employee Name",
+        "Leave Type",
+        "Start Date",
+        "End Date",
+        "Reason"
+      ]
+    }
+  ],
+  "tags": ["leave", "hr", "employee"]
+}

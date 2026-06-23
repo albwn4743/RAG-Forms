@@ -1,0 +1,15 @@
+Form Name: Basic Contact Form
+Type: contact
+Description:
+Simple contact form for customer enquiries
+Sections:
+Contact Information
+Fields:
+Name
+Email
+Phone
+Message
+Tags:
+contact
+customer
+support

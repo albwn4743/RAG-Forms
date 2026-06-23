@@ -1,0 +1,15 @@
+Form Name: Customer Satisfaction Survey
+Type: survey
+Description:
+Measure customer satisfaction
+Sections:
+Survey
+Fields:
+Customer Name
+Service Rating
+Recommend Us
+Comments
+Tags:
+survey
+customer
+rating

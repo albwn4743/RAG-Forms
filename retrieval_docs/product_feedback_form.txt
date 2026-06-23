@@ -1,0 +1,16 @@
+Form Name: Product Feedback Form
+Type: feedback
+Description:
+Product review and feedback
+Sections:
+Product Feedback
+Fields:
+Product Name
+Rating
+Pros
+Cons
+Comments
+Tags:
+product
+feedback
+review

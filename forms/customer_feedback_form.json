@@ -1,0 +1,18 @@
+{
+  "form_id": "customer_feedback_form",
+  "name": "Customer Feedback Form",
+  "type": "feedback",
+  "description": "Collect customer feedback",
+  "sections": [
+    {
+      "name": "Feedback",
+      "fields": [
+        "Customer Name",
+        "Rating",
+        "Feedback",
+        "Suggestions"
+      ]
+    }
+  ],
+  "tags": ["feedback", "survey", "customer"]
+}

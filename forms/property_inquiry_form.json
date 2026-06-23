@@ -1,0 +1,21 @@
+{
+  "form_id": "property_inquiry_form",
+  "name": "Property Inquiry Form",
+  "type": "real_estate",
+  "description": "Real estate property enquiry form",
+  "sections": [
+    {
+      "name": "Property Requirements",
+      "fields": [
+        "Name",
+        "Email",
+        "Phone",
+        "Budget",
+        "Preferred Location",
+        "Property Type",
+        "Message"
+      ]
+    }
+  ],
+  "tags": ["real-estate", "property", "contact"]
+}

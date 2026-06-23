@@ -1,0 +1,18 @@
+{
+  "form_id": "purchase_request_form",
+  "name": "Purchase Request Form",
+  "type": "procurement",
+  "description": "Request purchase approval",
+  "sections": [
+    {
+      "name": "Purchase Details",
+      "fields": [
+        "Item Name",
+        "Quantity",
+        "Estimated Cost",
+        "Justification"
+      ]
+    }
+  ],
+  "tags": ["purchase", "approval", "procurement"]
+}
