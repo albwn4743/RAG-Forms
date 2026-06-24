@@ -1,11 +1,15 @@
 from rag.weaviate_client import client
 
+collection_name = "FormTemplate"
+
 try:
-    client.collections.create(
-        name="FormTemplate"
-    )
-    print("Collection Created")
-except Exception as e:
-    print(e)
+    existing = client.collections.list_all()
+    if collection_name not in existing:
+        client.collections.create(
+            name=collection_name
+        )
+        print(f"{collection_name} collection created")
+    else:
+        print(f"{collection_name} collection already exists")
 finally:
     client.close()
