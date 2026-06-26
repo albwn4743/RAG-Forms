@@ -1,34 +1,37 @@
 import json
 from pathlib import Path
-from rag.weaviate_client import client
-from rag.embedding import embed_text
-from rag.form_text_builder import (
-    build_retrieval_text
-)
 
+from rag.form_analyzer import analyze_form
+from rag.retrieval_builder import build_retrieval_text
+from rag.embedding import embed_text
+from rag.weaviate_client import client
 
 collection = client.collections.get("FormTemplate")
-forms_dir = Path("forms")
-for form_file in forms_dir.glob("*.json"):
-    with open(form_file,"r",encoding="utf-8") as f:
+forms_folder = Path("Genie_forms")
+for file in forms_folder.glob("*.json"):
+    form_id = file.stem
+    print(f"Processing {form_id}")
+    with open(file,"r",encoding="utf-8") as f:
         form = json.load(f)
-
-
-    retrieval_text = (build_retrieval_text(form))
+    features = analyze_form(form)
+    retrieval_text = build_retrieval_text(form_id,features)
     vector = embed_text(retrieval_text)
+
     collection.data.insert(
         properties={
-            "form_id":form["form_id"],
-            "name":form["name"],
-            "type":form["type"],
-            "description":form["description"],
-            "retrieval_text":retrieval_text,
-            "json_path": f"forms/{form['form_id']}.json"
+            "form_id": form_id,
+            "retrieval_text": retrieval_text,
+            "control_count": len(
+                features["control_types"]
+            ),
+            "workflow_count": len(
+                features["workflow_names"]
+            ),
+            "trigger_count": len(
+                features["trigger_names"]
+            )
         },
         vector=vector
     )
-    print(
-        f"Indexed: {form['name']}"
-    )
-
+    print(f"Indexed {form_id}")
 client.close()

@@ -1,0 +1,1623 @@
+{
+  "clientWorkflows": [],
+  "serverWorkflows": [
+    {
+      "items": [
+        {
+          "$type": "Genie.Forms.PrimeControls.Activities.MessageBoxActivity, Genie.Forms.PrimeControls",
+          "label": "Show Message: Thank you! Your message has been submitt...",
+          "id": "MessageBoxActivity",
+          "disable": false,
+          "continuousOnError": false,
+          "Message": {
+            "$type": "gw.se.const",
+            "Kind": 50,
+            "Value": "\"Thank you! Your message has been submitted successfully. We\\u0027ll get back to you soon.\""
+          }
+        }
+      ],
+      "name": "SubmissionSuccessWorkflow",
+      "variables": [],
+      "id": "9d4da262-1ef5-9e70-2cd5-b61e9b4da60c"
+    }
+  ],
+  "controls": [
+    {
+      "id": "Mjc2OTYxNzM1NA",
+      "name": "MainFormForm",
+      "type": "Form",
+      "properties": {
+        "spacing": {
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 32
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 32
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "background": {
+          "color": "#F1F5F9"
+        }
+      },
+      "templateId": "Form1"
+    },
+    {
+      "id": "MTUwNDMxNzU1MA",
+      "name": "PageWrap",
+      "type": "StackPanel",
+      "templateId": "StackPanel1",
+      "properties": {
+        "visible": "Visible",
+        "contentPlacement": {
+          "direction": "row",
+          "flexWrap": "nowrap",
+          "horizontal": "center",
+          "vertical": "start"
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          }
+        }
+      },
+      "parentId": "Mjc2OTYxNzM1NA",
+      "parentProperties": {
+        "order": 1
+      }
+    },
+    {
+      "id": "MjIyMzI5MDUwMg",
+      "name": "Card",
+      "type": "Grid",
+      "templateId": "Grid1",
+      "properties": {
+        "columns": [
+          {
+            "id": 1,
+            "width": {
+              "unit": "FR",
+              "size": 1
+            }
+          }
+        ],
+        "rows": [
+          {
+            "id": 1,
+            "height": {
+              "unit": "AUTO"
+            }
+          },
+          {
+            "id": 2,
+            "height": {
+              "unit": "AUTO"
+            }
+          },
+          {
+            "id": 3,
+            "height": {
+              "unit": "AUTO"
+            }
+          },
+          {
+            "id": 4,
+            "height": {
+              "unit": "AUTO"
+            }
+          },
+          {
+            "id": 5,
+            "height": {
+              "unit": "AUTO"
+            }
+          },
+          {
+            "id": 6,
+            "height": {
+              "unit": "AUTO"
+            }
+          },
+          {
+            "id": 7,
+            "height": {
+              "unit": "AUTO"
+            }
+          },
+          {
+            "id": 8,
+            "height": {
+              "unit": "AUTO"
+            }
+          },
+          {
+            "id": 9,
+            "height": {
+              "unit": "AUTO"
+            }
+          },
+          {
+            "id": 10,
+            "height": {
+              "unit": "AUTO"
+            }
+          },
+          {
+            "id": 11,
+            "height": {
+              "unit": "AUTO"
+            }
+          },
+          {
+            "id": 12,
+            "height": {
+              "unit": "AUTO"
+            }
+          },
+          {
+            "id": 13,
+            "height": {
+              "unit": "AUTO"
+            }
+          },
+          {
+            "id": 14,
+            "height": {
+              "unit": "AUTO"
+            }
+          }
+        ],
+        "spacing": {
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 32
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 32
+            },
+            "left": {
+              "unit": "PX",
+              "size": 32
+            },
+            "right": {
+              "unit": "PX",
+              "size": 32
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "background": {
+          "color": "#FFFFFF"
+        },
+        "size": {
+          "maxWidth": {
+            "unit": "PX",
+            "size": 520
+          }
+        },
+        "boxShadow": [
+          {
+            "offsetX": {
+              "unit": "PX",
+              "size": 0
+            },
+            "offsetY": {
+              "unit": "PX",
+              "size": 20
+            },
+            "blurRadius": {
+              "unit": "PX",
+              "size": 50
+            },
+            "spreadRadius": {
+              "unit": "PX",
+              "size": 0
+            },
+            "color": "#0F172A1A",
+            "inset": false
+          }
+        ],
+        "breakpoints": {
+          "tablet": {
+            "rows": [
+              {
+                "id": 1,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 2,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 3,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 4,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 5,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 6,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 7,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 8,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 9,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 10,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 11,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 12,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 13,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 14,
+                "height": {
+                  "unit": "AUTO"
+                }
+              }
+            ],
+            "columns": [
+              {
+                "id": 1,
+                "width": {
+                  "unit": "FR",
+                  "size": 1
+                }
+              }
+            ]
+          },
+          "landscape_mobile": {
+            "rows": [
+              {
+                "id": 1,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 2,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 3,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 4,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 5,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 6,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 7,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 8,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 9,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 10,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 11,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 12,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 13,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 14,
+                "height": {
+                  "unit": "AUTO"
+                }
+              }
+            ],
+            "columns": [
+              {
+                "id": 1,
+                "width": {
+                  "unit": "FR",
+                  "size": 1
+                }
+              }
+            ]
+          },
+          "mobile": {
+            "rows": [
+              {
+                "id": 1,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 2,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 3,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 4,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 5,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 6,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 7,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 8,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 9,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 10,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 11,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 12,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 13,
+                "height": {
+                  "unit": "AUTO"
+                }
+              },
+              {
+                "id": 14,
+                "height": {
+                  "unit": "AUTO"
+                }
+              }
+            ],
+            "columns": [
+              {
+                "id": 1,
+                "width": {
+                  "unit": "FR",
+                  "size": 1
+                }
+              }
+            ]
+          }
+        }
+      },
+      "parentId": "MTUwNDMxNzU1MA",
+      "parentProperties": {
+        "row": 1,
+        "column": 1
+      }
+    },
+    {
+      "id": "ODIxMjkyMjcw",
+      "name": "ContactTitle",
+      "type": "Header",
+      "templateId": "Header1",
+      "properties": {
+        "text": "Contact Us",
+        "editable": false,
+        "visible": "Visible",
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 24
+          },
+          "weight": 700,
+          "color": "#0F172A",
+          "align": "center"
+        },
+        "heading": 2,
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 24
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ]
+      },
+      "parentId": "MjIyMzI5MDUwMg",
+      "parentProperties": {
+        "row": 1,
+        "column": 1
+      }
+    },
+    {
+      "id": "MzY1MzM2ODM2Mw",
+      "name": "NameLabel",
+      "type": "Label",
+      "templateId": "Label1",
+      "properties": {
+        "visible": "Visible",
+        "text": "Name",
+        "editable": false,
+        "required": true,
+        "sections": {
+          "requiredCharacter": {
+            "character": "*"
+          }
+        },
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 6
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 13
+          },
+          "weight": 600,
+          "color": "#64748B"
+        }
+      },
+      "parentId": "MjIyMzI5MDUwMg",
+      "parentProperties": {
+        "row": 2,
+        "column": 1
+      }
+    },
+    {
+      "id": "Mzg5MDQ0OTU3Nw",
+      "name": "NameValidationPlaceholder",
+      "type": "ValidationPlaceholder",
+      "templateId": "ValidationPlaceholder1",
+      "properties": {
+        "visible": "Visible",
+        "displayBehavior": 0,
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 8
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 12
+          },
+          "color": "#EF4444"
+        }
+      },
+      "parentId": "MjIyMzI5MDUwMg",
+      "parentProperties": {
+        "row": 4,
+        "column": 1
+      }
+    },
+    {
+      "id": "MzIwMjc0MzIwNQ",
+      "name": "EmailLabel",
+      "type": "Label",
+      "templateId": "Label1",
+      "properties": {
+        "visible": "Visible",
+        "text": "Email",
+        "editable": false,
+        "required": true,
+        "sections": {
+          "requiredCharacter": {
+            "character": "*"
+          }
+        },
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 6
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 13
+          },
+          "weight": 600,
+          "color": "#64748B"
+        }
+      },
+      "parentId": "MjIyMzI5MDUwMg",
+      "parentProperties": {
+        "row": 5,
+        "column": 1
+      }
+    },
+    {
+      "id": "OTU0MDQ2MzI0",
+      "name": "EmailValidationPlaceholder",
+      "type": "ValidationPlaceholder",
+      "templateId": "ValidationPlaceholder1",
+      "properties": {
+        "visible": "Visible",
+        "displayBehavior": 0,
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 8
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 12
+          },
+          "color": "#EF4444"
+        }
+      },
+      "parentId": "MjIyMzI5MDUwMg",
+      "parentProperties": {
+        "row": 7,
+        "column": 1
+      }
+    },
+    {
+      "id": "MjU3OTcyMzAyMA",
+      "name": "PhoneLabel",
+      "type": "Label",
+      "templateId": "Label1",
+      "properties": {
+        "visible": "Visible",
+        "text": "Phone",
+        "editable": false,
+        "required": true,
+        "sections": {
+          "requiredCharacter": {
+            "character": "*"
+          }
+        },
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 6
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 13
+          },
+          "weight": 600,
+          "color": "#64748B"
+        }
+      },
+      "parentId": "MjIyMzI5MDUwMg",
+      "parentProperties": {
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "id": "MTAxNjQzOTQzMA",
+      "name": "PhoneValidationPlaceholder",
+      "type": "ValidationPlaceholder",
+      "templateId": "ValidationPlaceholder1",
+      "properties": {
+        "visible": "Visible",
+        "displayBehavior": 0,
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 8
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 12
+          },
+          "color": "#EF4444"
+        }
+      },
+      "parentId": "MjIyMzI5MDUwMg",
+      "parentProperties": {
+        "row": 10,
+        "column": 1
+      }
+    },
+    {
+      "id": "MTgzNDAyMDQwNg",
+      "name": "MessageLabel",
+      "type": "Label",
+      "templateId": "Label1",
+      "properties": {
+        "visible": "Visible",
+        "text": "Message",
+        "editable": false,
+        "required": true,
+        "sections": {
+          "requiredCharacter": {
+            "character": "*"
+          }
+        },
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 6
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 13
+          },
+          "weight": 600,
+          "color": "#64748B"
+        }
+      },
+      "parentId": "MjIyMzI5MDUwMg",
+      "parentProperties": {
+        "row": 11,
+        "column": 1
+      }
+    },
+    {
+      "id": "MTg2NjgxNjIzOQ",
+      "name": "MessageValidationPlaceholder",
+      "type": "ValidationPlaceholder",
+      "templateId": "ValidationPlaceholder1",
+      "properties": {
+        "visible": "Visible",
+        "displayBehavior": 0,
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 8
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 12
+          },
+          "color": "#EF4444"
+        }
+      },
+      "parentId": "MjIyMzI5MDUwMg",
+      "parentProperties": {
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "id": "MzUzNTAwODI0MA",
+      "name": "SubmitButton",
+      "type": "Button",
+      "templateId": "Button1",
+      "properties": {
+        "text": "Send Message",
+        "visible": "Visible",
+        "interactionState": "enabled",
+        "spacing": {
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 12
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "radius": {
+              "all": {
+                "unit": "PX",
+                "size": 10
+              }
+            },
+            "style": "none",
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "background": {
+          "color": "#6366F1"
+        },
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 14
+          },
+          "weight": 700,
+          "color": "#FFFFFF"
+        },
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          }
+        },
+        "cursor": "pointer"
+      },
+      "parentId": "MjIyMzI5MDUwMg",
+      "parentProperties": {
+        "row": 14,
+        "column": 1
+      },
+      "addons": {
+        "AdataTrigger": {
+          "properties": {
+            "triggerAction": "Insert",
+            "dataGroupName": "General",
+            "dataClearValue": true
+          },
+          "id": "Njg2NDQ0Mjg0",
+          "type": "AdataTrigger"
+        }
+      }
+    },
+    {
+      "id": "MTQzNjQ3NTE5OA",
+      "name": "StackPanel1",
+      "type": "StackPanel",
+      "properties": {
+        "visible": "Visible",
+        "contentPlacement": {
+          "horizontal": "stretch",
+          "flexWrap": "nowrap",
+          "direction": "column"
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          }
+        }
+      },
+      "templateId": "StackPanel1",
+      "parentId": "MjIyMzI5MDUwMg",
+      "parentProperties": {
+        "row": 3,
+        "column": 1
+      }
+    },
+    {
+      "id": "Mjg2ODk1ODMwNQ",
+      "name": "NameInput",
+      "type": "TextBox",
+      "templateId": "TextBox1",
+      "properties": {
+        "value": "",
+        "valueType": "string",
+        "visible": "Visible",
+        "maxLength": 255,
+        "placeholder": "Enter your name",
+        "interactionState": "enabled",
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 16
+            }
+          },
+          "padding": {
+            "left": {
+              "unit": "PX",
+              "size": 12
+            },
+            "right": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "border": {
+              "all": {
+                "unit": "PX",
+                "size": 1
+              }
+            },
+            "radius": {
+              "all": {
+                "unit": "PX",
+                "size": 10
+              }
+            },
+            "color": "#E5E7EB",
+            "style": "solid",
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "background": {
+          "color": "#FFFFFF"
+        },
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 14
+          },
+          "color": "#0F172A"
+        },
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          },
+          "height": {
+            "unit": "PX",
+            "size": 40
+          }
+        }
+      },
+      "parentId": "MTQzNjQ3NTE5OA",
+      "parentProperties": {
+        "order": 1
+      },
+      "addons": {
+        "Validation": {
+          "properties": {
+            "validation": {
+              "groupName": "General",
+              "validators": [
+                {
+                  "type": "Required",
+                  "param": {
+                    "message": "Name is required."
+                  }
+                }
+              ],
+              "placeholder": {
+                "id": "Mzg5NzYwMTc5MQ"
+              }
+            },
+            "parentStackId": null
+          },
+          "id": "MzMwNDM5ODI1Nw",
+          "type": "Validation"
+        },
+        "AData": {
+          "properties": {
+            "column": {
+              "columnId": "af9888bb-43ed-4513-b2be-82bc736fb3b1",
+              "listId": "f1294937-8046-49be-a53b-65a509262b05",
+              "modulePath": "Data Library/ContactFormData"
+            }
+          },
+          "id": "MzczNjI5ODM2Ng",
+          "type": "AData"
+        }
+      }
+    },
+    {
+      "id": "Mzg5NzYwMTc5MQ",
+      "name": "ValidationPlaceholder1",
+      "type": "ValidationPlaceholder",
+      "properties": {
+        "visible": "Visible"
+      },
+      "templateId": "ValidationPlaceholder1",
+      "parentId": "MTQzNjQ3NTE5OA",
+      "parentProperties": {
+        "order": 2
+      }
+    },
+    {
+      "id": "MTkxMjcwNDUxOA",
+      "name": "StackPanel2",
+      "type": "StackPanel",
+      "properties": {
+        "visible": "Visible",
+        "contentPlacement": {
+          "horizontal": "stretch",
+          "flexWrap": "nowrap",
+          "direction": "column"
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          }
+        }
+      },
+      "templateId": "StackPanel1",
+      "parentId": "MjIyMzI5MDUwMg",
+      "parentProperties": {
+        "row": 6,
+        "column": 1
+      }
+    },
+    {
+      "id": "MTk4MTk1MTk2Nw",
+      "name": "EmailInput",
+      "type": "TextBox",
+      "templateId": "TextBox1",
+      "properties": {
+        "value": "",
+        "valueType": "string",
+        "visible": "Visible",
+        "maxLength": 255,
+        "placeholder": "Enter your email",
+        "interactionState": "enabled",
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 16
+            }
+          },
+          "padding": {
+            "left": {
+              "unit": "PX",
+              "size": 12
+            },
+            "right": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "border": {
+              "all": {
+                "unit": "PX",
+                "size": 1
+              }
+            },
+            "radius": {
+              "all": {
+                "unit": "PX",
+                "size": 10
+              }
+            },
+            "color": "#E5E7EB",
+            "style": "solid",
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "background": {
+          "color": "#FFFFFF"
+        },
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 14
+          },
+          "color": "#0F172A"
+        },
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          },
+          "height": {
+            "unit": "PX",
+            "size": 40
+          }
+        }
+      },
+      "parentId": "MTkxMjcwNDUxOA",
+      "parentProperties": {
+        "order": 1
+      },
+      "addons": {
+        "Validation": {
+          "properties": {
+            "validation": {
+              "groupName": "General",
+              "validators": [
+                {
+                  "type": "Required",
+                  "param": {
+                    "message": "Email is required"
+                  }
+                },
+                {
+                  "type": "Regex",
+                  "param": {
+                    "regexVal": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+                    "message": "Please enter a valid email address"
+                  }
+                }
+              ],
+              "placeholder": {
+                "id": "ODE0ODUxMTUw"
+              }
+            },
+            "parentStackId": null
+          },
+          "id": "MjM1MDE2NTUzMQ",
+          "type": "Validation"
+        },
+        "AData": {
+          "properties": {
+            "column": {
+              "columnId": "10a948e5-667f-4e0b-84d7-053ba297f8de",
+              "listId": "f1294937-8046-49be-a53b-65a509262b05",
+              "modulePath": "Data Library/ContactFormData"
+            }
+          },
+          "id": "OTkwNjc1Nzc5",
+          "type": "AData"
+        }
+      }
+    },
+    {
+      "id": "ODE0ODUxMTUw",
+      "name": "ValidationPlaceholder2",
+      "type": "ValidationPlaceholder",
+      "properties": {
+        "visible": "Visible"
+      },
+      "templateId": "ValidationPlaceholder1",
+      "parentId": "MTkxMjcwNDUxOA",
+      "parentProperties": {
+        "order": 2
+      }
+    },
+    {
+      "id": "MTc4MDU0MjExNQ",
+      "name": "StackPanel3",
+      "type": "StackPanel",
+      "properties": {
+        "visible": "Visible",
+        "contentPlacement": {
+          "horizontal": "stretch",
+          "flexWrap": "nowrap",
+          "direction": "column"
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          }
+        }
+      },
+      "templateId": "StackPanel1",
+      "parentId": "MjIyMzI5MDUwMg",
+      "parentProperties": {
+        "row": 9,
+        "column": 1
+      }
+    },
+    {
+      "id": "MjQyMzQzNzM5NQ",
+      "name": "PhoneInput",
+      "type": "InputMask",
+      "templateId": "InputMask1",
+      "properties": {
+        "value": "",
+        "unMaskedValue": "",
+        "maskType": "string",
+        "mask": {
+          "mask": "(999) 999-9999",
+          "alias": "string",
+          "placeholder": "(999) 999-9999",
+          "type": "mask"
+        },
+        "visible": "Visible",
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 16
+            }
+          },
+          "padding": {
+            "left": {
+              "unit": "PX",
+              "size": 12
+            },
+            "right": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "border": {
+              "all": {
+                "unit": "PX",
+                "size": 1
+              }
+            },
+            "radius": {
+              "all": {
+                "unit": "PX",
+                "size": 10
+              }
+            },
+            "color": "#E5E7EB",
+            "style": "solid",
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "background": {
+          "color": "#FFFFFF"
+        },
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 14
+          },
+          "color": "#0F172A"
+        },
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          },
+          "height": {
+            "unit": "PX",
+            "size": 40
+          }
+        }
+      },
+      "parentId": "MTc4MDU0MjExNQ",
+      "parentProperties": {
+        "order": 1
+      },
+      "addons": {
+        "Validation": {
+          "properties": {
+            "validation": {
+              "groupName": "General",
+              "validators": [
+                {
+                  "type": "Required",
+                  "param": {
+                    "message": "Phone number is required"
+                  }
+                }
+              ],
+              "placeholder": {
+                "id": "MjA4OTU5NDA0Mw"
+              }
+            },
+            "parentStackId": null
+          },
+          "id": "MjgzNjE3Mzg5NQ",
+          "type": "Validation"
+        },
+        "AData": {
+          "properties": {
+            "column": {
+              "columnId": "afbc1f3f-c60f-41d1-8e02-27e7a655531c",
+              "listId": "f1294937-8046-49be-a53b-65a509262b05",
+              "modulePath": "Data Library/ContactFormData"
+            }
+          },
+          "id": "MzY0OTMyNjM5Ng",
+          "type": "AData"
+        }
+      }
+    },
+    {
+      "id": "MjA4OTU5NDA0Mw",
+      "name": "ValidationPlaceholder3",
+      "type": "ValidationPlaceholder",
+      "properties": {
+        "visible": "Visible"
+      },
+      "templateId": "ValidationPlaceholder1",
+      "parentId": "MTc4MDU0MjExNQ",
+      "parentProperties": {
+        "order": 2
+      }
+    },
+    {
+      "id": "MzU5MjI4NDI3MA",
+      "name": "StackPanel4",
+      "type": "StackPanel",
+      "properties": {
+        "visible": "Visible",
+        "contentPlacement": {
+          "horizontal": "stretch",
+          "flexWrap": "nowrap",
+          "direction": "column"
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          }
+        }
+      },
+      "templateId": "StackPanel1",
+      "parentId": "MjIyMzI5MDUwMg",
+      "parentProperties": {
+        "row": 12,
+        "column": 1
+      }
+    },
+    {
+      "id": "MjM3MzU5NDQ4MA",
+      "name": "MessageInput",
+      "type": "TextArea",
+      "templateId": "TextArea1",
+      "properties": {
+        "value": "",
+        "placeholder": "Enter your message",
+        "visible": "Visible",
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 16
+            }
+          },
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 12
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 12
+            },
+            "left": {
+              "unit": "PX",
+              "size": 12
+            },
+            "right": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "border": {
+              "all": {
+                "unit": "PX",
+                "size": 1
+              }
+            },
+            "radius": {
+              "all": {
+                "unit": "PX",
+                "size": 10
+              }
+            },
+            "color": "#E5E7EB",
+            "style": "solid",
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "background": {
+          "color": "#FFFFFF"
+        },
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 14
+          },
+          "color": "#0F172A"
+        },
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          },
+          "minHeight": {
+            "unit": "PX",
+            "size": 120
+          }
+        }
+      },
+      "parentId": "MzU5MjI4NDI3MA",
+      "parentProperties": {
+        "order": 1
+      },
+      "addons": {
+        "Validation": {
+          "properties": {
+            "validation": {
+              "groupName": "General",
+              "validators": [
+                {
+                  "type": "Required",
+                  "param": {
+                    "message": "Message is required."
+                  }
+                }
+              ],
+              "placeholder": {
+                "id": "NDU3NTUyMzI"
+              }
+            },
+            "parentStackId": null
+          },
+          "id": "MzUyNTU3NTM4NQ",
+          "type": "Validation"
+        },
+        "AData": {
+          "properties": {
+            "column": {
+              "columnId": "ece7f6ea-46d9-47c9-93ec-4ef6b740f476",
+              "listId": "f1294937-8046-49be-a53b-65a509262b05",
+              "modulePath": "Data Library/ContactFormData"
+            }
+          },
+          "id": "MzE5NTQ2NDU5",
+          "type": "AData"
+        }
+      }
+    },
+    {
+      "id": "NDU3NTUyMzI",
+      "name": "ValidationPlaceholder4",
+      "type": "ValidationPlaceholder",
+      "properties": {
+        "visible": "Visible"
+      },
+      "templateId": "ValidationPlaceholder1",
+      "parentId": "MzU5MjI4NDI3MA",
+      "parentProperties": {
+        "order": 2
+      }
+    }
+  ],
+  "vNodes": [],
+  "clientTriggers": [],
+  "serverTriggers": [
+    {
+      "controlId": "MzUzNTAwODI0MA",
+      "trigger": {
+        "triggerName": "onDataTriggered",
+        "addonName": "AdataTrigger"
+      },
+      "id": "MjcyODg4MTMzNA",
+      "workflowId": "9d4da262-1ef5-9e70-2cd5-b61e9b4da60c",
+      "properties": {},
+      "flushType": 2
+    }
+  ],
+  "clientArguments": [],
+  "serverArguments": []
+}

@@ -1,0 +1,437 @@
+{
+  "clientWorkflows": [],
+  "serverWorkflows": [],
+  "controls": [
+    {
+      "id": "Mjc2OTYxNzM1NA",
+      "name": "MainFormForm",
+      "type": "Form",
+      "properties": {
+        "spacing": {
+          "margin": {},
+          "padding": {
+            "top": {
+              "size": 10,
+              "unit": "PCT"
+            },
+            "right": {
+              "size": 30,
+              "unit": "PCT"
+            },
+            "bottom": {
+              "size": 10,
+              "unit": "PCT"
+            },
+            "left": {
+              "size": 30,
+              "unit": "PCT"
+            }
+          },
+          "allMarginMode": true,
+          "hidePadding": false
+        }
+      },
+      "templateId": "Form1"
+    },
+    {
+      "id": "MjA1NDI2NTQ4OA",
+      "name": "MainFormGrid",
+      "type": "Grid",
+      "properties": {
+        "columnGap": {
+          "size": 5,
+          "unit": "PX"
+        },
+        "rowGap": {
+          "size": 20,
+          "unit": "PX"
+        },
+        "columns": [
+          {
+            "width": {
+              "unit": "FR",
+              "size": 1
+            },
+            "id": 4
+          }
+        ],
+        "rows": [
+          {
+            "height": {
+              "unit": "AUTO"
+            },
+            "id": 1
+          },
+          {
+            "height": {
+              "unit": "AUTO"
+            },
+            "id": 6
+          },
+          {
+            "height": {
+              "unit": "AUTO"
+            },
+            "id": 7
+          },
+          {
+            "height": {
+              "unit": "AUTO"
+            },
+            "id": 8
+          }
+        ],
+        "spacing": {
+          "margin": {},
+          "padding": {
+            "allPadding": {
+              "size": 10,
+              "unit": "PCT"
+            },
+            "top": {
+              "size": 10,
+              "unit": "PCT"
+            },
+            "right": {
+              "size": 10,
+              "unit": "PCT"
+            },
+            "bottom": {
+              "size": 10,
+              "unit": "PCT"
+            },
+            "left": {
+              "size": 10,
+              "unit": "PCT"
+            }
+          },
+          "allMarginMode": true,
+          "hidePadding": true
+        },
+        "border": [
+          {
+            "border": {
+              "all": {
+                "size": 2,
+                "unit": "PX"
+              }
+            },
+            "radius": {
+              "all": {
+                "size": 15,
+                "unit": "PX"
+              }
+            },
+            "offset": {},
+            "style": "solid",
+            "align": "inline",
+            "color": {
+              "$type": "gf.ce.variable",
+              "name": "--gf-primary-border-color"
+            },
+            "isHidden": false
+          }
+        ],
+        "gridLength": {
+          "row": 4,
+          "column": 1,
+          "columnGap": {
+            "size": 5,
+            "unit": "PX"
+          },
+          "rowGap": {
+            "size": 20,
+            "unit": "PX"
+          }
+        }
+      },
+      "templateId": "Grid1",
+      "parentId": "Mjc2OTYxNzM1NA"
+    },
+    {
+      "id": "MTI1NjAyNDAyNA",
+      "name": "StackPanel1",
+      "type": "StackPanel",
+      "properties": {
+        "visible": "Visible",
+        "contentPlacement": {
+          "horizontal": "start",
+          "vertical": "start",
+          "direction": "column",
+          "flexWrap": "nowrap"
+        },
+        "rowGap": {
+          "size": 10,
+          "unit": "PR"
+        }
+      },
+      "templateId": "StackPanel1",
+      "parentId": "MjA1NDI2NTQ4OA",
+      "parentProperties": {
+        "column": 1,
+        "row": 1
+      }
+    },
+    {
+      "id": "NTM3MDAxNTQ4",
+      "name": "Header1",
+      "type": "Header",
+      "properties": {
+        "text": "Create your account",
+        "editable": false,
+        "visible": "Visible",
+        "size": {
+          "overflow": "visible"
+        },
+        "font": {
+          "weight": 400,
+          "size": {
+            "size": 30,
+            "unit": "PX"
+          },
+          "color": {
+            "$type": "gf.ce.variable",
+            "name": "--gf-text-color"
+          },
+          "letterSpacing": {
+            "unit": "PR",
+            "size": 1
+          }
+        }
+      },
+      "templateId": "Header1",
+      "parentId": "MTI1NjAyNDAyNA",
+      "parentProperties": {
+        "order": 1
+      }
+    },
+    {
+      "id": "Nzk1OTU1Mjgx",
+      "name": "Label1",
+      "type": "Label",
+      "properties": {
+        "visible": "Visible",
+        "text": "Sign up in seconds.",
+        "editable": false,
+        "required": false,
+        "sections": {
+          "requiredCharacter": {
+            "character": "*"
+          }
+        }
+      },
+      "templateId": "Label1",
+      "parentId": "MTI1NjAyNDAyNA",
+      "parentProperties": {
+        "order": 2
+      }
+    },
+    {
+      "id": "NTE4NDMzMTE5",
+      "name": "Button1",
+      "type": "Button",
+      "properties": {
+        "text": "Create account",
+        "visible": "Visible",
+        "background": {
+          "color": "#0b152f",
+          "isHideColor": false
+        },
+        "border": [
+          {
+            "border": {
+              "all": {
+                "unit": "PX",
+                "size": 1
+              }
+            },
+            "radius": {
+              "all": {
+                "size": 10,
+                "unit": "PX"
+              }
+            },
+            "style": "solid",
+            "align": "inline",
+            "color": "transparent",
+            "isHidden": false
+          }
+        ]
+      },
+      "templateId": "Button1",
+      "parentId": "MjA1NDI2NTQ4OA",
+      "parentProperties": {
+        "column": 1,
+        "row": 4
+      }
+    },
+    {
+      "id": "MTUwODMyNTky",
+      "name": "StackPanel5",
+      "type": "StackPanel",
+      "properties": {
+        "size": {
+          "width": {
+            "size": 100,
+            "unit": "PCT"
+          }
+        },
+        "contentPlacement": {
+          "horizontal": "stretch",
+          "vertical": "center",
+          "direction": "column",
+          "flexWrap": "nowrap"
+        },
+        "visible": "Visible",
+        "columnGap": {
+          "size": 7,
+          "unit": "PX"
+        },
+        "rowGap": {
+          "size": 7,
+          "unit": "PX"
+        }
+      },
+      "templateId": "StackPanel1",
+      "parentId": "MjA1NDI2NTQ4OA",
+      "parentProperties": {
+        "column": 1,
+        "row": 2
+      }
+    },
+    {
+      "id": "MTM3ODkyODIzMQ",
+      "name": "Label4",
+      "type": "Label",
+      "properties": {
+        "visible": "Visible",
+        "text": "Email",
+        "editable": false,
+        "size": {
+          "overflow": "visible"
+        },
+        "font": {
+          "color": "#000000",
+          "weight": 500,
+          "size": {
+            "$type": "gf.ce.variable",
+            "name": "--gf-field-label-font-size"
+          }
+        }
+      },
+      "templateId": "Label1",
+      "parentId": "MTUwODMyNTky",
+      "parentProperties": {
+        "order": 1
+      }
+    },
+    {
+      "id": "MTE4NTM0ODgyOQ",
+      "name": "TextBox3",
+      "type": "TextBox",
+      "properties": {
+        "value": "",
+        "valueType": "string",
+        "visible": "Visible",
+        "placeholder": "you@example.com"
+      },
+      "templateId": "TextBox1",
+      "parentId": "MTUwODMyNTky",
+      "parentProperties": {
+        "order": 2
+      }
+    },
+    {
+      "id": "MjE3MDE1Mjcw",
+      "name": "StackPanel2",
+      "type": "StackPanel",
+      "properties": {
+        "size": {
+          "width": {
+            "size": 100,
+            "unit": "PCT"
+          }
+        },
+        "contentPlacement": {
+          "horizontal": "stretch",
+          "vertical": "center",
+          "direction": "column",
+          "flexWrap": "nowrap"
+        },
+        "visible": "Visible",
+        "columnGap": {
+          "size": 7,
+          "unit": "PX"
+        },
+        "rowGap": {
+          "size": 7,
+          "unit": "PX"
+        }
+      },
+      "templateId": "StackPanel1",
+      "parentId": "MjA1NDI2NTQ4OA",
+      "parentProperties": {
+        "column": 1,
+        "row": 3
+      }
+    },
+    {
+      "id": "MzUyMDY0Mjg2Mg",
+      "name": "Label2",
+      "type": "Label",
+      "properties": {
+        "visible": "Visible",
+        "text": "Password",
+        "editable": false,
+        "size": {
+          "overflow": "visible"
+        },
+        "font": {
+          "color": "#000000",
+          "weight": 500,
+          "size": {
+            "$type": "gf.ce.variable",
+            "name": "--gf-field-label-font-size"
+          }
+        }
+      },
+      "templateId": "Label1",
+      "parentId": "MjE3MDE1Mjcw",
+      "parentProperties": {
+        "order": 1
+      }
+    },
+    {
+      "id": "MjAyNDkyNDczOQ",
+      "name": "Password1",
+      "type": "Password",
+      "properties": {
+        "value": "",
+        "valueType": "text",
+        "disabled": false,
+        "readonly": false,
+        "visible": "Visible",
+        "sections": {
+          "icon": {
+            "showIcon": {
+              "iconClass": "ge-ctrl-eye-slash-show",
+              "iconName": "eye"
+            },
+            "hideIcon": {
+              "iconClass": "ge-ctrl-eye-slash-hidden",
+              "iconName": "eye-slash"
+            }
+          }
+        }
+      },
+      "templateId": "Password1",
+      "parentId": "MjE3MDE1Mjcw",
+      "parentProperties": {
+        "order": 2
+      }
+    }
+  ],
+  "vNodes": [],
+  "clientTriggers": [],
+  "serverTriggers": []
+}

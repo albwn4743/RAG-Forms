@@ -1,0 +1,1851 @@
+{
+  "clientWorkflows": [],
+  "serverWorkflows": [
+    {
+      "items": [
+        {
+          "$type": "Genie.Forms.PrimeControls.Activities.MessageBoxActivity, Genie.Forms.PrimeControls",
+          "label": "Show Message: Thank you for your feedback! Your respon...",
+          "id": "MessageBoxActivity",
+          "disable": false,
+          "continuousOnError": false,
+          "Message": {
+            "$type": "gw.se.const",
+            "Kind": 50,
+            "Value": "\"Thank you for your feedback! Your response has been submitted successfully.\""
+          }
+        }
+      ],
+      "name": "ShowSuccessMessage",
+      "variables": [],
+      "id": "d6f8c5c4-9a6c-bf9c-da2f-a877985dae17",
+      "scheduleActivities": []
+    }
+  ],
+  "controls": [
+    {
+      "id": "Mjc2OTYxNzM1NA",
+      "name": "MainFormForm",
+      "type": "Form",
+      "properties": {},
+      "templateId": "Form1"
+    },
+    {
+      "id": "MTY5Mzg5MTQy",
+      "name": "MainContainer",
+      "type": "Grid",
+      "templateId": "Grid1",
+      "properties": {
+        "columns": [
+          {
+            "id": 1,
+            "width": {
+              "unit": "FR",
+              "size": 1
+            }
+          }
+        ],
+        "rows": [
+          {
+            "id": 1,
+            "height": {
+              "unit": "AUTO"
+            }
+          }
+        ],
+        "spacing": {
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 40
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 40
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "background": {
+          "color": "#f5f5f5"
+        }
+      },
+      "parentId": "Mjc2OTYxNzM1NA",
+      "parentProperties": {
+        "row": 1,
+        "column": 1
+      }
+    },
+    {
+      "id": "MTcyMDc4MjUzOQ",
+      "name": "FormCard",
+      "type": "StackPanel",
+      "templateId": "StackPanel1",
+      "properties": {
+        "visible": "Visible",
+        "contentPlacement": {
+          "direction": "column",
+          "flexWrap": "nowrap",
+          "horizontal": "start",
+          "vertical": "start"
+        },
+        "spacing": {
+          "margin": {
+            "left": {
+              "unit": "AUTO"
+            },
+            "right": {
+              "unit": "AUTO"
+            }
+          },
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 40
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 40
+            },
+            "left": {
+              "unit": "PX",
+              "size": 40
+            },
+            "right": {
+              "unit": "PX",
+              "size": 40
+            }
+          }
+        },
+        "border": [
+          {
+            "radius": {
+              "all": {
+                "unit": "PX",
+                "size": 8
+              }
+            },
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "background": {
+          "color": "#ffffff"
+        },
+        "size": {
+          "maxWidth": {
+            "unit": "PX",
+            "size": 900
+          }
+        },
+        "boxShadow": [
+          {
+            "offsetX": {
+              "unit": "PX",
+              "size": 0
+            },
+            "offsetY": {
+              "unit": "PX",
+              "size": 2
+            },
+            "blurRadius": {
+              "unit": "PX",
+              "size": 8
+            },
+            "spreadRadius": {
+              "unit": "PX",
+              "size": 0
+            },
+            "color": "#00000014"
+          }
+        ]
+      },
+      "parentId": "MTY5Mzg5MTQy",
+      "parentProperties": {
+        "row": 1,
+        "column": 1
+      }
+    },
+    {
+      "id": "MjE0MTM2MjUyOA",
+      "name": "FormTitle",
+      "type": "Header",
+      "templateId": "Header1",
+      "properties": {
+        "text": "Session Feedback Form: Real-World Economics & Financial Systems",
+        "editable": false,
+        "visible": "Visible",
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 28
+          },
+          "weight": 700,
+          "color": "#1a1a1a",
+          "align": "center"
+        },
+        "heading": 1,
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 32
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ]
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 1
+      }
+    },
+    {
+      "id": "MTI0MDg2OTk0Mg",
+      "name": "ContactInfoGrid",
+      "type": "Grid",
+      "templateId": "Grid1",
+      "properties": {
+        "columns": [
+          {
+            "id": 1,
+            "width": {
+              "size": 200,
+              "unit": "PX"
+            }
+          },
+          {
+            "id": 2,
+            "width": {
+              "size": 1,
+              "unit": "FR"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "id": 1,
+            "height": {
+              "unit": "AUTO"
+            }
+          },
+          {
+            "id": 2,
+            "height": {
+              "unit": "AUTO"
+            }
+          },
+          {
+            "id": 3,
+            "height": {
+              "unit": "AUTO"
+            }
+          },
+          {
+            "id": 4,
+            "height": {
+              "unit": "AUTO"
+            }
+          }
+        ],
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 32
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "size": {
+          "width": {
+            "unit": "AUTO"
+          },
+          "height": null,
+          "maxWidth": null,
+          "maxHeight": null,
+          "minWidth": null,
+          "minHeight": null,
+          "overflow": "default"
+        }
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 2
+      }
+    },
+    {
+      "id": "MTEzNjA2NjM3Mg",
+      "name": "NameLabel",
+      "type": "Label",
+      "templateId": "Label1",
+      "properties": {
+        "visible": "Visible",
+        "text": "Name:",
+        "editable": false,
+        "required": false,
+        "sections": {
+          "requiredCharacter": {
+            "character": "*"
+          }
+        },
+        "spacing": {
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 8
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 14
+          },
+          "weight": 500
+        }
+      },
+      "parentId": "MTI0MDg2OTk0Mg",
+      "parentProperties": {
+        "row": 1,
+        "column": 1
+      }
+    },
+    {
+      "id": "MTIzOTIxNDgzMw",
+      "name": "NameInput",
+      "type": "TextBox",
+      "templateId": "TextBox1",
+      "properties": {
+        "value": "",
+        "valueType": "string",
+        "visible": "Visible",
+        "maxLength": 255,
+        "placeholder": "Optional",
+        "interactionState": "enabled",
+        "spacing": {
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 8
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 8
+            },
+            "left": {
+              "unit": "PX",
+              "size": 12
+            },
+            "right": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "border": {
+              "all": {
+                "unit": "PX",
+                "size": 1
+              }
+            },
+            "radius": {
+              "all": {
+                "unit": "PX",
+                "size": 4
+              }
+            },
+            "color": "#d0d0d0",
+            "style": "solid",
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          }
+        }
+      },
+      "parentId": "MTI0MDg2OTk0Mg",
+      "parentProperties": {
+        "row": 1,
+        "column": 2
+      },
+      "addons": {
+        "AData": {
+          "properties": {
+            "column": {
+              "columnId": "555df0c1-1d80-8944-7fed-9b703914123d",
+              "listId": "a3a6fb52-159b-4a76-a712-12df05f6cbb6",
+              "modulePath": "Data Library/FeedbackData"
+            }
+          },
+          "id": "MjA4ODUxNzY3Ng",
+          "type": "AData",
+          "templateId": null
+        }
+      }
+    },
+    {
+      "id": "MTQ0NzIxMDA2MA",
+      "name": "EmailLabel",
+      "type": "Label",
+      "templateId": "Label1",
+      "properties": {
+        "visible": "Visible",
+        "text": "Contact Email:",
+        "editable": false,
+        "required": false,
+        "sections": {
+          "requiredCharacter": {
+            "character": "*"
+          }
+        },
+        "spacing": {
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 8
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 14
+          },
+          "weight": 500
+        }
+      },
+      "parentId": "MTI0MDg2OTk0Mg",
+      "parentProperties": {
+        "row": 2,
+        "column": 1
+      }
+    },
+    {
+      "id": "OTM0NjQ3NzQ2",
+      "name": "EmailInput",
+      "type": "TextBox",
+      "templateId": "TextBox1",
+      "properties": {
+        "value": "",
+        "valueType": "string",
+        "visible": "Visible",
+        "maxLength": 255,
+        "placeholder": "Optional",
+        "interactionState": "enabled",
+        "spacing": {
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 8
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 8
+            },
+            "left": {
+              "unit": "PX",
+              "size": 12
+            },
+            "right": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "border": {
+              "all": {
+                "unit": "PX",
+                "size": 1
+              }
+            },
+            "radius": {
+              "all": {
+                "unit": "PX",
+                "size": 4
+              }
+            },
+            "color": "#d0d0d0",
+            "style": "solid",
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          }
+        }
+      },
+      "parentId": "MTI0MDg2OTk0Mg",
+      "parentProperties": {
+        "row": 2,
+        "column": 2
+      },
+      "addons": {
+        "AData": {
+          "properties": {
+            "column": {
+              "columnId": "44a2ea3b-df24-cd52-ae76-6d9dd015eba8",
+              "listId": "a3a6fb52-159b-4a76-a712-12df05f6cbb6",
+              "modulePath": "Data Library/FeedbackData/Email"
+            }
+          },
+          "id": "Mzc1NDc4ODI2Ng",
+          "type": "AData",
+          "templateId": null
+        }
+      }
+    },
+    {
+      "id": "MTAwODA5NzU0OQ",
+      "name": "PhoneLabel",
+      "type": "Label",
+      "templateId": "Label1",
+      "properties": {
+        "visible": "Visible",
+        "text": "Cell Phone:",
+        "editable": false,
+        "required": false,
+        "sections": {
+          "requiredCharacter": {
+            "character": "*"
+          }
+        },
+        "spacing": {
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 8
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 14
+          },
+          "weight": 500
+        }
+      },
+      "parentId": "MTI0MDg2OTk0Mg",
+      "parentProperties": {
+        "row": 3,
+        "column": 1
+      }
+    },
+    {
+      "id": "MzgxMjkxNjcxNQ",
+      "name": "PhoneInput",
+      "type": "TextBox",
+      "templateId": "TextBox1",
+      "properties": {
+        "value": "",
+        "valueType": "string",
+        "visible": "Visible",
+        "maxLength": 255,
+        "placeholder": "Optional",
+        "interactionState": "enabled",
+        "spacing": {
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 8
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 8
+            },
+            "left": {
+              "unit": "PX",
+              "size": 12
+            },
+            "right": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "border": {
+              "all": {
+                "unit": "PX",
+                "size": 1
+              }
+            },
+            "radius": {
+              "all": {
+                "unit": "PX",
+                "size": 4
+              }
+            },
+            "color": "#d0d0d0",
+            "style": "solid",
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          }
+        }
+      },
+      "parentId": "MTI0MDg2OTk0Mg",
+      "parentProperties": {
+        "row": 3,
+        "column": 2
+      },
+      "addons": {
+        "AData": {
+          "properties": {
+            "column": {
+              "columnId": "7ccc7a6f-c0bc-6aaa-4908-0f9b46de3c40",
+              "listId": "a3a6fb52-159b-4a76-a712-12df05f6cbb6",
+              "modulePath": "Data Library/FeedbackData"
+            }
+          },
+          "id": "MjQ2NDA2Mzk2NA",
+          "type": "AData",
+          "templateId": null
+        }
+      }
+    },
+    {
+      "id": "MzExMjUwOTc3MA",
+      "name": "AcademicBackgroundLabel",
+      "type": "Label",
+      "templateId": "Label1",
+      "properties": {
+        "visible": "Visible",
+        "text": "Academic Background/Course:",
+        "editable": false,
+        "required": true,
+        "sections": {
+          "requiredCharacter": {
+            "character": "*"
+          }
+        },
+        "spacing": {
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 8
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 14
+          },
+          "weight": 500
+        }
+      },
+      "parentId": "MTI0MDg2OTk0Mg",
+      "parentProperties": {
+        "row": 4,
+        "column": 1
+      }
+    },
+    {
+      "id": "MjgwMTg0OTM5Ng",
+      "name": "AcademicBackgroundInput",
+      "type": "TextBox",
+      "templateId": "TextBox1",
+      "properties": {
+        "value": "",
+        "valueType": "string",
+        "visible": "Visible",
+        "maxLength": 255,
+        "placeholder": "Required",
+        "interactionState": "enabled",
+        "spacing": {
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 8
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 8
+            },
+            "left": {
+              "unit": "PX",
+              "size": 12
+            },
+            "right": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "border": {
+              "all": {
+                "unit": "PX",
+                "size": 1
+              }
+            },
+            "radius": {
+              "all": {
+                "unit": "PX",
+                "size": 4
+              }
+            },
+            "color": "#d0d0d0",
+            "style": "solid",
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          }
+        }
+      },
+      "parentId": "MTI0MDg2OTk0Mg",
+      "parentProperties": {
+        "row": 4,
+        "column": 2
+      },
+      "addons": {
+        "AData": {
+          "properties": {
+            "column": {
+              "columnId": "2b5c5d9f-4a18-35ed-b80f-9a88486b55db",
+              "listId": "a3a6fb52-159b-4a76-a712-12df05f6cbb6",
+              "modulePath": "Data Library/FeedbackData/AcedamicBackground"
+            }
+          },
+          "id": "NDAwNzI0MTU2Mw",
+          "type": "AData",
+          "templateId": null
+        },
+        "Validation": {
+          "properties": {
+            "validation": {
+              "groupName": "FeedbackForm",
+              "validators": [
+                {
+                  "type": "Required",
+                  "param": {
+                    "message": "Academic Background/Course is required."
+                  }
+                }
+              ],
+              "placeholder": {
+                "id": "MjcwNjI4NDE3MA"
+              }
+            },
+            "parentStackId": null
+          },
+          "id": "MTUwMTA3NzgzMg",
+          "type": "Validation",
+          "templateId": "Validation1"
+        }
+      }
+    },
+    {
+      "id": "MTg5ODkxNjc1Mg",
+      "name": "Section1Header",
+      "type": "Header",
+      "templateId": "Header1",
+      "properties": {
+        "text": "1. Presentation & Content",
+        "editable": false,
+        "visible": "Visible",
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 20
+          },
+          "weight": 600,
+          "color": "#1a1a1a"
+        },
+        "heading": 3,
+        "spacing": {
+          "margin": {
+            "top": {
+              "unit": "PX",
+              "size": 32
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 16
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ]
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 3
+      }
+    },
+    {
+      "id": "MTc1Mjc2NjA1",
+      "name": "Question1Text",
+      "type": "TextBlock",
+      "templateId": "TextBlock1",
+      "properties": {
+        "text": "How would you rate your interest in today's session content?",
+        "editable": false,
+        "visible": "Visible",
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 14
+          },
+          "weight": 500
+        }
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 4
+      }
+    },
+    {
+      "id": "MjI4NTc2OTI4NQ",
+      "name": "Question2Text",
+      "type": "TextBlock",
+      "templateId": "TextBlock1",
+      "properties": {
+        "text": "How satisfied are you with the overall presentation and delivery?",
+        "editable": false,
+        "visible": "Visible",
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 14
+          },
+          "weight": 500
+        }
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 7
+      }
+    },
+    {
+      "id": "MzkzODU5ODg1NQ",
+      "name": "Section2Header",
+      "type": "Header",
+      "templateId": "Header1",
+      "properties": {
+        "text": "2. Impact & Recommendation",
+        "editable": false,
+        "visible": "Visible",
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 20
+          },
+          "weight": 600,
+          "color": "#1a1a1a"
+        },
+        "heading": 3,
+        "spacing": {
+          "margin": {
+            "top": {
+              "unit": "PX",
+              "size": 32
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 16
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ]
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 10
+      }
+    },
+    {
+      "id": "MTc4OTg2OTU3OA",
+      "name": "NPSQuestion",
+      "type": "TextBlock",
+      "templateId": "TextBlock1",
+      "properties": {
+        "text": "How likely are you to recommend a future session like this to a colleague or friend? (1 = Not at all likely, 10 = Extremely likely)",
+        "editable": false,
+        "visible": "Visible",
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 14
+          },
+          "weight": 500
+        }
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 11
+      }
+    },
+    {
+      "id": "MjM5NjU5MDgw",
+      "name": "Section3Header",
+      "type": "Header",
+      "templateId": "Header1",
+      "properties": {
+        "text": "3. Ideas, Improvements & Future Topics",
+        "editable": false,
+        "visible": "Visible",
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 20
+          },
+          "weight": 600,
+          "color": "#1a1a1a"
+        },
+        "heading": 3,
+        "spacing": {
+          "margin": {
+            "top": {
+              "unit": "PX",
+              "size": 32
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 16
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ]
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 13
+      }
+    },
+    {
+      "id": "NDU5NzEzNTU4",
+      "name": "Question3Text",
+      "type": "TextBlock",
+      "templateId": "TextBlock1",
+      "properties": {
+        "text": "What is one thing we could change or improve to make this session better? (e.g., more real-world case studies, deeper technical breakdown, more Q&A time, pace of delivery)",
+        "editable": false,
+        "visible": "Visible",
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 14
+          },
+          "weight": 500
+        }
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 14
+      }
+    },
+    {
+      "id": "Mzk2OTE3MjkzNw",
+      "name": "ImprovementSuggestions",
+      "type": "TextArea",
+      "templateId": "TextArea1",
+      "properties": {
+        "value": "",
+        "placeholder": "Your suggestions here...",
+        "visible": "Visible",
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 24
+            }
+          },
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 12
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 12
+            },
+            "left": {
+              "unit": "PX",
+              "size": 12
+            },
+            "right": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "border": {
+              "all": {
+                "unit": "PX",
+                "size": 1
+              }
+            },
+            "radius": {
+              "all": {
+                "unit": "PX",
+                "size": 4
+              }
+            },
+            "color": "#d0d0d0",
+            "style": "solid",
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          },
+          "minHeight": {
+            "unit": "PX",
+            "size": 80
+          }
+        }
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 15
+      },
+      "addons": {
+        "AData": {
+          "properties": {
+            "column": {
+              "columnId": "08d18a3d-1c70-a4bb-2648-e8423fdf2835",
+              "listId": "a3a6fb52-159b-4a76-a712-12df05f6cbb6",
+              "modulePath": "Data Library/FeedbackData"
+            }
+          },
+          "id": "NDIwNDU2MTIwNA",
+          "type": "AData",
+          "templateId": null
+        }
+      }
+    },
+    {
+      "id": "ODQwNTkxNTUy",
+      "name": "Question4Text",
+      "type": "TextBlock",
+      "templateId": "TextBlock1",
+      "properties": {
+        "text": "What other economic topics, financial systems, or specific concepts would you like to explore in future sessions?",
+        "editable": false,
+        "visible": "Visible",
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 14
+          },
+          "weight": 500
+        }
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 16
+      }
+    },
+    {
+      "id": "MzM0MDM5MTg1OA",
+      "name": "FutureTopics",
+      "type": "TextArea",
+      "templateId": "TextArea1",
+      "properties": {
+        "value": "",
+        "placeholder": "Your topic ideas here...",
+        "visible": "Visible",
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 24
+            }
+          },
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 12
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 12
+            },
+            "left": {
+              "unit": "PX",
+              "size": 12
+            },
+            "right": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "border": {
+              "all": {
+                "unit": "PX",
+                "size": 1
+              }
+            },
+            "radius": {
+              "all": {
+                "unit": "PX",
+                "size": 4
+              }
+            },
+            "color": "#d0d0d0",
+            "style": "solid",
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          },
+          "minHeight": {
+            "unit": "PX",
+            "size": 80
+          }
+        }
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 17
+      },
+      "addons": {
+        "AData": {
+          "properties": {
+            "column": {
+              "columnId": "f3f62a70-f026-ad2e-0b1e-faa803903629",
+              "listId": "a3a6fb52-159b-4a76-a712-12df05f6cbb6",
+              "modulePath": "Data Library/FeedbackData"
+            }
+          },
+          "id": "MTM4OTAyODk5Ng",
+          "type": "AData",
+          "templateId": null
+        }
+      }
+    },
+    {
+      "id": "Mzc5MDI3NjAzNg",
+      "name": "Section4Header",
+      "type": "Header",
+      "templateId": "Header1",
+      "properties": {
+        "text": "4. India Economic and Financial Policy",
+        "editable": false,
+        "visible": "Visible",
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 20
+          },
+          "weight": 600,
+          "color": "#1a1a1a"
+        },
+        "heading": 3,
+        "spacing": {
+          "margin": {
+            "top": {
+              "unit": "PX",
+              "size": 32
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 16
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ]
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 18
+      }
+    },
+    {
+      "id": "MzU2OTUzODYzNw",
+      "name": "Question5Text",
+      "type": "TextBlock",
+      "templateId": "TextBlock1",
+      "properties": {
+        "text": "What in your opinion should be changed in Indian policy around these matters?",
+        "editable": false,
+        "visible": "Visible",
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 14
+          },
+          "weight": 500
+        }
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 19
+      }
+    },
+    {
+      "id": "MTA5NzA4OTcxOQ",
+      "name": "IndiaPolicyOpinion",
+      "type": "TextArea",
+      "templateId": "TextArea1",
+      "properties": {
+        "value": "",
+        "placeholder": "Your opinion on Indian policy...",
+        "visible": "Visible",
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 24
+            }
+          },
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 12
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 12
+            },
+            "left": {
+              "unit": "PX",
+              "size": 12
+            },
+            "right": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "border": {
+              "all": {
+                "unit": "PX",
+                "size": 1
+              }
+            },
+            "radius": {
+              "all": {
+                "unit": "PX",
+                "size": 4
+              }
+            },
+            "color": "#d0d0d0",
+            "style": "solid",
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          },
+          "minHeight": {
+            "unit": "PX",
+            "size": 80
+          }
+        }
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 20
+      },
+      "addons": {
+        "AData": {
+          "properties": {
+            "column": {
+              "columnId": "db342d2d-8bab-1e20-aa90-b2b4bf9b0274",
+              "listId": "a3a6fb52-159b-4a76-a712-12df05f6cbb6",
+              "modulePath": "Data Library/FeedbackData"
+            }
+          },
+          "id": "MzQ0OTc2OTc4Ng",
+          "type": "AData",
+          "templateId": null
+        }
+      }
+    },
+    {
+      "id": "MjE5MDU0OTQx",
+      "name": "Section5Header",
+      "type": "Header",
+      "templateId": "Header1",
+      "properties": {
+        "text": "5. General Feedback",
+        "editable": false,
+        "visible": "Visible",
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 20
+          },
+          "weight": 600,
+          "color": "#1a1a1a"
+        },
+        "heading": 3,
+        "spacing": {
+          "margin": {
+            "top": {
+              "unit": "PX",
+              "size": 32
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 16
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ]
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 21
+      }
+    },
+    {
+      "id": "NTEyNjQ5NDM2",
+      "name": "Question6Text",
+      "type": "TextBlock",
+      "templateId": "TextBlock1",
+      "properties": {
+        "text": "Please share any other thoughts, suggestions, or feedback you have for the presenter:",
+        "editable": false,
+        "visible": "Visible",
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "font": {
+          "size": {
+            "unit": "PX",
+            "size": 14
+          },
+          "weight": 500
+        }
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 22
+      }
+    },
+    {
+      "id": "OTY5NzU0ODcw",
+      "name": "GeneralFeedback",
+      "type": "TextArea",
+      "templateId": "TextArea1",
+      "properties": {
+        "value": "",
+        "placeholder": "Your feedback here...",
+        "visible": "Visible",
+        "spacing": {
+          "margin": {
+            "bottom": {
+              "unit": "PX",
+              "size": 24
+            }
+          },
+          "padding": {
+            "top": {
+              "unit": "PX",
+              "size": 12
+            },
+            "bottom": {
+              "unit": "PX",
+              "size": 12
+            },
+            "left": {
+              "unit": "PX",
+              "size": 12
+            },
+            "right": {
+              "unit": "PX",
+              "size": 12
+            }
+          }
+        },
+        "border": [
+          {
+            "border": {
+              "all": {
+                "unit": "PX",
+                "size": 1
+              }
+            },
+            "radius": {
+              "all": {
+                "unit": "PX",
+                "size": 4
+              }
+            },
+            "color": "#d0d0d0",
+            "style": "solid",
+            "align": "inline",
+            "isHidden": false
+          }
+        ],
+        "size": {
+          "width": {
+            "unit": "PCT",
+            "size": 100
+          },
+          "minHeight": {
+            "unit": "PX",
+            "size": 80
+          }
+        }
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 23
+      },
+      "addons": {
+        "AData": {
+          "properties": {
+            "column": {
+              "columnId": "8761e8eb-b254-e525-e12c-aba4593e45e7",
+              "listId": "a3a6fb52-159b-4a76-a712-12df05f6cbb6",
+              "modulePath": "Data Library/FeedbackData"
+            }
+          },
+          "id": "MTc0NTk2MzI0",
+          "type": "AData",
+          "templateId": null
+        }
+      }
+    },
+    {
+      "id": "MzAzOTcxNjUyNw",
+      "name": "SubmitButton",
+      "type": "Button",
+      "templateId": "Button1",
+      "properties": {
+        "text": "Submit Feedback",
+        "visible": "Visible",
+        "interactionState": "enabled"
+      },
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 24
+      },
+      "addons": {
+        "AdataTrigger": {
+          "properties": {
+            "triggerAction": "Insert",
+            "dataGroupName": "FeedbackForm",
+            "dataClearValue": true
+          },
+          "id": "NDA3NjM4MzY3",
+          "type": "AdataTrigger",
+          "templateId": null
+        }
+      }
+    },
+    {
+      "id": "MjcwNjI4NDE3MA",
+      "name": "AcademicBackgroundValidationPlaceholder",
+      "type": "ValidationPlaceholder",
+      "templateId": "ValidationPlaceholder1",
+      "properties": {
+        "visible": "Visible",
+        "displayBehavior": 0
+      },
+      "parentId": "MTI0MDg2OTk0Mg",
+      "parentProperties": {
+        "row": 4,
+        "column": 2
+      }
+    },
+    {
+      "id": "Mzg4NDU2MjIyOQ",
+      "name": "NPSRating",
+      "type": "RadioGroup",
+      "properties": {
+        "items": [
+          [
+            "1",
+            "1",
+            false
+          ],
+          [
+            "2",
+            "2",
+            false
+          ],
+          [
+            "3",
+            "3",
+            false
+          ],
+          [
+            "4",
+            "4",
+            false
+          ],
+          [
+            "5",
+            "5",
+            false
+          ],
+          [
+            "6",
+            "6",
+            false
+          ],
+          [
+            "7",
+            "7",
+            false
+          ],
+          [
+            "8",
+            "8",
+            false
+          ],
+          [
+            "9",
+            "9",
+            false
+          ],
+          [
+            "10",
+            "10",
+            false
+          ]
+        ],
+        "direction": "column",
+        "groupName": "RadioGroup3",
+        "value": "",
+        "sections": {},
+        "visible": "Visible",
+        "contentPlacement": {
+          "horizontal": "start",
+          "vertical": "start",
+          "direction": "row",
+          "flexWrap": "nowrap"
+        }
+      },
+      "templateId": "RadioGroup1",
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 12
+      },
+      "addons": {
+        "AData": {
+          "properties": {
+            "column": {
+              "columnId": "eadcb203-7651-1a1a-26d2-80a601ed57c1",
+              "listId": "a3a6fb52-159b-4a76-a712-12df05f6cbb6",
+              "modulePath": "Data Library/FeedbackData"
+            }
+          },
+          "id": "NDI1NzU2OTk4Ng",
+          "type": "AData"
+        }
+      }
+    },
+    {
+      "id": "MjI5Nzc2MDAxMQ",
+      "name": "InterestRating",
+      "type": "RadioGroup",
+      "properties": {
+        "items": [
+          [
+            "5",
+            "5",
+            false
+          ],
+          [
+            "4",
+            "4",
+            false
+          ],
+          [
+            "3",
+            "3",
+            false
+          ],
+          [
+            "2",
+            "2",
+            false
+          ],
+          [
+            "1",
+            "1",
+            false
+          ]
+        ],
+        "direction": "column",
+        "groupName": "RadioGroup2",
+        "value": "",
+        "sections": {},
+        "visible": "Visible",
+        "contentPlacement": {
+          "horizontal": "start",
+          "vertical": "start",
+          "direction": "row",
+          "flexWrap": "nowrap"
+        }
+      },
+      "templateId": "RadioGroup1",
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 5
+      }
+    },
+    {
+      "id": "MjgxNjI0MjUzOA",
+      "name": "SatisfactionRating",
+      "type": "RadioGroup",
+      "properties": {
+        "items": [
+          [
+            "5",
+            "5",
+            false
+          ],
+          [
+            "4",
+            "4",
+            false
+          ],
+          [
+            "3",
+            "3",
+            false
+          ],
+          [
+            "2",
+            "2",
+            false
+          ],
+          [
+            "1",
+            "1",
+            false
+          ]
+        ],
+        "direction": "column",
+        "groupName": "RadioGroup1",
+        "value": "",
+        "sections": {},
+        "visible": "Visible",
+        "contentPlacement": {
+          "horizontal": "start",
+          "vertical": "start",
+          "direction": "row",
+          "flexWrap": "nowrap"
+        }
+      },
+      "templateId": "RadioGroup1",
+      "parentId": "MTcyMDc4MjUzOQ",
+      "parentProperties": {
+        "order": 8
+      }
+    }
+  ],
+  "vNodes": [],
+  "clientTriggers": [],
+  "serverTriggers": [
+    {
+      "controlId": "MzAzOTcxNjUyNw",
+      "trigger": {
+        "triggerName": "onDataTriggered",
+        "addonName": "AdataTrigger"
+      },
+      "id": "MjQ5ODkzMzU5",
+      "workflowId": "d6f8c5c4-9a6c-bf9c-da2f-a877985dae17",
+      "properties": {},
+      "flushType": 2
+    }
+  ],
+  "serverArguments": []
+}
