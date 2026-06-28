@@ -1,0 +1,155 @@
+{
+  "category": "VariableManagerTool",
+  "tools": [
+    {
+      "tool_name": "list_workflow_variables_or_arguments",
+      "description": "List workflow-local variables or form-level workflow arguments for the workflow ID. Set target='variable' to return variables defined only on that workflow. Set target='argument' to return the shared argument collection for that workflow's type in the parent form. The selected collection is returned in data.content.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Workflow ID used to locate the workflow and determine whether it is a client or server workflow. Required."
+        }
+      ]
+    },
+    {
+      "tool_name": "create_workflow_variable_or_argument",
+      "description": "Create a workflow-local variable or a form-level workflow argument. Use target='variable' for a variable available only inside the selected workflow. Use target='argument' for an argument shared by workflows of the same type in the parent form.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Workflow ID used to locate the workflow and infer client/server argument scope. Required."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Name of the variable or argument to create. Required."
+        },
+        {
+          "name": "valueType",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Data type/valueType for the variable or argument, for example 'string', 'number', 'boolean', or a fully-qualified .NET type. Required."
+        },
+        {
+          "name": "direction",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Direction. For target='variable', normally use 'Variable'. For target='argument', use 'In', 'Out', or 'InOut'. Required."
+        },
+        {
+          "name": "valueExpressionType",
+          "type": "string?",
+          "required": false,
+          "default": "\"none\"",
+          "description": "How to convert the value parameter into a workflow expression. Use 'none', 'constant', 'variable', 'script', 'staticVariable', or 'raw'. Default is 'none'."
+        },
+        {
+          "name": "value",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional expression input. For 'constant', this is the literal value. For 'variable' or 'staticVariable', this is the referenced variable name. For 'script', this is the script text. For 'raw', this is the complete expression JSON."
+        },
+        {
+          "name": "target",
+          "type": "string?",
+          "required": false,
+          "default": "\"variable\"",
+          "description": "Target collection. Use 'variable' to create a workflow-local variable. Use 'argument' to create a shared form-level argument for the workflow's client/server type. Default is 'variable'."
+        }
+      ]
+    },
+    {
+      "tool_name": "update_workflow_variable_or_argument",
+      "description": "Update a workflow-local variable or a form-level workflow argument. For variables, the update affects only the selected workflow. For arguments, the update affects the shared client/server argument collection in the parent form.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Workflow ID used to locate the workflow and infer client/server argument scope. Required."
+        },
+        {
+          "name": "variableName",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Existing variable or argument name to update. Required."
+        },
+        {
+          "name": "valueType",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "New data type/valueType, for example 'string', 'number', 'boolean', or a fully-qualified .NET type. Required."
+        },
+        {
+          "name": "direction",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "New direction. For target='variable', normally use 'Variable'. For target='argument', use 'In', 'Out', or 'InOut'. Required."
+        },
+        {
+          "name": "valueExpressionType",
+          "type": "string?",
+          "required": false,
+          "default": "\"none\"",
+          "description": "How to convert the value parameter into a workflow expression. Use 'none', 'constant', 'variable', 'script', 'staticVariable', or 'raw'. Default is 'none'."
+        },
+        {
+          "name": "value",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional expression input. For 'constant', this is the literal value. For 'variable' or 'staticVariable', this is the referenced variable name. For 'script', this is the script text. For 'raw', this is the complete expression JSON."
+        },
+        {
+          "name": "target",
+          "type": "string?",
+          "required": false,
+          "default": "\"variable\"",
+          "description": "Target collection. Use 'variable' to update a workflow-local variable. Use 'argument' to update a shared form-level argument for the workflow's client/server type. Default is 'variable'."
+        }
+      ]
+    },
+    {
+      "tool_name": "delete_workflow_variable_or_argument",
+      "description": "Delete a workflow-local variable or a form-level workflow argument. Use target='variable' for a variable on the selected workflow only. Use target='argument' for a shared client/server argument in the parent form.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Workflow ID used to locate the workflow and infer client/server argument scope. Required."
+        },
+        {
+          "name": "variableName",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Name of the variable or argument to delete. Required."
+        },
+        {
+          "name": "target",
+          "type": "string?",
+          "required": false,
+          "default": "\"variable\"",
+          "description": "Target collection. Use 'variable' to delete a workflow-local variable. Use 'argument' to delete a shared form-level argument for the workflow's client/server type. Default is 'variable'."
+        }
+      ]
+    }
+  ]
+}

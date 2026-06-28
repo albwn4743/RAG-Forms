@@ -1,0 +1,144 @@
+{
+  "category": "AdataWorkflowActivitiesTool",
+  "tools": [
+    {
+      "tool_name": "configure_execute_list_select",
+      "description": "Adds or updates an Execute List Data Source activity in a server workflow. Runs a datalist SELECT query (GenieListSelectExecutor) and maps results to a DataTable variable, workflow variables, or a fill-data control. Use get_datalists and get_datalist_details first to obtain listId and column names. resultType: 'dataTable' (default) stores rows in outputVariable; 'fillData' fills a control; 'value' maps columns to variables. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "listId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Datalist ID (or name). Required. Get from get_datalists or get_datalist_details."
+        },
+        {
+          "name": "resultType",
+          "type": "string",
+          "required": false,
+          "default": "\"dataTable\"",
+          "description": "How to map query results: 'dataTable' (default), 'fillData', or 'value'."
+        },
+        {
+          "name": "outputVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Workflow variable to receive the DataTable. Required when resultType is 'dataTable'."
+        },
+        {
+          "name": "columns",
+          "type": "List<Dictionary<string, object>>?",
+          "required": false,
+          "default": "null",
+          "description": "Optional columns to select. Each item: { column, alias? }. column is the datacolumn name. Omit to select all datacolumns."
+        },
+        {
+          "name": "controlId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Target control ID. Required when resultType is 'fillData'."
+        },
+        {
+          "name": "columnMappings",
+          "type": "List<Dictionary<string, object>>?",
+          "required": false,
+          "default": "null",
+          "description": "Optional fill-data column mappings when resultType is 'fillData'. Same format as configure_fill_data columnMappings."
+        },
+        {
+          "name": "valueMappings",
+          "type": "List<Dictionary<string, object>>?",
+          "required": false,
+          "default": "null",
+          "description": "Required when resultType is 'value'. Each item: { column, variable } or { column, expression, expressionType? }. Maps each selected datacolumn to a workflow variable or expression."
+        },
+        {
+          "name": "filters",
+          "type": "List<Dictionary<string, object>>?",
+          "required": false,
+          "default": "null",
+          "description": "Optional WHERE filters. Each item: { column, operator?, value?, valueType? }. operator defaults to '='. valueType is 'constant' (default), 'variable', or 'script'. Omit value for 'IS NULL' / 'IS NOT NULL'."
+        },
+        {
+          "name": "orderBy",
+          "type": "List<Dictionary<string, object>>?",
+          "required": false,
+          "default": "null",
+          "description": "Optional ORDER BY. Each item: { column, order? } where order is 'asc' (default) or 'desc'."
+        },
+        {
+          "name": "top",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional TOP/limit expression value."
+        },
+        {
+          "name": "topType",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Expression type for top: 'constant' (default), 'variable', or 'script'."
+        },
+        {
+          "name": "skip",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional SKIP/offset expression value."
+        },
+        {
+          "name": "skipType",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Expression type for skip: 'constant' (default), 'variable', or 'script'."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    }
+  ]
+}

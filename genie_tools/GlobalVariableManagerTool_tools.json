@@ -1,0 +1,69 @@
+{
+  "category": "GlobalVariableManagerTool",
+  "tools": [
+    {
+      "tool_name": "list_global_variables",
+      "description": "List all project-level global variables. The collection is returned in data.globalVariables.",
+      "parameters": []
+    },
+    {
+      "tool_name": "create_global_variable",
+      "description": "Create a project-level global variable.",
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Name of the global variable to create. Required."
+        },
+        {
+          "name": "valueType",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Data type/valueType, for example 'string', 'number', 'boolean', or a fully-qualified .NET type. Required."
+        },
+        {
+          "name": "valueExpressionType",
+          "type": "string?",
+          "required": false,
+          "default": "\"none\"",
+          "description": "How to convert the value parameter into a workflow expression. Use 'none', 'constant', 'variable', 'script', 'staticVariable', or 'raw'. Default is 'none'."
+        }
+      ]
+    },
+    {
+      "tool_name": "update_global_variable",
+      "description": "Update an existing project-level global variable.",
+      "parameters": [
+        {
+          "name": "variableName",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Existing global variable name to update. Required."
+        },
+        {
+          "name": "valueType",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "New data type/valueType, for example 'string', 'number', 'boolean', or a fully-qualified .NET type. Required."
+        },
+        {
+          "name": "valueExpressionType",
+          "type": "string?",
+          "required": false,
+          "default": "\"none\"",
+          "description": "How to convert the value parameter into a workflow expression. Use 'none', 'constant', 'variable', 'script', 'staticVariable', or 'raw'. Default is 'none'."
+        }
+      ]
+    },
+    {
+      "tool_name": "delete_global_variable",
+      "description": "Delete a project-level global variable by name.",
+      "parameters": []
+    }
+  ]
+}

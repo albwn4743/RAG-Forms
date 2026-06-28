@@ -1,0 +1,76 @@
+{
+  "category": "CssVariableManagerTool",
+  "tools": [
+    {
+      "tool_name": "list_css_variables",
+      "description": "Lists all CSS variables in the project. Returns data.variables. Variables with isDefault: true are predefined — only their value can be changed.",
+      "parameters": []
+    },
+    {
+      "tool_name": "create_css_variable",
+      "description": "Creates a custom CSS variable. variableType must be color, size, or font. For size values use formats like '16px' or '100pct'.",
+      "parameters": [
+        {
+          "name": "title",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Display title (e.g. 'Primary Color'). Required."
+        },
+        {
+          "name": "variableType",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Variable type: color, size, or font. Required."
+        },
+        {
+          "name": "value",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "CSS value. Color: '#FF5733'. Size: '16px'. Font: 'Arial'. Required."
+        }
+      ]
+    },
+    {
+      "tool_name": "update_css_variable",
+      "description": "Updates a CSS variable by name or title. Predefined variables (isDefault: true) only allow value changes.",
+      "parameters": [
+        {
+          "name": "variableName",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Current CSS variable name or title to update. Required."
+        },
+        {
+          "name": "title",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "New title. Not allowed for predefined variables."
+        },
+        {
+          "name": "variableType",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "New type: color, size, or font. Not allowed for predefined variables."
+        },
+        {
+          "name": "value",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "New value."
+        }
+      ]
+    },
+    {
+      "tool_name": "delete_css_variable",
+      "description": "Deletes a custom CSS variable by name or title. Predefined variables cannot be deleted.",
+      "parameters": []
+    }
+  ]
+}

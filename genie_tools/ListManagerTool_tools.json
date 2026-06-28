@@ -1,0 +1,262 @@
+{
+  "category": "ListManagerTool",
+  "tools": [
+    {
+      "tool_name": "get_datalists",
+      "description": "Use this first when the user asks about available datalists or when you need a datalist ID before reading details, adding datacolumns, updating datacolumns, deleting datacolumns, or creating lookup datacolumns. Returns the datalists in the data library with the identifiers needed by the other datalist tools.",
+      "parameters": []
+    },
+    {
+      "tool_name": "get_datalist_details",
+      "description": "Use this when you need to inspect one datalist before changing it, answer questions about its current datacolumns, or find a datacolumn ID for update/delete. Returns the selected datalist and its datacolumn definitions.",
+      "parameters": []
+    },
+    {
+      "tool_name": "create_datalist",
+      "description": "Use this when the user wants a new datalist. Creates an empty datalist with the requested name and returns its new datalist ID. After creating it, use add_datacolumn to add the fields the datalist should contain.",
+      "parameters": []
+    },
+    {
+      "tool_name": "add_datacolumn",
+      "description": "Use this when the user wants to add a new field to an existing datalist. Choose the datacolumn dataType from the user's intent, then provide only the settings that matter for that type. Do not create or change the system Id datacolumn. For Lookup datacolumns, first use get_datalists and get_datalist_details so you can provide the target lookupDataListId and lookupColumnId.",
+      "parameters": [
+        {
+          "name": "dataListId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The datalist ID to add the new datacolumn to. Get this from get_datalists, get_datalist_details, or create_datalist."
+        },
+        {
+          "name": "columnName",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The internal name for the new datacolumn. It must be unique inside the datalist. Use a stable name without spaces when possible, and never use 'Id'."
+        },
+        {
+          "name": "title",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The label users should see for this datacolumn. If omitted, columnName is used as the label."
+        },
+        {
+          "name": "dataType",
+          "type": "string",
+          "required": false,
+          "default": "ColumnDataTypes.SingleLineText",
+          "description": "The kind of value this datacolumn stores. Supported values: SingleLineText, MultiLineText, Number, Currency, DateTime, Date, YesNo, Choice, MultiChoice, Lookup, File, JSON. Defaults to SingleLineText."
+        },
+        {
+          "name": "isRequired",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "Set true when every row in the datalist must have a value for this datacolumn."
+        },
+        {
+          "name": "isUnique",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "Set true when each row must have a different value for this datacolumn."
+        },
+        {
+          "name": "minValue",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": "For Number datacolumns, the smallest allowed whole number. If omitted for a new Number datacolumn, the default is 1."
+        },
+        {
+          "name": "maxValue",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": "For Number datacolumns, the largest allowed whole number. Leave omitted when there is no upper limit."
+        },
+        {
+          "name": "minDecimalValue",
+          "type": "double?",
+          "required": false,
+          "default": "null",
+          "description": "For Currency datacolumns, the smallest allowed decimal amount. If omitted for a new Currency datacolumn, the default is 1."
+        },
+        {
+          "name": "maxDecimalValue",
+          "type": "double?",
+          "required": false,
+          "default": "null",
+          "description": "For Currency datacolumns, the largest allowed decimal amount. Leave omitted when there is no upper limit."
+        },
+        {
+          "name": "maxLength",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": "For SingleLineText datacolumns, the maximum number of characters. If omitted for a new SingleLineText datacolumn, the default is 255."
+        },
+        {
+          "name": "options",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "For Choice or MultiChoice datacolumns, the allowed choices as a comma-separated list, for example 'Open, In Progress, Closed'."
+        },
+        {
+          "name": "lookupDataListId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "For Lookup datacolumns, the ID of the datalist this datacolumn should look up values from."
+        },
+        {
+          "name": "lookupColumnId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "For Lookup datacolumns, the ID of the datacolumn in the lookup datalist that should be shown as the selected value."
+        },
+        {
+          "name": "maxFileSize",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": "For File datacolumns, the maximum upload size. If omitted for a new File datacolumn, the default is 10."
+        }
+      ]
+    },
+    {
+      "tool_name": "update_datacolumn",
+      "description": "Use this when the user wants to rename a datacolumn, change its label, change whether it is required or unique, change its data type, or adjust settings such as choices, text length, numeric limits, lookup target column, or file limits. First call get_datalist_details if you do not already know the datacolumn ID. Send only the values the user wants changed; omitted values stay unchanged. Do not update the system Id datacolumn.",
+      "parameters": [
+        {
+          "name": "dataListId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The datalist ID that contains the datacolumn to update. Get this from get_datalists or get_datalist_details."
+        },
+        {
+          "name": "columnId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The ID of the datacolumn to update. Get this from get_datalist_details. Use the ID, not the datacolumn name, and never target the system Id datacolumn."
+        },
+        {
+          "name": "columnName",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The new internal name for the datacolumn. Leave omitted to keep the current name. Never set this to 'Id'."
+        },
+        {
+          "name": "title",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The new label users should see for this datacolumn. Leave omitted to keep the current label."
+        },
+        {
+          "name": "dataType",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The new kind of value this datacolumn stores. Supported values: SingleLineText, MultiLineText, Number, Currency, DateTime, Date, YesNo, Choice, MultiChoice, Lookup, File, JSON. Leave omitted to keep the current type. Do not send this when updating an existing Lookup datacolumn."
+        },
+        {
+          "name": "isRequired",
+          "type": "bool?",
+          "required": false,
+          "default": "null",
+          "description": "Set true to require a value in every row, false to make it optional, or omit to keep the current setting."
+        },
+        {
+          "name": "isUnique",
+          "type": "bool?",
+          "required": false,
+          "default": "null",
+          "description": "Set true to require unique values across rows, false to allow repeats, or omit to keep the current setting."
+        },
+        {
+          "name": "minValue",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": "For Number datacolumns, the new smallest allowed whole number. Leave omitted if not changing it."
+        },
+        {
+          "name": "maxValue",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": "For Number datacolumns, the new largest allowed whole number. Leave omitted if not changing it."
+        },
+        {
+          "name": "minDecimalValue",
+          "type": "double?",
+          "required": false,
+          "default": "null",
+          "description": "For Currency datacolumns, the new smallest allowed decimal amount. Leave omitted if not changing it."
+        },
+        {
+          "name": "maxDecimalValue",
+          "type": "double?",
+          "required": false,
+          "default": "null",
+          "description": "For Currency datacolumns, the new largest allowed decimal amount. Leave omitted if not changing it."
+        },
+        {
+          "name": "maxLength",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": "For SingleLineText datacolumns, the new maximum number of characters. Leave omitted if not changing it."
+        },
+        {
+          "name": "options",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "For Choice or MultiChoice datacolumns, the complete allowed choices as a comma-separated list, for example 'Open, In Progress, Closed'."
+        },
+        {
+          "name": "lookupDataListId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Use this only when changing a non-Lookup datacolumn into a Lookup datacolumn. It is the ID of the datalist to look up values from. Do not send it for an existing Lookup datacolumn."
+        },
+        {
+          "name": "lookupColumnId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "For Lookup datacolumns, the ID of the datacolumn in the lookup datalist that should be shown as the selected value. Existing Lookup datacolumns may change this only within the same lookup datalist."
+        },
+        {
+          "name": "maxFileSize",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": "For File datacolumns, the new maximum upload size. Leave omitted if not changing it."
+        }
+      ]
+    },
+    {
+      "tool_name": "delete_datacolumn",
+      "description": "Use this when the user wants to remove a datacolumn from a datalist. First call get_datalist_details if you do not already know the datacolumn ID. Do not delete the system Id datacolumn.",
+      "parameters": [
+        {
+          "name": "dataListId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The datalist ID that contains the datacolumn to delete. Get this from get_datalists or get_datalist_details."
+        }
+      ]
+    }
+  ]
+}

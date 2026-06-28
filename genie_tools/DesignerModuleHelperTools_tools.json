@@ -1,0 +1,89 @@
+{
+  "category": "DesignerModuleHelperTools",
+  "tool_count": 9,
+  "tools": [
+    {
+      "tool_name": "get_form",
+      "description": "Returns the full JSON structure of a form including all controls and their properties. Omit formId to get the active form.",
+      "parameters": []
+    },
+    {
+      "tool_name": "replace_form_content",
+      "description": "Replaces the entire JSON content of a form in one write. Use only for bulk structural changes — prefer configure_* tools for adding or modifying individual controls.",
+      "parameters": [
+        {
+          "name": "moduleId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The unique ID of the form."
+        }
+      ]
+    },
+    {
+      "tool_name": "delete_form",
+      "description": "Permanently deletes an entire form module or folder by ID. Irreversible — always confirm with the user before calling.",
+      "parameters": []
+    },
+    {
+      "tool_name": "create_form",
+      "description": "Creates a new form module. Leave moduleContentJson empty to start with a blank form.",
+      "parameters": [
+        {
+          "name": "moduleName",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Name of the new form."
+        },
+        {
+          "name": "moduleContentJson",
+          "type": "string?",
+          "required": false,
+          "default": "\"\"",
+          "description": "Initial JSON content."
+        },
+        {
+          "name": "parentId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent folder ID."
+        }
+      ]
+    },
+    {
+      "tool_name": "save_active_editor",
+      "description": "Saves the editor that is currently active/open in the designer.",
+      "parameters": []
+    },
+    {
+      "tool_name": "save_all_editors",
+      "description": "Saves all editors currently open in the designer.",
+      "parameters": []
+    },
+    {
+      "tool_name": "list_project_modules",
+      "description": "Returns the full project tree of forms, folders, and resources with their IDs. Use to locate a formId before calling get_form on a specific form.",
+      "parameters": []
+    },
+    {
+      "tool_name": "get_form_structure",
+      "description": "Returns the form structure (controls and vNodes) along with form metadata (name, type, moduleId, path). Excludes workflows and triggers. Omit formId to use the active form.",
+      "parameters": []
+    },
+    {
+      "tool_name": "get_form_triggers",
+      "description": "Returns the triggers defined on a form. Use type='client' for client triggers only, type='server' for server triggers only, or omit/type='both' to return both. If formId is not provided, the active form is used.",
+      "parameters": [
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The form ID to retrieve triggers for. Optional. If not provided, the active form will be used."
+        }
+      ]
+    }
+  ]
+}

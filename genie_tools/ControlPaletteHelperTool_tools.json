@@ -1,0 +1,12 @@
+{
+  "category": "ControlPaletteHelperTool",
+  "tool_count": 2,
+  "tools": [
+    {
+      "tool_name": "list_control_types"
+    },
+    {
+      "tool_name": "list_palette_templates"
+    }
+  ]
+}

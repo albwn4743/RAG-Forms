@@ -1,0 +1,216 @@
+{
+  "category": "ConnectionManagerTool",
+  "tools": [
+    {
+      "tool_name": "list_connections",
+      "description": "List all project-level datasource connections. The collection is returned in data.connections.",
+      "parameters": []
+    },
+    {
+      "tool_name": "create_connection",
+      "description": "Create a project-level datasource connection. Returns updated collection in data.connections.",
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Connection name. Required, max 40 chars, unique (case-insensitive)."
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Connection description. Required."
+        },
+        {
+          "name": "type",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Connection type: 'SSMS' (SQL Server), 'POSTGRESQL', or 'REST API'. Required."
+        },
+        {
+          "name": "sourceServer",
+          "type": "string",
+          "required": false,
+          "default": "\"\"",
+          "description": "SQL/PostgreSQL: server host. Required for SSMS/POSTGRESQL."
+        },
+        {
+          "name": "database",
+          "type": "string",
+          "required": false,
+          "default": "\"\"",
+          "description": "SQL/PostgreSQL: database name. Required for SSMS/POSTGRESQL."
+        },
+        {
+          "name": "port",
+          "type": "string",
+          "required": false,
+          "default": "\"\"",
+          "description": "PostgreSQL: server port. Required for POSTGRESQL."
+        },
+        {
+          "name": "username",
+          "type": "string",
+          "required": false,
+          "default": "\"\"",
+          "description": "SQL Server/PostgreSQL: username (required). REST: username for Basic auth."
+        },
+        {
+          "name": "password",
+          "type": "string",
+          "required": false,
+          "default": "\"\"",
+          "description": "SQL Server/PostgreSQL: password (required). REST: password for Basic auth."
+        },
+        {
+          "name": "timeoutSeconds",
+          "type": "int",
+          "required": false,
+          "default": "15",
+          "description": "Connection timeout in seconds. Default 15."
+        },
+        {
+          "name": "url",
+          "type": "string",
+          "required": false,
+          "default": "\"\"",
+          "description": "REST API: endpoint URL. Required for REST API."
+        },
+        {
+          "name": "authType",
+          "type": "string",
+          "required": false,
+          "default": "\"NoAuth\"",
+          "description": "REST API: auth type ('NoAuth','BasicAuth','NTLM','Bearer','ConnectionAuth'). Default 'NoAuth'."
+        },
+        {
+          "name": "token",
+          "type": "string",
+          "required": false,
+          "default": "\"\"",
+          "description": "REST API: bearer token (when authType is 'Bearer')."
+        },
+        {
+          "name": "headers",
+          "type": "List<ConnectionKeyValueInput>?",
+          "required": false,
+          "default": "null",
+          "description": "REST API: request headers, list of { key, value }."
+        }
+      ]
+    },
+    {
+      "tool_name": "update_connection",
+      "description": "Update an existing project-level datasource connection, identified by its current name. Replaces the whole connection: supply every field you want to keep, because omitted values reset to their defaults. Returns updated collection in data.connections.",
+      "parameters": [
+        {
+          "name": "name",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Existing connection name to update. Required."
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Connection description. Required."
+        },
+        {
+          "name": "type",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Connection type: 'SSMS' (SQL Server), 'POSTGRESQL', or 'REST API'. Required."
+        },
+        {
+          "name": "sourceServer",
+          "type": "string",
+          "required": false,
+          "default": "\"\"",
+          "description": "SQL/PostgreSQL: server host. Required for SSMS/POSTGRESQL."
+        },
+        {
+          "name": "database",
+          "type": "string",
+          "required": false,
+          "default": "\"\"",
+          "description": "SQL/PostgreSQL: database name. Required for SSMS/POSTGRESQL."
+        },
+        {
+          "name": "port",
+          "type": "string",
+          "required": false,
+          "default": "\"\"",
+          "description": "PostgreSQL: server port. Required for POSTGRESQL."
+        },
+        {
+          "name": "username",
+          "type": "string",
+          "required": false,
+          "default": "\"\"",
+          "description": "SQL Server/PostgreSQL: username (required). REST: username for Basic auth."
+        },
+        {
+          "name": "password",
+          "type": "string",
+          "required": false,
+          "default": "\"\"",
+          "description": "SQL Server/PostgreSQL: password (required). REST: password for Basic auth."
+        },
+        {
+          "name": "timeoutSeconds",
+          "type": "int",
+          "required": false,
+          "default": "15",
+          "description": "Connection timeout in seconds. Default 15."
+        },
+        {
+          "name": "url",
+          "type": "string",
+          "required": false,
+          "default": "\"\"",
+          "description": "REST API: endpoint URL. Required for REST API."
+        },
+        {
+          "name": "authType",
+          "type": "string",
+          "required": false,
+          "default": "\"NoAuth\"",
+          "description": "REST API: auth type ('NoAuth','BasicAuth','NTLM','Bearer','ConnectionAuth'). Default 'NoAuth'."
+        },
+        {
+          "name": "token",
+          "type": "string",
+          "required": false,
+          "default": "\"\"",
+          "description": "REST API: bearer token (when authType is 'Bearer')."
+        },
+        {
+          "name": "headers",
+          "type": "List<ConnectionKeyValueInput>?",
+          "required": false,
+          "default": "null",
+          "description": "REST API: request headers, list of { key, value }."
+        },
+        {
+          "name": "queryParams",
+          "type": "List<ConnectionKeyValueInput>?",
+          "required": false,
+          "default": "null",
+          "description": "REST API: query parameters, list of { key, value }."
+        }
+      ]
+    },
+    {
+      "tool_name": "delete_connection",
+      "description": "Delete a project-level datasource connection by its name. Returns updated collection in data.connections.",
+      "parameters": []
+    }
+  ]
+}

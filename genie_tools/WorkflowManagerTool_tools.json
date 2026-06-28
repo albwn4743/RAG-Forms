@@ -1,0 +1,38 @@
+{
+  "category": "WorkflowManagerTool",
+  "tools": [
+    {
+      "tool_name": "list_workflows",
+      "description": "Lists workflows associated with a form. Use type='client' to return only client workflows, type='server' to return only server workflows, or omit/type='both' to return both. If formId is not provided, the active form is used.",
+      "parameters": [
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The form ID to retrieve workflows for. Optional. If not provided, the active form will be used."
+        }
+      ]
+    },
+    {
+      "tool_name": "delete_workflow_activity",
+      "description": "Deletes an activity from a workflow by workflow ID and activity ID. If formId is not provided, the workflow is resolved from the active form or by workflow module node.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID containing the activity. Required."
+        },
+        {
+          "name": "activityId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The activity ID to delete. Required."
+        }
+      ]
+    }
+  ]
+}

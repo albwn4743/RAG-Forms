@@ -1,0 +1,156 @@
+{
+  "category": "DataListAddonManager",
+  "tools": [
+    {
+      "tool_name": "configure_data_addon",
+      "description": "Adds or updates the AData addon on an input control by binding it to a datalist column. Use get_datalists and get_datalist_details first to find listId and columnId. This configures only the AData addon; use configure_validation separately when validation placeholder/stack wiring is needed.",
+      "parameters": [
+        {
+          "name": "controlId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The ID of the control to bind to the datalist column."
+        },
+        {
+          "name": "listId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The datalist ID that owns the column. Get this from get_datalists or get_datalist_details."
+        },
+        {
+          "name": "columnId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The datacolumn ID to bind to the control. Get this from get_datalist_details."
+        },
+        {
+          "name": "modulePath",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The module path of the datalist, for example 'MCPTest'."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_fill_list",
+      "description": "Adds or updates fill-data for a list-bound control. For list controls (Dropdown, ComboBox, RadioGroup, etc.): configures the AdataFillList addon with items datasource (ListMapper). For datagrid controls (TableViewer, DataGrid): configures the AdataTableViewer addon, auto-generates table columns from the datalist (ColumnName, DisplayName, Width 200px, General datatype) and maps each column to the matching datalist field (TableViewerMapper). By default maps displayMember to 'Name' and valueMember to 'Id' on list controls. Pass columnMappings to override. A server Loaded trigger is wired automatically. Only triggerControlId and triggerName are needed; workflowId, trigger id, and flushType are resolved automatically.",
+      "parameters": [
+        {
+          "name": "controlId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The ID of the list control to attach the fill-list addon to."
+        },
+        {
+          "name": "listId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The datalist ID to query for list items. Get from get_datalists or get_datalist_details."
+        },
+        {
+          "name": "triggerControlId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Control that fires the fill-data trigger. Defaults to the Form control's Loaded event."
+        },
+        {
+          "name": "triggerName",
+          "type": "string",
+          "required": false,
+          "default": "\"Loaded\"",
+          "description": "Trigger event name on triggerControlId. Defaults to 'Loaded'."
+        },
+        {
+          "name": "displayMemberColumn",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Datalist column for displayMember. Defaults to 'Name' or the first non-unique column."
+        },
+        {
+          "name": "valueMemberColumn",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Datalist column for valueMember. Defaults to 'Id' or the unique/identity column."
+        },
+        {
+          "name": "orderBy",
+          "type": "List<Dictionary<string, object>>?",
+          "required": false,
+          "default": "null",
+          "description": "Optional ORDER BY. Each item: { column, order? } where order is 'asc' (default) or 'desc'."
+        },
+        {
+          "name": "top",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional TOP/limit expression value."
+        },
+        {
+          "name": "topType",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Expression type for top: 'constant' (default), 'variable', or 'script'."
+        },
+        {
+          "name": "skip",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional SKIP/offset expression value."
+        },
+        {
+          "name": "skipType",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Expression type for skip: 'constant' (default), 'variable', or 'script'."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_data_trigger",
+      "description": "Adds or updates the AdataTrigger addon on a button control to perform datalist actions (Select, Insert, Update, Delete). Use configure_data_addon first to bind input controls to list columns. For Insert, provide dataGroupName matching the validation groupName on bound input controls (from configure_validation). Optionally set dataClearValue to clear bound control values after a successful insert. Wire onDataTriggered workflow separately with configure_trigger when server-side logic is needed.",
+      "parameters": [
+        {
+          "name": "controlId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The ID of the button control to attach the data trigger to."
+        },
+        {
+          "name": "triggerAction",
+          "type": "string",
+          "required": false,
+          "default": "\"Insert\"",
+          "description": "The datalist action to perform: Select, Insert, Update, or Delete."
+        },
+        {
+          "name": "dataGroupName",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Validation group name. Required when triggerAction is Insert. Must match groupName used in configure_validation on bound input controls."
+        },
+        {
+          "name": "dataClearValue",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, clears bound control values after a successful insert. Only applies when triggerAction is Insert."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "category": "WidgetHelperTools",
+  "tool_count": 3,
+  "tools": [
+    {
+      "tool_name": "list_widgets",
+      "description": "Returns all available widgets that can be placed on the form. Each widget is a pre-built group of controls (e.g. 'Contact Details', 'Address Block'). Use this before calling configure_widget to discover valid widgetId values and understand what fields each widget contains. Returns: array of { widgetId, name, description, fields[] }",
+      "parameters": []
+    },
+    {
+      "tool_name": "configure_widget",
+      "description": "Adds a widget onto the active form at a specific grid position inside a parent container. A widget is a pre-built group of controls added as a single unit. Before calling this: - Call list_widgets to get a valid widgetId. - Call get_form to find a valid parentId (must be a Grid container). Parameters: - widgetId: ID of the widget to add (from list_widgets). - parentId: ID of the Grid control that will contain the widget. - row: Grid row to place the widget in (1-based, default: 1). - column: Grid column to place the widget in (1-based, default: 1). - rowSpan: Number of rows the widget should span (optional). - columnSpan: Number of columns the widget should span (optional). Returns: { widgetId, widgetName, rootControlId, childControlIds[] }",
+      "parameters": [
+        {
+          "name": "widgetId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The widgetId of the widget to add. Must be a value returned by list_widgets."
+        },
+        {
+          "name": "parentId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The ID of the parent Grid control where the widget will be placed."
+        },
+        {
+          "name": "row",
+          "type": "int",
+          "required": false,
+          "default": "1",
+          "description": "The 1-based grid row index where the widget will be placed. Defaults to 1."
+        },
+        {
+          "name": "column",
+          "type": "int",
+          "required": false,
+          "default": "1",
+          "description": "The 1-based grid column index where the widget will be placed. Defaults to 1."
+        },
+        {
+          "name": "rowSpan",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": "Number of rows the widget should span. Leave null to use the widget's default."
+        },
+        {
+          "name": "columnSpan",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": "Number of columns the widget should span. Leave null to use the widget's default."
+        }
+      ]
+    },
+    {
+      "tool_name": "widget_controls",
+      "description": "Returns a structural preview of the controls inside a widget template. Use this to understand the layout and control types within a widget before adding it to the form. Important: The IDs returned here are template-local references, NOT real form control IDs. Do not use these IDs to target controls on the form — use get_all_control_content after adding the widget via configure_widget to get the actual form control IDs. Parameters: - widgetId: ID of the widget to inspect (from list_widgets). Returns: array of control definitions within the widget template.",
+      "parameters": [
+        {
+          "name": "widgetId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The widgetId of the widget to inspect. Must be a value returned by list_widgets."
+        }
+      ]
+    }
+  ]
+}

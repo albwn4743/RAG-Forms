@@ -1,0 +1,118 @@
+{
+  "category": "RoutingManagerTool",
+  "tools": [
+    {
+      "tool_name": "list_routes",
+      "description": "List all project-level routing configurations. The collection is returned in data.routes.",
+      "parameters": []
+    },
+    {
+      "tool_name": "create_route",
+      "description": "Create a project-level route mapping a path to a form. Returns updated collection in data.routes.",
+      "parameters": [
+        {
+          "name": "routePath",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Route path, e.g. '/' or 'orders/details'. Allowed: letters, digits, '/', '-'. Lowercased; must be unique. Required."
+        },
+        {
+          "name": "formId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Module id of the target form this route loads. Required."
+        },
+        {
+          "name": "isDefault",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, this is the default route (only one allowed)."
+        },
+        {
+          "name": "notMatched",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, this route handles unmatched paths (only one allowed)."
+        },
+        {
+          "name": "allowSubPath",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, sub-paths under this route are allowed."
+        },
+        {
+          "name": "allowAnonymous",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the route is accessible anonymously."
+        }
+      ]
+    },
+    {
+      "tool_name": "update_route",
+      "description": "Update an existing project-level route, identified by its current routePath. Replaces the whole route: supply every field you want to keep, because omitted boolean flags reset to false and omitted arguments are cleared. Returns updated collection in data.routes.",
+      "parameters": [
+        {
+          "name": "routePath",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Existing route path to update. Required."
+        },
+        {
+          "name": "formId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Module id of the target form this route loads. Required."
+        },
+        {
+          "name": "isDefault",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, this is the default route (only one allowed)."
+        },
+        {
+          "name": "notMatched",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, this route handles unmatched paths (only one allowed)."
+        },
+        {
+          "name": "allowSubPath",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, sub-paths under this route are allowed."
+        },
+        {
+          "name": "allowAnonymous",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the route is accessible anonymously."
+        },
+        {
+          "name": "arguments",
+          "type": "List<RouteArgumentInput>?",
+          "required": false,
+          "default": "null",
+          "description": "Optional route arguments: list of { name, type('Path'|'Query') }."
+        }
+      ]
+    },
+    {
+      "tool_name": "delete_route",
+      "description": "Delete a project-level route by its routePath. The default route cannot be deleted. Returns updated collection in data.routes.",
+      "parameters": []
+    }
+  ]
+}

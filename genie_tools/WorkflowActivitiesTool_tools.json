@@ -1,0 +1,1591 @@
+{
+  "category": "WorkflowActivitiesTool",
+  "tools": [
+    {
+      "tool_name": "list_activities",
+      "description": "Lists all available activity types in the designer. Use type='client' to return client activities, type='server' to return server activities, or omit/type='both' to return both.",
+      "parameters": [
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The form ID. Optional. Retained for consistency with other tools."
+        }
+      ]
+    },
+    {
+      "tool_name": "list_activities_by_workflow_id",
+      "description": "Lists activities for a specific workflow by its ID. If formId is not provided, the active form is used.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID to retrieve activities for. Required."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_messagebox",
+      "description": "Adds or updates a MessageBox activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'. Use messageType='constant', 'variable', or 'script'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "message",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The message value. Required."
+        },
+        {
+          "name": "messageType",
+          "type": "string",
+          "required": false,
+          "default": "\"constant\"",
+          "description": "How to interpret message. Default is 'constant'."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop/Switch condition) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_assign",
+      "description": "Adds or updates an Assign activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "to",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The assign target (To). Required."
+        },
+        {
+          "name": "value",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The value to assign. Required."
+        },
+        {
+          "name": "toType",
+          "type": "string",
+          "required": false,
+          "default": "\"variable\"",
+          "description": "How to interpret to. Default is 'variable'."
+        },
+        {
+          "name": "valueType",
+          "type": "string",
+          "required": false,
+          "default": "\"constant\"",
+          "description": "How to interpret value. Default is 'constant'."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop/Switch condition) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_navigate_to_form",
+      "description": "Adds or updates a Navigate to Form activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "location",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The target form path (location). Required."
+        },
+        {
+          "name": "locationType",
+          "type": "string",
+          "required": false,
+          "default": "\"constant\"",
+          "description": "How to interpret location. Default is 'constant'."
+        },
+        {
+          "name": "navigationMode",
+          "type": "string",
+          "required": false,
+          "default": "\"fromCurrentForm\"",
+          "description": "Navigation mode: 'fromCurrentForm' (default) or 'fromRoot'."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop/Switch condition) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_loop",
+      "description": "Adds or updates a Loop activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "condition",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The boolean condition. Required."
+        },
+        {
+          "name": "conditionType",
+          "type": "string",
+          "required": false,
+          "default": "\"script\"",
+          "description": "How to interpret condition. Default is 'script'."
+        },
+        {
+          "name": "index",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional workflow variable for the zero-based loop index."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_foreach",
+      "description": "Adds or updates a ForEach activity. Loops through each item in a collection (array, list, DataTable, etc.). Use parentActivityId on other configure_* tools to add activities inside the loop body. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "collection",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The collection to iterate. Required. e.g. '[\\,\\]' or 'dtEmployees'."
+        },
+        {
+          "name": "collectionType",
+          "type": "string",
+          "required": false,
+          "default": "\"script\"",
+          "description": "How to interpret collection: 'script' (default), 'variable', or 'constant'."
+        },
+        {
+          "name": "item",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional workflow variable to store the current item on each iteration."
+        },
+        {
+          "name": "index",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional workflow variable to store the zero-based index on each iteration."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop/Switch) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_split_string",
+      "description": "Adds or updates a SplitString activity that splits an input string into an array using one or more separators. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "inputString",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The input string to split. Required."
+        },
+        {
+          "name": "inputStringType",
+          "type": "string",
+          "required": false,
+          "default": "\"variable\"",
+          "description": "How to interpret inputString: 'variable' (default), 'constant', or 'script'."
+        },
+        {
+          "name": "separators",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The separator(s) to split by, as an array. Required. e.g. '[\\,\\]'."
+        },
+        {
+          "name": "separatorsType",
+          "type": "string",
+          "required": false,
+          "default": "\"script\"",
+          "description": "How to interpret separators: 'script' (default), 'variable', or 'constant'."
+        },
+        {
+          "name": "subStrings",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Workflow variable that receives the resulting array of substrings. Required."
+        },
+        {
+          "name": "removeEmptyEntries",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, empty entries are removed from the result. Default is false."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop/Switch) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_substring",
+      "description": "Adds or updates a SubString activity that extracts part of a string starting at a zero-based index, optionally for a given length (extracts to the end when length is omitted). action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "sourceString",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The source string to extract a substring from. Required."
+        },
+        {
+          "name": "sourceStringType",
+          "type": "string",
+          "required": false,
+          "default": "\"variable\"",
+          "description": "How to interpret sourceString: 'variable' (default), 'constant', or 'script'."
+        },
+        {
+          "name": "startIndex",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The zero-based start index. Required."
+        },
+        {
+          "name": "startIndexType",
+          "type": "string",
+          "required": false,
+          "default": "\"constant\"",
+          "description": "How to interpret startIndex: 'constant' (default), 'variable', or 'script'."
+        },
+        {
+          "name": "length",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The number of characters to extract. Optional - extracts to the end of the string when omitted."
+        },
+        {
+          "name": "lengthType",
+          "type": "string",
+          "required": false,
+          "default": "\"constant\"",
+          "description": "How to interpret length: 'constant' (default), 'variable', or 'script'."
+        },
+        {
+          "name": "result",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Workflow variable that receives the extracted substring. Required."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop/Switch) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_decision",
+      "description": "Adds or updates a Decision (if/else) activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "condition",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The boolean condition. Required."
+        },
+        {
+          "name": "conditionType",
+          "type": "string",
+          "required": false,
+          "default": "\"script\"",
+          "description": "How to interpret condition. Default is 'script'."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_load_form",
+      "description": "Adds or updates a LoadForm activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'. renderType: 0=MainFrame (default), 1=CurrentFrame, 2=Viewer (requires controlVariable). Map argument names from the target form's client arguments for client workflows, or server arguments for server workflows (resolved automatically from workflowId).",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "moduleId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The module GUID of the target form. Required."
+        },
+        {
+          "name": "modulePath",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The module path / name of the target form. Required."
+        },
+        {
+          "name": "renderType",
+          "type": "int",
+          "required": false,
+          "default": "0",
+          "description": "Render type: 0=MainFrame, 1=CurrentFrame, 2=Viewer. Default 0."
+        },
+        {
+          "name": "keepInBackground",
+          "type": "bool",
+          "required": false,
+          "default": "true",
+          "description": "Keep current form in background instead of closing it. Default true."
+        },
+        {
+          "name": "arguments",
+          "type": "List<Dictionary<string, object>>?",
+          "required": false,
+          "default": "null",
+          "description": "Arguments passed to the loaded form. Each item is an object with: argument (name, required — must match a client/server argument on the target form), value (required), valueExpressionType ('constant', 'variable', or 'script', default 'constant'), dataType (e.g. 'System.String', default 'System.String'), direction ('In', 'Out', or 'InOut', default 'In')."
+        },
+        {
+          "name": "controlVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Control variable name when renderType=2 (Viewer)."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop/Switch condition) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_load_popup_form",
+      "description": "Adds or updates a Load Popup Form activity, which loads a form in a popup dialog. action: 'add' (default) or 'update'. activityId is required when action is 'update'. Map argument names from the target form's client arguments for client workflows, or server arguments for server workflows (resolved automatically from workflowId).",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "moduleId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The module GUID of the target form. Required."
+        },
+        {
+          "name": "modulePath",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The module path / name of the target form. Required."
+        },
+        {
+          "name": "position",
+          "type": "string",
+          "required": false,
+          "default": "\"center\"",
+          "description": "Popup position: 'center' (default), 'center start', 'center end', 'start center', 'end center', 'start', 'start end', 'end start', or 'end'."
+        },
+        {
+          "name": "modal",
+          "type": "bool",
+          "required": false,
+          "default": "true",
+          "description": "Whether the popup is modal. Default true."
+        },
+        {
+          "name": "closeOnEscape",
+          "type": "bool",
+          "required": false,
+          "default": "true",
+          "description": "Close the popup when the Escape key is pressed. Default true."
+        },
+        {
+          "name": "clickOutsideToClose",
+          "type": "bool",
+          "required": false,
+          "default": "true",
+          "description": "Close the popup when clicking outside it. Default true."
+        },
+        {
+          "name": "size",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional popup size as a JSON object (e.g. {\\:{...},\\:{...}})."
+        },
+        {
+          "name": "arguments",
+          "type": "List<Dictionary<string, object>>?",
+          "required": false,
+          "default": "null",
+          "description": "Arguments passed to the loaded form. Each item is an object with: argument (name, required — must match a client/server argument on the target form), value (required), valueExpressionType ('constant', 'variable', or 'script', default 'constant'), dataType (e.g. 'System.String', default 'System.String'), direction ('In', 'Out', or 'InOut', default 'In')."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop/Switch condition) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_close_popup_form",
+      "description": "Adds or updates a Close Popup Form activity, which closes an open popup form. Has no configurable inputs. The workflow type is resolved automatically. The activity must execute inside a form that was opened as a popup.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Supply this to update an existing Close Popup Form activity; omit it to add."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop/Switch condition) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_switch",
+      "description": "Adds or updates a Decision Switch activity (switch/case). The switch evaluates 'expression' and routes to the matching ConditionActivity case. Pass 'conditions' as a list of case objects, each with: value (required — the case value to match), valueType ('constant', 'variable', or 'script', default 'constant'), conditionId (optional explicit ID for the ConditionActivity, useful for later parentActivityId references), label (optional label). A Default case is always appended automatically. After creating the switch, add child activities to a specific case by passing that case's conditionId as parentActivityId in any configure_* tool call. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "expression",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The expression to switch on. Required."
+        },
+        {
+          "name": "expressionType",
+          "type": "string",
+          "required": false,
+          "default": "\"script\"",
+          "description": "How to interpret expression. Default is 'script'."
+        },
+        {
+          "name": "conditions",
+          "type": "List<Dictionary<string, object>>?",
+          "required": false,
+          "default": "null",
+          "description": "List of case objects. Each: { value, valueType?, conditionId?, label? }. A Default case is always added automatically."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_condition",
+      "description": "Adds or updates a ConditionActivity case inside a Decision Switch. When adding, parentActivityId must be the SwitchActivity ID; the case is inserted before Default. To nest activities inside a case, pass that case's conditionId as parentActivityId in configure_* tools.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The ID of the parent SwitchActivity to nest inside. Required when action is 'add'."
+        },
+        {
+          "name": "conditionValue",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The case value to match against the switch expression. Required."
+        },
+        {
+          "name": "conditionValueType",
+          "type": "string",
+          "required": false,
+          "default": "\"constant\"",
+          "description": "How to interpret conditionValue. Default is 'constant'."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_date_difference",
+      "description": "Adds or updates a DateTime Difference activity. Calculates the difference between two date expressions and stores the result in a workflow variable. interval: 0=millisecond, 1=second, 2=minute, 3=hour, 4=day, 5=week, 6=month, 7=year. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "interval",
+          "type": "int",
+          "required": false,
+          "default": "7",
+          "description": "Unit of difference: 0=millisecond, 1=second, 2=minute, 3=hour, 4=day, 5=week, 6=month, 7=year. Default is 7 (year)."
+        },
+        {
+          "name": "startDate",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Start date expression (e.g. 'DatePicker1.value'). Required."
+        },
+        {
+          "name": "startDateType",
+          "type": "string",
+          "required": false,
+          "default": "\"script\"",
+          "description": "How to interpret startDate: 'script' (default), 'variable', or 'constant'."
+        },
+        {
+          "name": "endDate",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "End date expression (e.g. 'varCurrent'). Required."
+        },
+        {
+          "name": "endDateType",
+          "type": "string",
+          "required": false,
+          "default": "\"variable\"",
+          "description": "How to interpret endDate: 'variable' (default), 'script', or 'constant'."
+        },
+        {
+          "name": "outputVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Name of the workflow variable to store the result. Required."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_get_current_datetime",
+      "description": "Adds or updates a Get Current DateTime activity. Captures the current date/time in the specified time zone into a workflow variable. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "timeZone",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "IANA/Windows timezone name (e.g. 'India Standard Time', 'UTC', 'Local'). Default is 'UTC'."
+        },
+        {
+          "name": "outputVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Name of the workflow variable to store the result. Required."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_get_device_info",
+      "description": "Adds or updates a Get Device Info activity. Captures device, browser and screen information into workflow variables. Provide a variable name only for each output you want to capture; omit the rest. Workflow type is resolved automatically from workflowId. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "deviceVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Variable to receive the device type ('Phone'/'Tablet'/'Computer')."
+        },
+        {
+          "name": "isPhoneVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Variable to receive whether the device is a phone (boolean)."
+        },
+        {
+          "name": "isTabletVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Variable to receive whether the device is a tablet (boolean)."
+        },
+        {
+          "name": "isComputerVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Variable to receive whether the device is a computer/laptop (boolean)."
+        },
+        {
+          "name": "runningInVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Variable to receive where the form runs (Browser/App)."
+        },
+        {
+          "name": "isAppVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Variable to receive whether running in a mobile app WebView (boolean)."
+        },
+        {
+          "name": "screenWidthVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Variable to receive the screen width in pixels (number)."
+        },
+        {
+          "name": "screenHeightVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Variable to receive the screen height in pixels (number)."
+        },
+        {
+          "name": "browserInfoVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Variable to receive the browser agent information."
+        },
+        {
+          "name": "operatingSystemVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Variable to receive the operating system name."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_form_validation",
+      "description": "Adds or updates a FormValidation (Check Form Validation) activity. Checks form validation and stores the boolean result in a variable. Workflow type is resolved automatically from workflowId. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "isValidVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Workflow variable to receive the validation result (boolean). Required."
+        },
+        {
+          "name": "groupName",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional validation group name value."
+        },
+        {
+          "name": "groupNameType",
+          "type": "string",
+          "required": false,
+          "default": "\"constant\"",
+          "description": "How to interpret groupName: 'constant' (default), 'variable', or 'script'."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_set_control_state",
+      "description": "Adds or updates a Set Control State activity. Applies a custom state to one or more controls. Workflow type is resolved automatically from workflowId. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "controls",
+          "type": "List<Dictionary<string, object>>?",
+          "required": false,
+          "default": "null",
+          "description": "Target controls. Required. Each item: { id, name }. Example: [{\\:\\,\\:\\}]."
+        },
+        {
+          "name": "stateId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Custom state to apply. Required. Accepts the state NAME (e.g. 'new') or its id. Built-in interaction states (disabled, readonly, enabled) are also accepted. Must be defined on all target controls."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label. Defaults to 'Set Control State: {control names}'."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_remove_control_state",
+      "description": "Adds or updates a Remove Control State activity. Removes a custom state from one or more controls. Workflow type is resolved automatically from workflowId. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "controls",
+          "type": "List<Dictionary<string, object>>?",
+          "required": false,
+          "default": "null",
+          "description": "Target controls. Required. Each item: { id, name }. Example: [{\\:\\,\\:\\}]."
+        },
+        {
+          "name": "stateId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Custom state to remove. Required. Accepts the state NAME (e.g. 'new') or its id. Built-in interaction states (disabled, readonly, enabled) are also accepted. Must be defined on all target controls."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label. Defaults to 'Remove Control State: {control names}'."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_continue",
+      "description": "Adds or updates a Continue activity. Continue skips the remaining activities in the current loop iteration. The workflow type is resolved automatically. The activity must execute inside a loop.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Supply this to update an existing Continue activity; omit it to add."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID. For valid execution, place Continue inside a Loop or ForEach activity."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_finally",
+      "description": "Adds or updates the scheduled Finally block of a client or server workflow. Activities nested under this block run after the main workflow, whether it succeeds or fails. Use the returned activity ID as parentActivityId when adding child activities.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Supply this to update an existing Finally block; omit it to add."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label. Defaults to 'Finally'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_on_error",
+      "description": "Adds or updates the scheduled On Error block of a client or server workflow. Its child activities run when the main workflow throws an unhandled error. Use the returned activity ID as parentActivityId when adding child activities.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "errorVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional workflow variable that receives the caught exception."
+        },
+        {
+          "name": "detachScreenshot",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "Server workflows only. When true, detaches the screenshot from the captured error. Default is false."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Supply this to update an existing On Error block; omit it to add."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label. Defaults to 'On Error'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1223 @@
+{
+  "category": "FormControlsTool",
+  "tool_count": 24,
+  "tools": [
+    {
+      "tool_name": "get_preview_html_css",
+      "description": "Gets the exact browser-rendered HTML and CSS for the active form from the silent preview runtime. Use this after creating or styling controls when you need AI to inspect the final DOM/CSS. Returns separate html and css fields, including rendered child form content and font/icon support. If the result reports success=false or a loading/timeout preview error, retry this tool once because the silent preview may still be rendering.",
+      "parameters": []
+    },
+    {
+      "tool_name": "get_preview_screenshot",
+      "description": "Captures a full-content PNG screenshot of the active form from the silent preview runtime and returns it as an image data URL. Use this when AI needs a visual check of layout, spacing, colors, fonts, and icons after changes. If the result reports success=false or a loading/timeout preview error, retry this tool once because the silent preview may still be rendering.",
+      "parameters": []
+    },
+    {
+      "tool_name": "get_control",
+      "description": "Returns the full JSON definition of a single control by its ID. Use to inspect a specific control's current properties.",
+      "parameters": [
+        {
+          "name": "controlId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The unique identifier of the control."
+        }
+      ]
+    },
+    {
+      "tool_name": "list_control_ids",
+      "description": "Returns the IDs of every control in the active form. Use as a quick inventory before calling get_control on a specific one.",
+      "parameters": []
+    },
+    {
+      "tool_name": "list_controls",
+      "description": "Returns basic details for every control in the active form: controlId, controlName, and controlType.",
+      "parameters": []
+    },
+    {
+      "tool_name": "get_control_schema",
+      "description": "Returns the raw JSON schema for a control type — a developer reference tool. Not needed during normal form building; the configure* tools already encode all required parameters.",
+      "parameters": [
+        {
+          "name": "controlType",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The type of form control (for example: Button, TextBox, Dropdown)."
+        }
+      ]
+    },
+    {
+      "tool_name": "list_control_section_properties",
+      "description": "Lists the section names and section property metadata for a control type. Use this before configuring section styles or section properties so AI can understand what each section property changes and whether it is a style or a regular property.",
+      "parameters": [
+        {
+          "name": "controlType",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The control type to inspect, for example CheckBoxGroup, Dropdown, DatePicker, or TableViewer."
+        }
+      ]
+    },
+    {
+      "tool_name": "delete_control",
+      "description": "Deletes one or more controls from the current form using their control IDs.",
+      "parameters": [
+        {
+          "name": "controlIds",
+          "type": "string[]",
+          "required": true,
+          "default": null,
+          "description": "The unique identifiers of the controls to delete. Pass one or more control IDs."
+        }
+      ]
+    },
+    {
+      "tool_name": "get_all_control_content",
+      "description": "Returns all controls with id, name, parentId, order, row, and column.",
+      "parameters": []
+    },
+    {
+      "tool_name": "configure_styles",
+      "description": "Configures the same styles on one or more controls. Unsupported style groups are skipped per control by the client.",
+      "parameters": [
+        {
+          "name": "controlIds",
+          "type": "string[]",
+          "required": true,
+          "default": null,
+          "description": "The unique identifiers of the controls to style. Pass one or more control IDs."
+        },
+        {
+          "name": "width",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "height",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "minHeight",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "maxHeight",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "minWidth",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "maxWidth",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "overflow",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "marginTop",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "marginBottom",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "marginLeft",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "marginRight",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "paddingTop",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "paddingBottom",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "paddingLeft",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "paddingRight",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "borderWidth",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "borderRadius",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "borderColor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "borderStyle",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "backgroundColor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "fontSize",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "fontWeight",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "fontFamily",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "fontColor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "textAlign",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "letterSpacing",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "line_height",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "text_indent",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "opacity",
+          "type": "double?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "cursor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "boxOffsetX",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": "Box shadow offset X"
+        },
+        {
+          "name": "boxOffsetY",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": "Box shadow offset Y"
+        },
+        {
+          "name": "boxBlurRadius",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": "Box shadow blur radius"
+        },
+        {
+          "name": "boxSpreadRadius",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": "Box shadow spread radius"
+        },
+        {
+          "name": "boxShadowColor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Box shadow color"
+        },
+        {
+          "name": "boxInset",
+          "type": "bool?",
+          "required": false,
+          "default": "null",
+          "description": "Box shadow inset"
+        },
+        {
+          "name": "textOffsetX",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": "Text shadow offset X"
+        },
+        {
+          "name": "textOffsetY",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": "Text shadow offset Y"
+        },
+        {
+          "name": "textBlurRadius",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": "Text shadow blur radius"
+        },
+        {
+          "name": "textSpreadRadius",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": "Text shadow spread radius"
+        },
+        {
+          "name": "textShadowColor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Text shadow color"
+        },
+        {
+          "name": "textInset",
+          "type": "bool?",
+          "required": false,
+          "default": "null",
+          "description": "Text shadow inset"
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_section_styles",
+      "description": "Configures styles on a named section inside one or more controls, such as the checkbox or label section of a CheckBoxGroup. Use list_control_section_properties first to find valid section names and which section properties have type 'style'.",
+      "parameters": [
+        {
+          "name": "controlIds",
+          "type": "string[]",
+          "required": true,
+          "default": null,
+          "description": "The unique identifiers of the controls to style. Pass one or more control IDs of the same compatible control type."
+        },
+        {
+          "name": "sectionName",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The section name inside the control to style, for example 'checkbox', 'label', 'checkBoxItem', 'icon', or 'clearIcon'. Use list_control_section_properties to discover valid names."
+        },
+        {
+          "name": "width",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "height",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "minHeight",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "maxHeight",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "minWidth",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "maxWidth",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "overflow",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "marginTop",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "marginBottom",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "marginLeft",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "marginRight",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "paddingTop",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "paddingBottom",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "paddingLeft",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "paddingRight",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "borderWidth",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "borderRadius",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "borderColor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "borderStyle",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "backgroundColor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "fontSize",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "fontWeight",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "fontFamily",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "fontColor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "textAlign",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "letterSpacing",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "line_height",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "text_indent",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "opacity",
+          "type": "double?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "cursor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "boxOffsetX",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": "Box shadow offset X"
+        },
+        {
+          "name": "boxOffsetY",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": "Box shadow offset Y"
+        },
+        {
+          "name": "boxBlurRadius",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": "Box shadow blur radius"
+        },
+        {
+          "name": "boxSpreadRadius",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": "Box shadow spread radius"
+        },
+        {
+          "name": "boxShadowColor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Box shadow color"
+        },
+        {
+          "name": "boxInset",
+          "type": "bool?",
+          "required": false,
+          "default": "null",
+          "description": "Box shadow inset"
+        },
+        {
+          "name": "textOffsetX",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": "Text shadow offset X"
+        },
+        {
+          "name": "textOffsetY",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": "Text shadow offset Y"
+        },
+        {
+          "name": "textBlurRadius",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": "Text shadow blur radius"
+        },
+        {
+          "name": "textSpreadRadius",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": "Text shadow spread radius"
+        },
+        {
+          "name": "textShadowColor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Text shadow color"
+        },
+        {
+          "name": "textInset",
+          "type": "bool?",
+          "required": false,
+          "default": "null",
+          "description": "Text shadow inset"
+        },
+        {
+          "name": "additionalStyles",
+          "type": "JsonObject?",
+          "required": false,
+          "default": "null",
+          "description": "Additional section style properties not covered by the common style parameters. Use only properties listed by list_control_section_properties with type 'style', for example {\\:\\}."
+        }
+      ]
+    },
+    {
+      "tool_name": "clear_styles",
+      "description": "Clears style properties from one or more controls. When includeSectionStyles is true, also clears style properties inside control sections.",
+      "parameters": [
+        {
+          "name": "controlIds",
+          "type": "string[]",
+          "required": true,
+          "default": null,
+          "description": "The unique identifiers of the controls whose styles should be cleared."
+        },
+        {
+          "name": "includeSectionStyles",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, also clears style properties inside control sections."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_parent_properties",
+      "description": "Preferred tool for moving or repositioning an existing control inside a parent container. This updates the control's parent container context and parentProperties in one operation, using placement rules that match the immediate parentType. Use it to place a control in Grid, StackPanel, Form, Tab, Accordion, ConditionalViewer, or Popover. Supply the target parentId and parentType, then provide only the parameter group for that parent type: Grid uses row/column/span/alignment, StackPanel/Form uses order and flex, Tab uses tabId, Accordion uses panelId, ConditionalViewer uses conditionId, and Popover uses popoverSection. Leave all parameters for other parent types null.",
+      "parameters": [
+        {
+          "name": "controlId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The unique ID of the child control whose parentProperties should be updated. This must be the 'id' value returned when the control was created."
+        },
+        {
+          "name": "parentId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The unique ID of the parent container that owns this control. This must be the 'id' of the immediate parent container (Grid, StackPanel, Tab, Accordion, ConditionalViewer, or Popover) inside which the control is placed. Used to correctly resolve placement and re-render the parent after the update."
+        },
+        {
+          "name": "parentType",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The type of the immediate parent container that owns this control. Accepted values: 'Grid' — table-layout container with fixed rows and columns; 'StackPanel' — linear flex container (row or column direction); 'Form' — top-level form layout, behaves like StackPanel for ordering; 'Tab' — tabbed container where each child lives inside a specific tab panel; 'Accordion' — collapsible-panel container where each child lives inside a specific panel; 'ConditionalViewer' — conditional container where each child is tied to a condition branch; 'Popover' — floating overlay container with a trigger region and a popup content region."
+        },
+        {
+          "name": "row",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": "GRID ONLY — 1-based row index at which the control should be placed inside the Grid. Required when parentType is 'Grid'. Ignored for all other parent types."
+        },
+        {
+          "name": "column",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": "GRID ONLY — 1-based column index at which the control should be placed inside the Grid. Required when parentType is 'Grid'. Ignored for all other parent types."
+        },
+        {
+          "name": "rowSpan",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": "GRID ONLY — Number of consecutive rows the control should span inside the Grid. Omit (leave null) when the control occupies only a single row. Only valid when parentType is 'Grid'."
+        },
+        {
+          "name": "columnSpan",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": "GRID ONLY — Number of consecutive columns the control should span inside the Grid. Omit (leave null) when the control occupies only a single column. Only valid when parentType is 'Grid'."
+        },
+        {
+          "name": "alignmentHorizontal",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "GRID ONLY — Horizontal alignment of the control within its grid cell. Accepted values: 'start' | 'center' | 'end' | 'stretch'. Omit when default alignment is acceptable. Only valid when parentType is 'Grid'."
+        },
+        {
+          "name": "alignmentVertical",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "GRID ONLY — Vertical alignment of the control within its grid cell. Accepted values: 'start' | 'center' | 'end' | 'stretch'. Omit when default alignment is acceptable. Only valid when parentType is 'Grid'."
+        },
+        {
+          "name": "order",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": "STACKPANEL / FORM ONLY — 1-based display order of the control within the StackPanel or Form. Lower numbers are rendered first. Required when parentType is 'StackPanel' or 'Form'. Ignored for all other parent types."
+        },
+        {
+          "name": "flexGrow",
+          "type": "double?",
+          "required": false,
+          "default": "null",
+          "description": "STACKPANEL / FORM ONLY — CSS flex-grow factor. Specifies how much free space this control claims relative to its siblings. 0 = do not grow (default); 1 = absorb all available space; higher values claim proportionally more. Only valid when parentType is 'StackPanel' or 'Form'."
+        },
+        {
+          "name": "flexShrink",
+          "type": "double?",
+          "required": false,
+          "default": "null",
+          "description": "STACKPANEL / FORM ONLY — CSS flex-shrink factor. Specifies how much this control shrinks relative to siblings when space is tight. 1 = shrink proportionally (default); 0 = never shrink. Only valid when parentType is 'StackPanel' or 'Form'."
+        },
+        {
+          "name": "tabId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "TAB ONLY — The 'id' of the Tab item (panel) inside which this control should be rendered. Must exactly match one of the tab item IDs defined on the parent Tab control. Required when parentType is 'Tab'. Ignored for all other parent types."
+        },
+        {
+          "name": "panelId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "ACCORDION ONLY — The 'id' of the Accordion panel inside which this control should be rendered. Must exactly match one of the panel IDs defined on the parent Accordion control (e.g. 'panel-1'). Required when parentType is 'Accordion'. Ignored for all other parent types."
+        },
+        {
+          "name": "conditionId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "CONDITIONALVIEWER ONLY — The conditionId of the branch inside which this control should render. Must exactly match one of the 'conditionId' values of the conditional branches defined on the parent ConditionalViewer control (e.g. '_abc123...'). Required when parentType is 'ConditionalViewer'. Ignored for all other parent types."
+        },
+        {
+          "name": "popoverSection",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "POPOVER ONLY — The rendering region inside the Popover where this control belongs. Accepted values: 'trigger' — the visible element the user clicks or hovers to open the popover; 'popup'   — the floating panel content shown after the popover is opened. Required when parentType is 'Popover'. Ignored for all other parent types."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_tooltip",
+      "description": "Adds or updates a Tooltip addon on a control. Displays a hint message when the user hovers over the control.",
+      "parameters": [
+        {
+          "name": "controlId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "ID of the control to attach the tooltip to."
+        },
+        {
+          "name": "tooltipTitle",
+          "type": "string",
+          "required": false,
+          "default": "\"Tooltip text here\"",
+          "description": "Text displayed inside the tooltip."
+        },
+        {
+          "name": "tooltipPosition",
+          "type": "string",
+          "required": false,
+          "default": "\"below\"",
+          "description": "Position of the tooltip relative to the control: above, below, left, right."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_validation",
+      "description": "Adds or updates a validation addon on a control. Use configure_validation_placeholder first to create the placeholder control, then reference its ID here via placeholderId. Attach to a control via parentStackId.",
+      "parameters": [
+        {
+          "name": "controlId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The ID of the control to configure validation."
+        },
+        {
+          "name": "placeholderId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "ID of the ValidationPlaceholder control where error messages will be displayed."
+        },
+        {
+          "name": "groupName",
+          "type": "string",
+          "required": false,
+          "default": "\"General\"",
+          "description": "Group name for the validation (default: 'General')."
+        },
+        {
+          "name": "parentStackId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "ID of the control stack to attach validation to."
+        },
+        {
+          "name": "validators",
+          "type": "List<Dictionary<string, object>>?",
+          "required": false,
+          "default": "null",
+          "description": "List of validators. Each validator is a JSON object with 'type' (string) and 'param' (object). \\n\\nSupported validator types and their param fields:\\n\\n• 'Required'\\n  param: { message: string }\\n  Example: {\\:\\,\\:{\\:\\}}\\n\\n• 'CharacterLength'\\n  param: { minLength: number|null, maxLength: number|null, message: string }\\n  Supports placeholders {minLength} and {maxLength} in the message.\\n  Example: {\\:\\,\\:{\\:3,\\:50,\\:\\}}\\n\\n• 'Regex'\\n  param: { regexVal: string, message: string }\\n  Example: {\\:\\,\\:{\\:\\,\\:\\}}\\n\\n• 'Range'\\n  param: { minValue: number|null, maxValue: number|null, message: string }\\n  Supports placeholders {min} and {max} in the message.\\n  Example: {\\:\\,\\:{\\:1,\\:100,\\:\\}}\\n\\n• 'PasswordPolicy'\\n  param: { minLength?: number|null, maxLength?: number|null, requireUppercase?: bool, requireLowercase?: bool, requireNumbers?: bool, requireSpecialChars?: bool, specialChars?: string, prohibitCommonPasswords?: bool, prohibitUserInfo?: bool, includeCharTypesInMessage?: bool, message: string }\\n  Example: {\\:\\,\\:{\\:8,\\:true,\\:true,\\:\\}}\\n\\n• 'FileType'\\n  param: { mode: 'allow'|'block', allowedExtensions: string[]|null, blockedExtensions: string[]|null, caseSensitive: bool, message: string }\\n  Example: {\\:\\,\\:{\\:\\,\\:[\\,\\],\\:null,\\:false,\\:\\}}\\n\\n• 'FileSize'\\n  param: { minSize: number|null, minUnit: 'KB'|'MB'|'GB', maxSize: number|null, maxUnit: 'KB'|'MB'|'GB', validateEachFile: bool, message: string }\\n  Example: {\\:\\,\\:{\\:null,\\:\\,\\:5,\\:\\,\\:true,\\:\\}}\\n\\n• 'DateRange'\\n  param: { useRelative?: bool, minDate?: string|null, maxDate?: string|null, minOffset?: number|null, maxOffset?: number|null, minOffsetUnit?: 'day'|'month'|'year', maxOffsetUnit?: 'day'|'month'|'year', allowToday?: bool, message: string }\\n  Use absolute dates (minDate/maxDate as ISO strings) or relative offsets (minOffset/maxOffset with unit). Set useRelative: true for relative mode.\\n  Example (absolute): {\\:\\,\\:{\\:false,\\:\\,\\:\\,\\:true,\\:\\}}\\n  Example (relative): {\\:\\,\\:{\\:true,\\:0,\\:\\,\\:1,\\:\\,\\:true,\\:\\}}\\n\\n• 'InList'\\n  param: { message: string }\\n  Validates that the value exists in the bound list.\\n\\n• 'NotInList'\\n  param: { message: string }\\n  Validates that the value does not exist in the bound list."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_menu",
+      "description": "Adds or updates a Menu addon on a control. Defines a list of menu items and their display position.",
+      "parameters": [
+        {
+          "name": "controlId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The ID of the control to configure validation."
+        },
+        {
+          "name": "items",
+          "type": "List<Dictionary<string, object>>",
+          "required": true,
+          "default": null,
+          "description": "List of menu items. Each item is a dict with 'name' (string) and 'id' (string). Example: [{\\:\\,\\:\\},{\\:\\,\\:\\}]"
+        },
+        {
+          "name": "position",
+          "type": "string",
+          "required": false,
+          "default": "\"left\"",
+          "description": "Position of the menu relative to the control: left, right, top, bottom."
+        }
+      ]
+    },
+    {
+      "tool_name": "get_supported_addons",
+      "description": "Returns the addons that can be attached to a control, filtered by the control's categories (e.g. AData for inputs, AdataTrigger for buttons).",
+      "parameters": [
+        {
+          "name": "controlId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The ID of the control to list supported addons for."
+        }
+      ]
+    },
+    {
+      "tool_name": "get_configured_addons",
+      "description": "Returns the addons currently configured on a control, including their properties.",
+      "parameters": [
+        {
+          "name": "controlId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The ID of the control to get configured addons for."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_control_addon",
+      "description": "Adds, updates, or deletes a control addon using the designer addon pipeline. Use get_supported_addons first to find valid addon names for the control type. Known addons include Tooltip, Validation, Menu, AData, AdataTrigger, AdataFillList/AdataTableViewer (use configure_fill_list), and AdataListActions.",
+      "parameters": [
+        {
+          "name": "controlId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The ID of the control to configure the addon on."
+        },
+        {
+          "name": "addonName",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The addon name (e.g. 'AData', 'AdataTrigger', 'Tooltip', 'Validation', 'Menu')."
+        },
+        {
+          "name": "action",
+          "type": "string",
+          "required": false,
+          "default": "\"add\"",
+          "description": "The action to perform. Accepted values: 'add', 'update', or 'delete'."
+        },
+        {
+          "name": "properties",
+          "type": "JsonObject?",
+          "required": false,
+          "default": "null",
+          "description": "Addon properties as a JSON object. Required for add/update when setting configuration."
+        }
+      ]
+    },
+    {
+      "tool_name": "get_supported_triggers",
+      "description": "Returns the supported triggers for a control.",
+      "parameters": [
+        {
+          "name": "controlId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The ID of the control to get the supported triggers for."
+        },
+        {
+          "name": "triggerType",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The type of triggers to return. Accepted values: 'client' for client-side triggers, 'server' for server-side triggers. Optional; if omitted, returns all triggers."
+        }
+      ]
+    },
+    {
+      "tool_name": "get_configured_triggers",
+      "description": "Returns the configured triggers for a control.",
+      "parameters": [
+        {
+          "name": "controlId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The ID of the control to get the configured triggers for."
+        },
+        {
+          "name": "triggerType",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The type of triggers to return. Accepted values: 'client' for client-side triggers, 'server' for server-side triggers. Optional; if omitted, returns all triggers."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_trigger",
+      "description": "Adds, updates, or deletes a trigger on a control. For add: workflowId and triggerName are required. For update/delete: provide triggerId, or workflowId with triggerName.",
+      "parameters": [
+        {
+          "name": "controlId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The ID of the control to configure the trigger on."
+        },
+        {
+          "name": "triggerType",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The type of trigger to configure. Accepted values: 'client' for client-side triggers, 'server' for server-side triggers."
+        },
+        {
+          "name": "action",
+          "type": "string",
+          "required": false,
+          "default": "\"add\"",
+          "description": "The action to perform on the trigger. Accepted values: 'add', 'update', or 'delete'."
+        },
+        {
+          "name": "workflowId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The workflow ID to run when the trigger fires. Required when action is 'add'."
+        },
+        {
+          "name": "triggerName",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The event that activates the trigger (e.g. 'Clicked'). Required when action is 'add'."
+        },
+        {
+          "name": "triggerId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The trigger ID. Use to identify a trigger for update/delete. Auto-generated on add."
+        },
+        {
+          "name": "addonName",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Addon name when the trigger belongs to a control addon."
+        },
+        {
+          "name": "section",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Section name for section-scoped triggers."
+        },
+        {
+          "name": "sectionId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Section ID for section-scoped triggers."
+        },
+        {
+          "name": "flushType",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": "When changes are flushed (server only). 0 = Request, 1 = Workflow, 2 = Activity (default)."
+        },
+        {
+          "name": "requireClientValidation",
+          "type": "bool?",
+          "required": false,
+          "default": "null",
+          "description": "If true, the trigger runs only after client-side validation passes."
+        },
+        {
+          "name": "isDisabled",
+          "type": "bool?",
+          "required": false,
+          "default": "null",
+          "description": "If true, the trigger is disabled."
+        }
+      ]
+    },
+    {
+      "tool_name": "get_control_property",
+      "description": "Retrieves a property value on a control. Supports section-scoped properties if section is provided.",
+      "parameters": [
+        {
+          "name": "controlId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The unique identifier of the control."
+        },
+        {
+          "name": "propertyName",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The name of the property to read."
+        },
+        {
+          "name": "section",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional section key (e.g. 'menu', 'menuItem') within the control's properties."
+        },
+        {
+          "name": "state",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional control state (e.g. 'hover', 'none')."
+        },
+        {
+          "name": "breakpoint",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional responsive breakpoint key."
+        }
+      ]
+    },
+    {
+      "tool_name": "set_control_property",
+      "description": "Sets a property value on a control. Supports section-scoped properties if section is provided.",
+      "parameters": [
+        {
+          "name": "controlId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The unique identifier of the control."
+        },
+        {
+          "name": "propertyName",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The name of the property to write."
+        },
+        {
+          "name": "value",
+          "type": "JsonNode",
+          "required": true,
+          "default": null,
+          "description": "The value to assign. Can be a string, boolean, number, array, or object."
+        },
+        {
+          "name": "section",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional section key (e.g. 'menu', 'menuItem') within the control's properties."
+        },
+        {
+          "name": "state",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional control state (e.g. 'hover', 'none')."
+        },
+        {
+          "name": "breakpoint",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional responsive breakpoint key."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "category": "ClientWorkflowActivitiesTool",
+  "tools": [
+    {
+      "tool_name": "configure_set_dynamic_control_property",
+      "description": "Adds or updates a SetDynamicControlProperty activity in a client workflow. Sets a property on a control referenced by a variable at runtime. The value shape depends on the property editor: use valueType='json' for complex objects (size, background, border) or valueType='constant'/'variable'/'script' for expression-backed values (text, visible). Use valueType='raw' to pass a pre-built value/expression JSON object. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "controlVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Workflow variable that holds the control reference. Required."
+        },
+        {
+          "name": "controlType",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The control type, e.g. 'TextArea', 'Button'. Required."
+        },
+        {
+          "name": "propertyName",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The property name to set, e.g. 'visible', 'enabled', 'text'. Required."
+        },
+        {
+          "name": "editorId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The editor GUID for this property (from control property metadata). Required."
+        },
+        {
+          "name": "value",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Property value. Required. For valueType='json': JSON object string. For valueType='constant'/'variable'/'script': the literal, variable name, or script text. For valueType='raw': complete value node JSON."
+        },
+        {
+          "name": "valueType",
+          "type": "string",
+          "required": false,
+          "default": "\"json\"",
+          "description": "How to interpret value: 'json' (default), 'constant', 'variable', 'script', or 'raw'."
+        },
+        {
+          "name": "valueDataType",
+          "type": "string?",
+          "required": false,
+          "default": "\"string\"",
+          "description": "Optional data type when valueType is 'constant', e.g. 'string', 'boolean', 'number'. Default 'string'."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_url_encode_decode",
+      "description": "Adds or updates a UrlEncodeDecode activity in a client workflow. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "operation",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Operation to perform: 'Encode' or 'Decode'. Required."
+        },
+        {
+          "name": "inputText",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The input text value. Required."
+        },
+        {
+          "name": "inputTextType",
+          "type": "string",
+          "required": false,
+          "default": "\"variable\"",
+          "description": "How to interpret inputText: 'constant', 'variable', or 'script'. Default 'variable'."
+        },
+        {
+          "name": "resultTarget",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The variable name to store the result. Required."
+        },
+        {
+          "name": "resultTargetType",
+          "type": "string",
+          "required": false,
+          "default": "\"variable\"",
+          "description": "How to interpret resultTarget: 'constant', 'variable', or 'script'. Default 'variable'."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_delay",
+      "description": "Adds or updates a Delay activity in a client workflow. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "delay",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Delay value in milliseconds. Required."
+        },
+        {
+          "name": "delayType",
+          "type": "string",
+          "required": false,
+          "default": "\"constant\"",
+          "description": "How to interpret delay: 'constant' (default), 'variable', or 'script'."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    }
+  ]
+}

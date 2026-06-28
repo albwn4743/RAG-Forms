@@ -1,0 +1,1183 @@
+{
+  "category": "ServerWorkflowActivitiesTool",
+  "tools": [
+    {
+      "tool_name": "configure_set_control_property",
+      "description": "",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "elements",
+          "type": "List<Dictionary<string, object>>?",
+          "required": false,
+          "default": "null",
+          "description": "Target controls. Required. Each item: { id, name }. Example: [{\\:\\,\\:\\}]."
+        },
+        {
+          "name": "propertyName",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "width",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "height",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "minHeight",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "maxHeight",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "minWidth",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "maxWidth",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "overflow",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "marginTop",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "marginBottom",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "marginLeft",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "marginRight",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "paddingTop",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "paddingBottom",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "paddingLeft",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "paddingRight",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "borderWidth",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "borderRadius",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "borderColor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "borderStyle",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "backgroundColor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "fontSize",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "fontWeight",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "fontFamily",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "fontColor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "textAlign",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "letterSpacing",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "line_height",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "text_indent",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "opacity",
+          "type": "double?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "cursor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "boxOffsetX",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "boxOffsetY",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "boxBlurRadius",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "boxSpreadRadius",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "boxShadowColor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "boxInset",
+          "type": "bool?",
+          "required": false,
+          "default": "null",
+          "description": "When true, renders an inset box shadow."
+        },
+        {
+          "name": "textOffsetX",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "textOffsetY",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "textBlurRadius",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "textSpreadRadius",
+          "type": "ISize?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "textShadowColor",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "textInset",
+          "type": "bool?",
+          "required": false,
+          "default": "null",
+          "description": "When true, renders an inset text shadow."
+        },
+        {
+          "name": "visible",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "isHideColor",
+          "type": "bool?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label. Defaults to 'Set Control Property: {control names}'."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_add_control_item",
+      "description": "Adds or updates an AddControlItem activity in a server workflow. Populates a list/grid control with items from a variable. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "itemsVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Workflow variable holding the items to add. Required."
+        },
+        {
+          "name": "mapType",
+          "type": "string",
+          "required": false,
+          "default": "\"multiple\"",
+          "description": "Mapping type: 'multiple' (default) or 'single'."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_json_array_to_data_table",
+      "description": "Adds or updates a JsonArrayToDataTable activity in a server workflow. Converts a JSON array string into a DataTable using column mappings (JSON key -> DataTable column). action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "jsonArray",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The JSON array string or expression to convert. Required."
+        },
+        {
+          "name": "jsonArrayType",
+          "type": "string",
+          "required": false,
+          "default": "\"script\"",
+          "description": "jsonArray type: 'script' (default), 'variable', or 'constant'."
+        },
+        {
+          "name": "columnMappings",
+          "type": "List<JsonColumnMappingInput>?",
+          "required": false,
+          "default": "null",
+          "description": "Column mappings. Required, at least one. Each item: { jsonKey, columnName, dataType?, include? }. dataType one of String, Int32, Int64, Double, Boolean, DateTime, Decimal (default String). include defaults to true."
+        },
+        {
+          "name": "sampleJson",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional sample JSON stored with the configuration for the designer editor preview."
+        },
+        {
+          "name": "resultVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional workflow variable to receive the resulting DataTable."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_delete_control_item",
+      "description": "Adds or updates a DeleteControlItem activity in a server workflow. Removes a specific item from a list/grid/repeater control by index. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "control",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Target control name (e.g. 'Repeater1', 'Grid1'). Required."
+        },
+        {
+          "name": "index",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Zero-based index of the item to remove. Required. e.g. '0' or 'rowIndex'."
+        },
+        {
+          "name": "indexType",
+          "type": "string",
+          "required": false,
+          "default": "\"constant\"",
+          "description": "How to interpret index: 'constant' (default), 'variable', or 'script'."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_fill_data",
+      "description": "Adds or updates a Fill Control activity in a server workflow. Fills a list/grid/repeater/table control with items from a workflow variable. Column mappings are built automatically per control type (ListMapper, TableViewerMapper, RepeaterFillDataMapper, etc.). Omit columnMappings to map each column using value mode (source field = column name). For Repeater controls, each mapping requires column (child control ID) and propertyName. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "itemsVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Workflow variable holding the items to fill (DataTable, list, etc.). Required."
+        },
+        {
+          "name": "controlId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Target control ID. Required. Must support fill-data (Dropdown, TableViewer, Repeater, etc.)."
+        },
+        {
+          "name": "columnMappings",
+          "type": "List<Dictionary<string, object>>?",
+          "required": false,
+          "default": "null",
+          "description": "Optional column mappings. Each item: { column, value?, expression?, expressionType?, propertyName? }. column is the target fill column (or child control ID for Repeater). value (or field/sourceColumn) is the source DataTable/list field name — emits { value: 'Name' }. Use value (or field) when the source field differs from the target column name. column with no value/expression is included unmapped; use { \\:\\,\\:\\ } for same-name mapping. Use expression only for script mappings e.g. data('Name'). Example: [{\\:\\,\\:\\},{\\:\\,\\:\\},{\\:\\}]."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_get_file_control_content",
+      "description": "Adds or updates a Get File Control Content activity in a server workflow. Retrieves uploaded file content from a FileUpload control and makes it available on the server. Must run before any activity that uses the file content. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "controlId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The FileUpload control ID. Required"
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_export_as_excel",
+      "description": "Adds or updates an Export to Excel activity in a server workflow. Exports a DataTable to XLSX or CSV. Use outputType='download', 'variable', or 'both'. When outputType is 'variable' or 'both', outputFileVariable is required. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "data",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "DataTable source. Required. Usually a workflow variable name."
+        },
+        {
+          "name": "dataType",
+          "type": "string",
+          "required": false,
+          "default": "\"variable\"",
+          "description": "How to interpret data: 'variable' (default), 'script', or 'constant'."
+        },
+        {
+          "name": "fileName",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Generated file name without extension. Required."
+        },
+        {
+          "name": "fileNameType",
+          "type": "string",
+          "required": false,
+          "default": "\"constant\"",
+          "description": "How to interpret fileName: 'constant' (default), 'variable', or 'script'."
+        },
+        {
+          "name": "fileExtension",
+          "type": "string",
+          "required": false,
+          "default": "\"xlsx\"",
+          "description": "File format: 'xlsx' (default) or 'csv'."
+        },
+        {
+          "name": "includeHeaders",
+          "type": "bool",
+          "required": false,
+          "default": "true",
+          "description": "For CSV output, include column headers. Default is true."
+        },
+        {
+          "name": "delimiter",
+          "type": "string",
+          "required": false,
+          "default": "\"",
+          "description": "CSV delimiter(eg: semicolon, comma). Default is comma."
+        },
+        {
+          "name": "delimiterType",
+          "type": "string",
+          "required": false,
+          "default": "\"constant\"",
+          "description": "How to interpret delimiter: 'constant' (default), 'variable', or 'script'."
+        },
+        {
+          "name": "encoding",
+          "type": "string",
+          "required": false,
+          "default": "\"UTF-8\"",
+          "description": "Text encoding for CSV output. Default is UTF-8."
+        },
+        {
+          "name": "outputType",
+          "type": "string",
+          "required": false,
+          "default": "\"download\"",
+          "description": "Output handling: 'download' (default), 'variable', 'both', or numeric 0/1/2."
+        },
+        {
+          "name": "outputFileVariable",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Workflow variable that receives the generated WorkflowFile when outputType is 'variable' or 'both'."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_retry_sequence",
+      "description": "Adds or updates a Retry Sequence activity in a server workflow. Place inside an On Error handler to retry the failed sequence when an error occurs. numberOfRetries: max retry attempts (0 = unlimited until success). retryInterval: delay in milliseconds between attempts (default 100). rethrow: when true, rethrows the exception after all retries are exhausted. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "numberOfRetries",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Maximum retry attempts. Required. Use '0' for unlimited retries until success."
+        },
+        {
+          "name": "numberOfRetriesType",
+          "type": "string",
+          "required": false,
+          "default": "\"constant\"",
+          "description": "How to interpret numberOfRetries: 'constant' (default), 'variable', or 'script'."
+        },
+        {
+          "name": "retryInterval",
+          "type": "string",
+          "required": false,
+          "default": "\"100\"",
+          "description": "Delay in milliseconds between retry attempts. Default is '100'."
+        },
+        {
+          "name": "retryIntervalType",
+          "type": "string",
+          "required": false,
+          "default": "\"constant\"",
+          "description": "How to interpret retryInterval: 'constant' (default), 'variable', or 'script'."
+        },
+        {
+          "name": "rethrow",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, rethrows the exception after all retries are exhausted. Default is false."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (e.g. On Error handler) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_throw_error",
+      "description": "Adds or updates a Throw Error activity in a server workflow. Throws either a Business error or Application error with the configured message. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "message",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Error message to throw. Required. Can be a constant, variable, or script expression."
+        },
+        {
+          "name": "messageType",
+          "type": "string",
+          "required": false,
+          "default": "\"constant\"",
+          "description": "Expression type for message: 'constant', 'variable', or 'script'. Default is 'constant'."
+        },
+        {
+          "name": "errorType",
+          "type": "string",
+          "required": false,
+          "default": "\"Business\"",
+          "description": "Error type to throw: 'Business' or 'Application'. Default is 'Business'."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop/Switch condition) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_to_upper_case",
+      "description": "Adds or updates a To UpperCase activity in a server workflow. Converts a string to uppercase and stores it in a result variable. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "sourceString",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The input string to convert to uppercase. Required."
+        },
+        {
+          "name": "sourceStringType",
+          "type": "string",
+          "required": false,
+          "default": "\"variable\"",
+          "description": "How to interpret sourceString: 'constant', 'variable', or 'script'. Default 'variable'."
+        },
+        {
+          "name": "result",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Workflow variable that receives the uppercase result. Required."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_to_lower_case",
+      "description": "Adds or updates a To LowerCase activity in a server workflow. Converts a string to lowercase and stores it in a result variable. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "sourceString",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The input string to convert to lowercase. Required."
+        },
+        {
+          "name": "sourceStringType",
+          "type": "string",
+          "required": false,
+          "default": "\"variable\"",
+          "description": "How to interpret sourceString: 'constant', 'variable', or 'script'. Default 'variable'."
+        },
+        {
+          "name": "result",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Workflow variable that receives the lowercase result. Required."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when action is 'update'. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when action is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_apply_permission_set",
+      "description": "Apply Permission Set — adds or updates a server workflow activity that applies a project permission set at runtime based on the current user's roles. permissionSetId is the permission set module ID (use list_permission_sets to find it). Omit activityId to add; provide activityId to update.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID. Required."
+        },
+        {
+          "name": "permissionSetId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Permission set module ID to apply. Required. Use list_permission_sets to get available IDs."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Activity ID. Required when updating. Auto-generated on add if omitted."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional activity label. Defaults to 'Apply Permission Set'."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional parent activity ID (Decision/Loop) to nest inside. Only used when adding."
+        },
+        {
+          "name": "formId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": ""
+        },
+        {
+          "name": "disable",
+          "type": "bool",
+          "required": false,
+          "default": "false",
+          "description": "When true, the activity is disabled. Default is false."
+        }
+      ]
+    }
+  ]
+}

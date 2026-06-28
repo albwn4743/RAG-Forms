@@ -1,0 +1,10 @@
+{
+  "category": "PermissionSetManagerTool",
+  "tools": [
+    {
+      "tool_name": "list_permission_sets",
+      "description": "Lists all permission sets in the project. Returns data.permissionSets with id and name. Use id as permissionSetId in configure_apply_permission_set.",
+      "parameters": []
+    }
+  ]
+}

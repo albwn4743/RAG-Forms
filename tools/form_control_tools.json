@@ -1,0 +1,98 @@
+[
+    {
+      "tool_name": "get_preview_html_css",
+      "description": "Returns the browser-rendered HTML and CSS for the active form preview."
+    },
+    {
+      "tool_name": "get_preview_screenshot",
+      "description": "Captures a PNG screenshot of the active form preview."
+    },
+    {
+      "tool_name": "get_control",
+      "description": "Returns the full JSON definition of a control by its ID."
+    },
+    {
+      "tool_name": "list_control_ids",
+      "description": "Lists the IDs of all controls in the active form."
+    },
+    {
+      "tool_name": "list_controls",
+      "description": "Lists basic details of all controls in the active form."
+    },
+    {
+      "tool_name": "get_control_schema",
+      "description": "Returns the JSON schema for a specific control type."
+    },
+    {
+      "tool_name": "list_control_section_properties",
+      "description": "Lists section names and properties for a control type."
+    },
+    {
+      "tool_name": "delete_control",
+      "description": "Deletes one or more controls from the form."
+    },
+    {
+      "tool_name": "get_all_control_content",
+      "description": "Returns all controls with parent and layout information."
+    },
+    {
+      "tool_name": "configure_styles",
+      "description": "Applies styles to one or more controls."
+    },
+    {
+      "tool_name": "configure_section_styles",
+      "description": "Applies styles to a specific section within one or more controls."
+    },
+    {
+      "tool_name": "clear_styles",
+      "description": "Clears styles from one or more controls."
+    },
+    {
+      "tool_name": "configure_parent_properties",
+      "description": "Updates the parent container and layout properties of a control."
+    },
+    {
+      "tool_name": "configure_tooltip",
+      "description": "Adds or updates a tooltip addon on a control."
+    },
+    {
+      "tool_name": "configure_validation",
+      "description": "Adds or updates validation rules on a control."
+    },
+    {
+      "tool_name": "configure_menu",
+      "description": "Adds or updates a menu addon on a control."
+    },
+    {
+      "tool_name": "get_supported_addons",
+      "description": "Lists the addons supported by a control."
+    },
+    {
+      "tool_name": "get_configured_addons",
+      "description": "Lists the addons currently configured on a control."
+    },
+    {
+      "tool_name": "configure_control_addon",
+      "description": "Adds, updates, or deletes a control addon."
+    },
+    {
+      "tool_name": "get_supported_triggers",
+      "description": "Lists the triggers supported by a control."
+    },
+    {
+      "tool_name": "get_configured_triggers",
+      "description": "Lists the triggers configured on a control."
+    },
+    {
+      "tool_name": "configure_trigger",
+      "description": "Adds, updates, or deletes a trigger on a control."
+    },
+    {
+      "tool_name": "get_control_property",
+      "description": "Retrieves the value of a control property."
+    },
+    {
+      "tool_name": "set_control_property",
+      "description": "Sets the value of a control property."
+    }
+  ]

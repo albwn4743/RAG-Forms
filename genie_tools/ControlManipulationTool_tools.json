@@ -1,0 +1,126 @@
+{
+  "category": "ControlManipulationTool",
+  "tool_count": 40,
+  "tools": [
+    {
+      "tool_name": "configure_textbox"
+    },
+    {
+      "tool_name": "configure_button"
+    },
+    {
+      "tool_name": "configure_label"
+    },
+    {
+      "tool_name": "configure_textblock"
+    },
+    {
+      "tool_name": "configure_checkbox"
+    },
+    {
+      "tool_name": "configure_checkboxgroup"
+    },
+    {
+      "tool_name": "configure_radio"
+    },
+    {
+      "tool_name": "configure_radiogroup"
+    },
+    {
+      "tool_name": "configure_datepicker"
+    },
+    {
+      "tool_name": "configure_dropdown"
+    },
+    {
+      "tool_name": "configure_stackpanel"
+    },
+    {
+      "tool_name": "configure_grid"
+    },
+    {
+      "tool_name": "configure_textarea"
+    },
+    {
+      "tool_name": "configure_line"
+    },
+    {
+      "tool_name": "configure_image"
+    },
+    {
+      "tool_name": "configure_icon"
+    },
+    {
+      "tool_name": "configure_inputmask"
+    },
+    {
+      "tool_name": "configure_togglebutton"
+    },
+    {
+      "tool_name": "configure_password"
+    },
+    {
+      "tool_name": "configure_richtextbox"
+    },
+    {
+      "tool_name": "configure_slider"
+    },
+    {
+      "tool_name": "configure_richtext"
+    },
+    {
+      "tool_name": "configure_autocompletetextbox"
+    },
+    {
+      "tool_name": "configure_chips"
+    },
+    {
+      "tool_name": "configure_fileupload"
+    },
+    {
+      "tool_name": "configure_formviewer"
+    },
+    {
+      "tool_name": "configure_formrouter"
+    },
+    {
+      "tool_name": "configure_webviewer"
+    },
+    {
+      "tool_name": "configure_htmlviewer"
+    },
+    {
+      "tool_name": "configure_tableviewer"
+    },
+    {
+      "tool_name": "configure_conditionalviewer"
+    },
+    {
+      "tool_name": "configure_navbar"
+    },
+    {
+      "tool_name": "configure_header"
+    },
+    {
+      "tool_name": "configure_hyperlink"
+    },
+    {
+      "tool_name": "configure_tab"
+    },
+    {
+      "tool_name": "configure_accordion"
+    },
+    {
+      "tool_name": "configure_carousel"
+    },
+    {
+      "tool_name": "configure_repeater"
+    },
+    {
+      "tool_name": "configure_validation_placeholder"
+    },
+    {
+      "tool_name": "configure_popover"
+    }
+  ]
+}

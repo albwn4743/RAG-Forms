@@ -1,0 +1,30 @@
+{
+  "category": "DesignerAIHelperTools",
+  "tool_count": 8,
+  "tools": [
+    {
+      "tool_name": "send_ai_message"
+    },
+    {
+      "tool_name": "GetControlsList"
+    },
+    {
+      "tool_name": "GetControlContentByName"
+    },
+    {
+      "tool_name": "undo_form"
+    },
+    {
+      "tool_name": "redo_form"
+    },
+    {
+      "tool_name": "form_compare"
+    },
+    {
+      "tool_name": "configure_workflow"
+    },
+    {
+      "tool_name": "configure_workflow_activity"
+    }
+  ]
+}

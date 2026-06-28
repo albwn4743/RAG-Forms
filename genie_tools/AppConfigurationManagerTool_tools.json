@@ -1,0 +1,62 @@
+{
+  "category": "AppConfigurationManagerTool",
+  "tools": [
+    {
+      "tool_name": "list_app_configurations",
+      "description": "List all project-level App Configuration entries. The collection is returned in data.appSettings.",
+      "parameters": []
+    },
+    {
+      "tool_name": "create_app_configuration",
+      "description": "Create a project-level App Configuration entry.",
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Configuration key. Required. Only letters, numbers, spaces, and underscores are allowed."
+        },
+        {
+          "name": "value",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Configuration value. Required."
+        }
+      ]
+    },
+    {
+      "tool_name": "update_app_configuration",
+      "description": "Update an existing project-level App Configuration entry. Use newKey to rename it.",
+      "parameters": [
+        {
+          "name": "key",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Existing configuration key to update. Required."
+        },
+        {
+          "name": "value",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "New configuration value. Required."
+        },
+        {
+          "name": "valueType",
+          "type": "string",
+          "required": false,
+          "default": "\"System.String\"",
+          "description": "New value type, for example 'string', 'integer', 'boolean', 'double', or a fully-qualified .NET type. Default is 'System.String'."
+        }
+      ]
+    },
+    {
+      "tool_name": "delete_app_configuration",
+      "description": "Delete a project-level App Configuration entry by key.",
+      "parameters": []
+    }
+  ]
+}
