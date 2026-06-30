@@ -1127,6 +1127,9 @@
     {
       "tool_name": "configure_apply_permission_set",
       "description": "Apply Permission Set — adds or updates a server workflow activity that applies a project permission set at runtime based on the current user's roles. permissionSetId is the permission set module ID (use list_permission_sets to find it). Omit activityId to add; provide activityId to update.",
+      "dependencies": [
+    "list_permission_sets"
+  ],
       "parameters": [
         {
           "name": "workflowId",

@@ -3,7 +3,11 @@
   "tools": [
     {
       "tool_name": "configure_execute_list_select",
-      "description": "Adds or updates an Execute List Data Source activity in a server workflow. Runs a datalist SELECT query (GenieListSelectExecutor) and maps results to a DataTable variable, workflow variables, or a fill-data control. Use get_datalists and get_datalist_details first to obtain listId and column names. resultType: 'dataTable' (default) stores rows in outputVariable; 'fillData' fills a control; 'value' maps columns to variables. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure an Execute List Select activity in a server workflow to execute a datalist SELECT query and retrieve records. Supports selecting all or specific columns, applying WHERE filters, ORDER BY sorting, TOP/limit, and SKIP/offset. Query results can be stored in a DataTable variable, mapped to workflow variables, or used to fill data into a form control. Supports add and update operations for workflow activities. Requires workflowId and listId. Use get_datalists and get_datalist_details first to retrieve the datalist ID and available column names. For updates, provide activityId.",
+      "dependencies": [
+        "get_datalists",
+        "get_datalist_details"
+      ],
       "parameters": [
         {
           "name": "workflowId",

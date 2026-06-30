@@ -10,6 +10,9 @@
     {
       "tool_name": "replace_form_content",
       "description": "Replaces the entire JSON content of a form in one write. Use only for bulk structural changes — prefer configure_* tools for adding or modifying individual controls.",
+      "dependencies": [
+    "get_active_formId"
+  ],
       "parameters": [
         {
           "name": "moduleId",

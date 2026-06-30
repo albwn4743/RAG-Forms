@@ -10,6 +10,7 @@
     {
       "tool_name": "list_palette_templates",
       "description": "Lists available visual style templates for a given control type. Use to find valid templateId values to pass to configure_* tools.",
+      "dependencies":["list_control_types"],
       "parameters": [
         {
           "name": "controlType",

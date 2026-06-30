@@ -935,6 +935,9 @@
     {
       "tool_name": "configure_condition",
       "description": "Adds or updates a ConditionActivity case inside a Decision Switch. When adding, parentActivityId must be the SwitchActivity ID; the case is inserted before Default. To nest activities inside a case, pass that case's conditionId as parentActivityId in configure_* tools.",
+      "dependencies": [
+    "configure_switch"
+  ],
       "parameters": [
         {
           "name": "workflowId",
@@ -1460,6 +1463,9 @@
     {
       "tool_name": "configure_continue",
       "description": "Adds or updates a Continue activity. Continue skips the remaining activities in the current loop iteration. The workflow type is resolved automatically. The activity must execute inside a loop.",
+      "dependencies": [
+    "configure_loop"
+  ],
       "parameters": [
         {
           "name": "workflowId",

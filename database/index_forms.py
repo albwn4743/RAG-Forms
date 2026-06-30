@@ -30,6 +30,7 @@ for file in tools_folder.glob("*.json"):
                 "category": category,
                 "description": tool.get("description", ""),
                 "retrieval_text": retrieval_text,
+                "dependencies": tool.get("dependencies", []),
                 "tool_definition": json.dumps(tool, ensure_ascii=False)
             },
             vector=vector

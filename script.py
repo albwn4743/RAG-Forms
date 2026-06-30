@@ -1,5 +1,5 @@
 from rag.weaviate_client import client
 
-print(client.collections.list_all())
+collection = client.collections.get("ToolLibrary")
 
-client.close()
+print(collection.aggregate.over_all(total_count=True).total_count)

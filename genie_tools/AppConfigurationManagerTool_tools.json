@@ -3,12 +3,12 @@
   "tools": [
     {
       "tool_name": "list_app_configurations",
-      "description": "List all project-level App Configuration entries. The collection is returned in data.appSettings.",
+      "description": "Retrieve and list all project-level App Configuration entries. Returns all application configuration settings (key-value pairs) for the current project. The collection is available in data.appSettings.",
       "parameters": []
     },
     {
       "tool_name": "create_app_configuration",
-      "description": "Create a project-level App Configuration entry.",
+      "description": "Create a new project-level App Configuration entry by adding a configuration key and value. Use this tool to store application settings, configuration values, or project-level key-value pairs.",
       "parameters": [
         {
           "name": "key",
@@ -28,7 +28,7 @@
     },
     {
       "tool_name": "update_app_configuration",
-      "description": "Update an existing project-level App Configuration entry. Use newKey to rename it.",
+      "description": "Update an existing project-level App Configuration entry by modifying its value or configuration type. Use this tool to edit application settings or project configuration values. Supports renaming the configuration key using newKey.",
       "parameters": [
         {
           "name": "key",
@@ -55,7 +55,7 @@
     },
     {
       "tool_name": "delete_app_configuration",
-      "description": "Delete a project-level App Configuration entry by key.",
+      "description": "Delete or remove a project-level App Configuration entry using its configuration key. Use this tool to remove application settings or project configuration values that are no longer needed.",
       "parameters": []
     }
   ]

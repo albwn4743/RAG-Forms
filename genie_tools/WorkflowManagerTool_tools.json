@@ -17,6 +17,9 @@
     {
       "tool_name": "delete_workflow_activity",
       "description": "Deletes an activity from a workflow by workflow ID and activity ID. If formId is not provided, the workflow is resolved from the active form or by workflow module node.",
+      "dependencies": [
+    "list_activities_by_workflow_id"
+  ],
       "parameters": [
         {
           "name": "workflowId",

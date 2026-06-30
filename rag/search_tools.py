@@ -1,10 +1,9 @@
-import json
 from weaviate.classes.query import MetadataQuery
 from rag.embedding import embed_text
 from rag.weaviate_client import client
 
 
-def search_tools(query: str, limit: int = 5):
+def search_tools(query: str, limit: int = 8) -> set[str]:
     collection = client.collections.get("ToolLibrary")
 
     query_vector = embed_text(query)
@@ -17,26 +16,17 @@ def search_tools(query: str, limit: int = 5):
         return_metadata=MetadataQuery(score=True),
         return_properties=[
             "tool_name",
-            "category",
-            "description",
-            "tool_definition",
+            "dependencies",
         ],
     )
 
-    results = []
+    tool_names = set()
 
     for obj in response.objects:
-        tool = json.loads(obj.properties["tool_definition"])
+        tool_names.add(obj.properties["tool_name"])
+        tool_names.update(obj.properties.get("dependencies", []))
 
-        results.append({
-            "score": obj.metadata.score,
-            "tool_name": obj.properties["tool_name"],
-            "category": obj.properties["category"],
-            "description": obj.properties["description"],
-            "tool": tool,
-        })
-
-    return results
+    return tool_names
 
 
 if __name__ == "__main__":
@@ -47,21 +37,15 @@ if __name__ == "__main__":
             if query.lower() == "exit":
                 break
 
-            results = search_tools(query)
+            tool_names = search_tools(query)
 
-            if not results:
+            if not tool_names:
                 print("\nNo matching tools found.")
                 continue
 
-            print("\n" + "=" * 80)
-
-            for i, result in enumerate(results, 1):
-                print(f"\nMatch {i}")
-                print(f"Score       : {result['score']:.4f}")
-                print(f"Tool Name   : {result['tool_name']}")
-                print(f"Category    : {result['category']}")
-                print(f"Description : {result['description']}")
-                print("-" * 80)
+            print("\nRetrieved Tools:")
+            for name in sorted(tool_names):
+                print(f"- {name}")
 
     finally:
         client.close()
