@@ -1,0 +1,3575 @@
+[
+  {
+    "category": "ControlManipulationTools",
+    "tool_name": "configure_textbox",
+    "description": "Places a single-line text input at a grid cell. For multi-line text entry, use configure_textarea.",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Unique name for referencing the control."
+      },
+      {
+        "name": "parentId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "ID of the parent container."
+      },
+      {
+        "name": "row",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid row index."
+      },
+      {
+        "name": "column",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid column index."
+      },
+      {
+        "name": "id",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unique ID for the control."
+      },
+      {
+        "name": "rowSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of rows to span."
+      },
+      {
+        "name": "columnSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of columns to span."
+      },
+      {
+        "name": "visible",
+        "type": "string",
+        "required": false,
+        "default": "\"Visible\"",
+        "description": "Visibility: Visible, Hidden, Collapse."
+      },
+      {
+        "name": "placeholder",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Hint text."
+      },
+      {
+        "name": "maxLength",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Max characters allowed."
+      },
+      {
+        "name": "value",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Default value."
+      },
+      {
+        "name": "templateId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Palette template ID used to apply predefined default styles to the control."
+      },
+      {
+        "name": "object",
+        "type": "Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Additional TextBox properties."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_button",
+    "description": "Places a clickable button at a grid cell. Omit id to create new; provide id to update an existing button.",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Unique name for referencing the control."
+      },
+      {
+        "name": "parentId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "ID of the parent container."
+      },
+      {
+        "name": "row",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid row index."
+      },
+      {
+        "name": "column",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid column index."
+      },
+      {
+        "name": "rowSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of rows to span."
+      },
+      {
+        "name": "columnSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of columns to span."
+      },
+      {
+        "name": "text",
+        "type": "string",
+        "required": false,
+        "default": "\"Button\"",
+        "description": "Text displayed on the button."
+      },
+      {
+        "name": "visible",
+        "type": "string",
+        "required": false,
+        "default": "\"Visible\"",
+        "description": "Visibility: Visible, Hidden, Collapse."
+      },
+      {
+        "name": "templateId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Palette template ID used to apply predefined default styles to the control."
+      },
+      {
+        "name": "id",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unique ID for the control."
+      },
+      {
+        "name": "object",
+        "type": "Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Additional button properties."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_label",
+    "description": "Places a field label (with optional required-field marker) at a grid cell. For standalone display text with no field association, use configure_textblock.",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Unique name for referencing the control."
+      },
+      {
+        "name": "parentId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "ID of the parent container."
+      },
+      {
+        "name": "row",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid row index."
+      },
+      {
+        "name": "column",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid column index."
+      },
+      {
+        "name": "rowSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of rows to span."
+      },
+      {
+        "name": "columnSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of columns to span."
+      },
+      {
+        "name": "visible",
+        "type": "string",
+        "required": false,
+        "default": "\"Visible\"",
+        "description": "Visibility: Visible, Hidden, Collapse."
+      },
+      {
+        "name": "templateId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Palette template ID used to apply predefined default styles to the control."
+      },
+      {
+        "name": "id",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unique ID for the control."
+      },
+      {
+        "name": "text",
+        "type": "string",
+        "required": false,
+        "default": "\"Label\"",
+        "description": "Text displayed in the label."
+      },
+      {
+        "name": "required",
+        "type": "bool",
+        "required": false,
+        "default": "false",
+        "description": "Indicates whether the associated field is required."
+      },
+      {
+        "name": "object",
+        "type": "Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Additional label properties."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_textblock",
+    "description": "Places a read-only display text element at a grid cell. For labeling an input field (with required marker support), use configure_label instead.",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Unique name for referencing the control."
+      },
+      {
+        "name": "parentId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "ID of the parent container."
+      },
+      {
+        "name": "row",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid row index."
+      },
+      {
+        "name": "column",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid column index."
+      },
+      {
+        "name": "rowSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of rows to span."
+      },
+      {
+        "name": "columnSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of columns to span."
+      },
+      {
+        "name": "visible",
+        "type": "string",
+        "required": false,
+        "default": "\"Visible\"",
+        "description": "Visibility: Visible, Hidden, Collapse."
+      },
+      {
+        "name": "templateId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Palette template ID used to apply predefined default styles to the control."
+      },
+      {
+        "name": "id",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unique ID for the control."
+      },
+      {
+        "name": "text",
+        "type": "string",
+        "required": false,
+        "default": "\"Text Block\"",
+        "description": "Text displayed in the text block."
+      },
+      {
+        "name": "object",
+        "type": "Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Additional TextBlock properties."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_checkbox",
+    "description": "Places a single on/off checkbox at a grid cell. For multiple related options as one control, use configure_checkboxgroup.",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Unique name for referencing the control."
+      },
+      {
+        "name": "parentId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "ID of the parent container."
+      },
+      {
+        "name": "row",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid row index."
+      },
+      {
+        "name": "column",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid column index."
+      },
+      {
+        "name": "rowSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of rows to span."
+      },
+      {
+        "name": "columnSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of columns to span."
+      },
+      {
+        "name": "checkedValue",
+        "type": "bool",
+        "required": false,
+        "default": "false",
+        "description": "Whether the checkbox is checked by default."
+      },
+      {
+        "name": "visible",
+        "type": "string",
+        "required": false,
+        "default": "\"Visible\"",
+        "description": "Visibility: Visible, Hidden, Collapse."
+      },
+      {
+        "name": "templateId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Palette template ID used to apply predefined default styles to the control."
+      },
+      {
+        "name": "id",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unique ID for the control."
+      },
+      {
+        "name": "object",
+        "type": "Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Additional checkbox properties."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_checkboxgroup",
+    "description": "Adds or updates a checkbox group — several checkboxes in one control. Each item has label, value, selected, and disabled. Use configure_checkbox for a single checkbox only. Set layout (items, direction, gaps) and appearance in one call; the control appears on the form already styled. Style the whole group with normal parameters (width, marginTop, backgroundColor, borderColor, …). Style inner parts with section-prefixed parameters (sectionMarginTop, sectionFontColor, …): label = group heading, checkbox = the square, checkBoxItem = each option row. Part-specific settings: checkboxBoxSize, checkBoxItemLabelPosition, checkboxFillColor, checkboxCheckedColor. Omit sectionName to apply each section style to every part that supports it. Set sectionName to label, checkbox, or checkBoxItem to target one part only.",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Unique name for referencing the control."
+      },
+      {
+        "name": "parentId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "ID of the parent container."
+      },
+      {
+        "name": "row",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid row index."
+      },
+      {
+        "name": "column",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid column index."
+      },
+      {
+        "name": "rowSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of rows to span."
+      },
+      {
+        "name": "columnSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of columns to span."
+      },
+      {
+        "name": "id",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unique ID for the control."
+      },
+      {
+        "name": "templateId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Palette template ID used to apply predefined default styles to the control."
+      },
+      {
+        "name": "tabIndex",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Tab order for keyboard focus within the form."
+      },
+      {
+        "name": "items",
+        "type": "List<List<object>>?",
+        "required": false,
+        "default": "null",
+        "description": "Checkbox items. Each item contains [label, value, selected, disabled]."
+      },
+      {
+        "name": "layoutMode",
+        "type": "string",
+        "required": false,
+        "default": "\"flex\"",
+        "description": "Layout engine for checkbox items. 'flex' arranges items with contentPlacement; 'grid' uses gridColumns. Default is 'flex'."
+      },
+      {
+        "name": "gridColumns",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of columns when layoutMode is 'grid'. Ignored when layoutMode is 'flex'."
+      },
+      {
+        "name": "direction",
+        "type": "string",
+        "required": false,
+        "default": "\"column\"",
+        "description": "Flow direction of checkbox items. 'row' = horizontal, 'column' = vertical. Maps to contentPlacement.direction."
+      },
+      {
+        "name": "flexWrap",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Whether flex items wrap. 'nowrap', 'wrap', or 'wrap-reverse'. Used when layoutMode is 'flex'."
+      },
+      {
+        "name": "horizontal",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Horizontal alignment of items. 'start', 'center', 'end', 'space-between', 'space-around'."
+      },
+      {
+        "name": "vertical",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Vertical alignment of items. 'start', 'center', 'end', 'stretch', 'baseline'."
+      },
+      {
+        "name": "columnGap",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Horizontal gap between checkbox items."
+      },
+      {
+        "name": "rowGap",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Vertical gap between checkbox items."
+      },
+      {
+        "name": "boxOffsetX",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow offset X"
+      },
+      {
+        "name": "boxOffsetY",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow offset Y"
+      },
+      {
+        "name": "boxBlurRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow blur radius"
+      },
+      {
+        "name": "boxSpreadRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow spread radius"
+      },
+      {
+        "name": "boxShadowColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow color"
+      },
+      {
+        "name": "boxInset",
+        "type": "bool?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow inset"
+      },
+      {
+        "name": "textOffsetX",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow offset X"
+      },
+      {
+        "name": "textOffsetY",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow offset Y"
+      },
+      {
+        "name": "textBlurRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow blur radius"
+      },
+      {
+        "name": "textSpreadRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow spread radius"
+      },
+      {
+        "name": "textShadowColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow color"
+      },
+      {
+        "name": "textInset",
+        "type": "bool?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow inset"
+      },
+      {
+        "name": "checkBoxItemLabelPosition",
+        "type": "string?",
+        "required": false,
+        "default": "\"right\"",
+        "description": "Label position relative to checkbox (checkBoxItem section property). 'row' = right, 'row-reverse' = left, 'column' = below, 'column-reverse' = above."
+      },
+      {
+        "name": "checkboxFillColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Fill color of the unchecked checkbox square. Applies to the checkbox part only."
+      },
+      {
+        "name": "checkboxCheckedColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Checkmark color when checked. Supported only on the checkbox section."
+      },
+      {
+        "name": "sectionWidth",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section width. Supported on label and checkBoxItem sections."
+      },
+      {
+        "name": "sectionHeight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section height. Supported on label and checkBoxItem sections."
+      },
+      {
+        "name": "sectionMinHeight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section minimum height. Supported on label and checkBoxItem sections."
+      },
+      {
+        "name": "sectionMaxHeight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section maximum height. Supported on label and checkBoxItem sections."
+      },
+      {
+        "name": "sectionMinWidth",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section minimum width. Supported on label and checkBoxItem sections."
+      },
+      {
+        "name": "sectionMaxWidth",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section maximum width. Supported on label and checkBoxItem sections."
+      },
+      {
+        "name": "sectionOverflow",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section overflow. Supported on label and checkBoxItem sections."
+      },
+      {
+        "name": "sectionMarginTop",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section top margin. Supported on label, checkbox, and checkBoxItem sections."
+      },
+      {
+        "name": "sectionMarginBottom",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section bottom margin. Supported on label, checkbox, and checkBoxItem sections."
+      },
+      {
+        "name": "sectionMarginLeft",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section left margin. Supported on label, checkbox, and checkBoxItem sections."
+      },
+      {
+        "name": "sectionMarginRight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section right margin. Supported on label, checkbox, and checkBoxItem sections."
+      },
+      {
+        "name": "sectionPaddingTop",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section top padding. Supported on label, checkbox, and checkBoxItem sections."
+      },
+      {
+        "name": "sectionPaddingBottom",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section bottom padding. Supported on label, checkbox, and checkBoxItem sections."
+      },
+      {
+        "name": "sectionPaddingLeft",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section left padding. Supported on label, checkbox, and checkBoxItem sections."
+      },
+      {
+        "name": "sectionPaddingRight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section right padding. Supported on label, checkbox, and checkBoxItem sections."
+      },
+      {
+        "name": "sectionBorderWidth",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section border width. Supported on checkbox and checkBoxItem sections."
+      },
+      {
+        "name": "sectionBorderRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section border radius. Supported on checkbox and checkBoxItem sections."
+      },
+      {
+        "name": "sectionBorderColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section border color. Supported on checkbox and checkBoxItem sections."
+      },
+      {
+        "name": "sectionBorderStyle",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section border style. Supported on checkbox and checkBoxItem sections."
+      },
+      {
+        "name": "sectionBackgroundColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section background color. Supported on label and checkBoxItem sections."
+      },
+      {
+        "name": "sectionFontSize",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section font size. Supported on the label section."
+      },
+      {
+        "name": "sectionFontWeight",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Section font weight. Supported on the label section."
+      },
+      {
+        "name": "sectionFontFamily",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section font family. Supported on the label section."
+      },
+      {
+        "name": "sectionFontColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section font color. Supported on the label section."
+      },
+      {
+        "name": "sectionTextAlign",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section text align. Supported on the label section."
+      },
+      {
+        "name": "sectionLetterSpacing",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section letter spacing. Supported on the label section."
+      },
+      {
+        "name": "sectionLineHeight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section line height. Supported on the label section."
+      },
+      {
+        "name": "sectionTextIndent",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section text indent. Supported on the label section."
+      },
+      {
+        "name": "sectionCursor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section cursor. Supported on the checkBoxItem section."
+      },
+      {
+        "name": "object",
+        "type": "Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Additional checkbox group properties."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_radio",
+    "description": "Places a single radio button at a grid cell. Use groupName to link multiple radios. When all options are known upfront, prefer configure_radiogroup.",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Unique name for referencing the control."
+      },
+      {
+        "name": "parentId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "ID of the parent container."
+      },
+      {
+        "name": "row",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid row index."
+      },
+      {
+        "name": "column",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid column index."
+      },
+      {
+        "name": "rowSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of rows to span."
+      },
+      {
+        "name": "columnSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of columns to span."
+      },
+      {
+        "name": "checkedValue",
+        "type": "bool",
+        "required": false,
+        "default": "false",
+        "description": "Indicates if the radio is selected."
+      },
+      {
+        "name": "groupName",
+        "type": "string",
+        "required": false,
+        "default": "\"Group1\"",
+        "description": "Radio group name. Radios with same groupName behave as one group."
+      },
+      {
+        "name": "visible",
+        "type": "string",
+        "required": false,
+        "default": "\"Visible\"",
+        "description": "Visibility: Visible, Hidden, Collapse."
+      },
+      {
+        "name": "templateId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Palette template ID used to apply predefined default styles to the control."
+      },
+      {
+        "name": "id",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unique ID for the control."
+      },
+      {
+        "name": "object",
+        "type": "Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Additional radio properties."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_radiogroup",
+    "description": "Places a full set of mutually exclusive radio options as one control. Preferred over multiple configure_radio calls when adding all options together.",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Unique name for referencing the control."
+      },
+      {
+        "name": "parentId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "ID of the parent container."
+      },
+      {
+        "name": "row",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid row index."
+      },
+      {
+        "name": "column",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid column index."
+      },
+      {
+        "name": "rowSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of rows to span."
+      },
+      {
+        "name": "columnSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of columns to span."
+      },
+      {
+        "name": "items",
+        "type": "List<List<object>>?",
+        "required": false,
+        "default": "null",
+        "description": "Radio items. Each item contains [value, label, disabled]."
+      },
+      {
+        "name": "direction",
+        "type": "string",
+        "required": false,
+        "default": "\"column\"",
+        "description": "Layout direction of radio items: row (horizontal) or column (vertical)."
+      },
+      {
+        "name": "visible",
+        "type": "string",
+        "required": false,
+        "default": "\"Visible\"",
+        "description": "Visibility: Visible, Hidden, Collapse."
+      },
+      {
+        "name": "radioItemLabelPosition",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Controls where each option label appears relative to its radio button. Use 'row' for label on the right, 'row-reverse' for label on the left, 'column' for label below, or 'column-reverse' for label above."
+      },
+      {
+        "name": "templateId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Palette template ID used to apply predefined default styles to the control."
+      },
+      {
+        "name": "id",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unique ID for the control."
+      },
+      {
+        "name": "object",
+        "type": "Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Additional radio group properties."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_datepicker",
+    "description": "Adds or updates a date or datetime picker. Set value, format, placeholder, and whether the user can clear the date. Appearance can be set when the control is created — it does not need a separate styling step. Style the whole picker with normal parameters (width, marginTop, backgroundColor, …). Style inner parts with section-prefixed parameters: calendar popup, icons, day cells, time fields, month/year headers, prev/next buttons, clear icon. Use sectionColor, sectionIconSize, and sectionCalendarBorderColor for icon and calendar details. Omit sectionName to spread each section style to every matching part. Set sectionName to calendar, icon, day, hour, minute, dayHead, timePeriodButtons, prevButton, nextButton, month, year, or clearIcon to target one part only.",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Unique name for referencing the control."
+      },
+      {
+        "name": "parentId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "ID of the parent container."
+      },
+      {
+        "name": "row",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid row index."
+      },
+      {
+        "name": "column",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid column index."
+      },
+      {
+        "name": "rowSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of rows to span."
+      },
+      {
+        "name": "columnSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of columns to span."
+      },
+      {
+        "name": "value",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Selected date value."
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": false,
+        "default": "\"date\"",
+        "description": "Date type: date or datetime."
+      },
+      {
+        "name": "format",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Display format (example: dd/MM/yyyy)."
+      },
+      {
+        "name": "placeholder",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Placeholder text."
+      },
+      {
+        "name": "allowClear",
+        "type": "bool",
+        "required": false,
+        "default": "true",
+        "description": "Allow clearing the selected date."
+      },
+      {
+        "name": "templateId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Palette template ID used to apply predefined default styles to the control."
+      },
+      {
+        "name": "id",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unique ID for the control."
+      },
+      {
+        "name": "boxOffsetX",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow offset X"
+      },
+      {
+        "name": "boxOffsetY",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow offset Y"
+      },
+      {
+        "name": "boxBlurRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow blur radius"
+      },
+      {
+        "name": "boxSpreadRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow spread radius"
+      },
+      {
+        "name": "boxShadowColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow color"
+      },
+      {
+        "name": "boxInset",
+        "type": "bool?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow inset"
+      },
+      {
+        "name": "textOffsetX",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow offset X"
+      },
+      {
+        "name": "textOffsetY",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow offset Y"
+      },
+      {
+        "name": "textBlurRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow blur radius"
+      },
+      {
+        "name": "textSpreadRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow spread radius"
+      },
+      {
+        "name": "textShadowColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow color"
+      },
+      {
+        "name": "textInset",
+        "type": "bool?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow inset"
+      },
+      {
+        "name": "sectionColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Color for icons and navigation buttons. Without sectionName, applies to icon, prev/next buttons, and clear icon where supported."
+      },
+      {
+        "name": "sectionIconSize",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section icon size. Supported on icon, prevButton, nextButton, and clearIcon sections as 'iconSize'."
+      },
+      {
+        "name": "sectionCalendarBorderColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Calendar line color. Supported on the calendar section as 'borderColor'."
+      },
+      {
+        "name": "sectionWidth",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section width."
+      },
+      {
+        "name": "sectionHeight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section height."
+      },
+      {
+        "name": "sectionMinHeight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section minimum height."
+      },
+      {
+        "name": "sectionMaxHeight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section maximum height."
+      },
+      {
+        "name": "sectionMinWidth",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section minimum width."
+      },
+      {
+        "name": "sectionMaxWidth",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section maximum width."
+      },
+      {
+        "name": "sectionOverflow",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section overflow."
+      },
+      {
+        "name": "sectionMarginTop",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section top margin."
+      },
+      {
+        "name": "sectionMarginBottom",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section bottom margin."
+      },
+      {
+        "name": "sectionMarginLeft",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section left margin."
+      },
+      {
+        "name": "sectionMarginRight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section right margin."
+      },
+      {
+        "name": "sectionPaddingTop",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section top padding."
+      },
+      {
+        "name": "sectionPaddingBottom",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section bottom padding."
+      },
+      {
+        "name": "sectionPaddingLeft",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section left padding."
+      },
+      {
+        "name": "sectionPaddingRight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section right padding."
+      },
+      {
+        "name": "sectionBorderWidth",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section border width."
+      },
+      {
+        "name": "sectionBorderRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section border radius."
+      },
+      {
+        "name": "sectionBorderColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section border color."
+      },
+      {
+        "name": "sectionBorderStyle",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section border style."
+      },
+      {
+        "name": "sectionBackgroundColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section background color."
+      },
+      {
+        "name": "sectionFontSize",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section font size."
+      },
+      {
+        "name": "sectionFontWeight",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Section font weight."
+      },
+      {
+        "name": "sectionFontFamily",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section font family."
+      },
+      {
+        "name": "sectionFontColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section font color."
+      },
+      {
+        "name": "sectionTextAlign",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section text align."
+      },
+      {
+        "name": "sectionLetterSpacing",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section letter spacing."
+      },
+      {
+        "name": "sectionLineHeight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section line height."
+      },
+      {
+        "name": "sectionTextIndent",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section text indent."
+      },
+      {
+        "name": "sectionCursor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section cursor."
+      },
+      {
+        "name": "object",
+        "type": "Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Additional DatePicker properties."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_dropdown",
+    "description": "Places a dropdown select control with predefined options at a grid cell. Supports single/multi-select, search, placeholder text, and disabled values.",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Unique name for referencing the control."
+      },
+      {
+        "name": "parentId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "ID of the parent container."
+      },
+      {
+        "name": "row",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid row index."
+      },
+      {
+        "name": "column",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid column index."
+      },
+      {
+        "name": "rowSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of rows to span."
+      },
+      {
+        "name": "columnSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of columns to span."
+      },
+      {
+        "name": "items",
+        "type": "List<List<string>>?",
+        "required": false,
+        "default": "null",
+        "description": "Dropdown items. Each item contains [label, value]."
+      },
+      {
+        "name": "selectedValues",
+        "type": "List<string>?",
+        "required": false,
+        "default": "null",
+        "description": "Selected values."
+      },
+      {
+        "name": "placeholder",
+        "type": "string",
+        "required": false,
+        "default": "\"Select\"",
+        "description": "Placeholder text."
+      },
+      {
+        "name": "multiSelectable",
+        "type": "bool",
+        "required": false,
+        "default": "false",
+        "description": "Enable multi select."
+      },
+      {
+        "name": "searchable",
+        "type": "bool",
+        "required": false,
+        "default": "false",
+        "description": "Enable search."
+      },
+      {
+        "name": "disabledValues",
+        "type": "List<string>?",
+        "required": false,
+        "default": "null",
+        "description": "Disabled values."
+      },
+      {
+        "name": "allowClear",
+        "type": "bool",
+        "required": false,
+        "default": "true",
+        "description": "Allow clearing the selection."
+      },
+      {
+        "name": "visible",
+        "type": "string",
+        "required": false,
+        "default": "\"Visible\"",
+        "description": "Visibility: Visible, Hidden, Collapse."
+      },
+      {
+        "name": "templateId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Palette template ID used to apply predefined default styles to the control."
+      },
+      {
+        "name": "id",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unique ID for the control."
+      },
+      {
+        "name": "object",
+        "type": "Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Additional dropdown properties."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_stackpanel",
+    "description": "Adds or updates a stack panel — a flexible row or column container for stacking child controls side by side or vertically. Use configure_grid instead when you need a table layout (e.g. labels in one column, fields in the next). Set direction, alignment, wrap, and gaps for layout. Set margins, colors, borders, and sizing in the same call so the panel appears styled immediately (width, marginTop, backgroundColor, …). This control has no inner sections — only whole-control styling applies.",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Unique name for referencing the control."
+      },
+      {
+        "name": "parentId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "ID of the parent container."
+      },
+      {
+        "name": "row",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid row index."
+      },
+      {
+        "name": "column",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid column index."
+      },
+      {
+        "name": "rowSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of rows to span."
+      },
+      {
+        "name": "columnSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of columns to span."
+      },
+      {
+        "name": "direction",
+        "type": "string",
+        "required": false,
+        "default": "\"row\"",
+        "description": "Layout direction: row or column."
+      },
+      {
+        "name": "flexWrap",
+        "type": "string",
+        "required": false,
+        "default": "\"nowrap\"",
+        "description": "Flex wrap: nowrap, wrap."
+      },
+      {
+        "name": "horizontal",
+        "type": "string",
+        "required": false,
+        "default": "\"start\"",
+        "description": "Horizontal alignment: start, center, end, space-between."
+      },
+      {
+        "name": "vertical",
+        "type": "string",
+        "required": false,
+        "default": "\"start\"",
+        "description": "Vertical alignment: start, center, end."
+      },
+      {
+        "name": "columnGap",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Column gap configuration."
+      },
+      {
+        "name": "rowGap",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Row gap configuration."
+      },
+      {
+        "name": "templateId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Palette template ID used to apply predefined default styles to the control."
+      },
+      {
+        "name": "id",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unique ID for the control."
+      },
+      {
+        "name": "boxOffsetX",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow offset X"
+      },
+      {
+        "name": "boxOffsetY",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow offset Y"
+      },
+      {
+        "name": "boxBlurRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow blur radius"
+      },
+      {
+        "name": "boxSpreadRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow spread radius"
+      },
+      {
+        "name": "boxShadowColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow color"
+      },
+      {
+        "name": "boxInset",
+        "type": "bool?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow inset"
+      },
+      {
+        "name": "textOffsetX",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow offset X"
+      },
+      {
+        "name": "textOffsetY",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow offset Y"
+      },
+      {
+        "name": "textBlurRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow blur radius"
+      },
+      {
+        "name": "textSpreadRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow spread radius"
+      },
+      {
+        "name": "textShadowColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow color"
+      },
+      {
+        "name": "textInset",
+        "type": "bool?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow inset"
+      },
+      {
+        "name": "object",
+        "type": "Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Additional StackPanel properties."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_grid",
+    "description": "Adds or updates a grid — a table-like layout with rows and columns. Best for forms: labels in one column, inputs in the next. Set row and column count, default sizes, and custom row heights or column widths. When updating an existing grid (provide id), pass numRows and numColumns to add or remove rows and columns. Set margins, colors, borders, and sizing in the same call so the grid appears styled immediately (width, marginTop, backgroundColor, …). This control has no inner sections — only whole-control styling applies.",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Unique name for referencing the control."
+      },
+      {
+        "name": "parentId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "ID of the parent container."
+      },
+      {
+        "name": "numRows",
+        "type": "int",
+        "required": false,
+        "default": "2",
+        "description": "Number of rows in the grid."
+      },
+      {
+        "name": "numColumns",
+        "type": "int",
+        "required": false,
+        "default": "2",
+        "description": "Number of columns in the grid."
+      },
+      {
+        "name": "rowHeight",
+        "type": "int?",
+        "required": false,
+        "default": "40",
+        "description": "Row height size."
+      },
+      {
+        "name": "rowHeightUnit",
+        "type": "string?",
+        "required": false,
+        "default": "\"PX\"",
+        "description": "Row height unit: PX, AUTO."
+      },
+      {
+        "name": "columnWidthUnit",
+        "type": "string?",
+        "required": false,
+        "default": "\"FR\"",
+        "description": "Column width unit: FR, PX, PCT."
+      },
+      {
+        "name": "columnWidthSize",
+        "type": "int?",
+        "required": false,
+        "default": "1",
+        "description": "Column width size."
+      },
+      {
+        "name": "row",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid row index."
+      },
+      {
+        "name": "column",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid column index."
+      },
+      {
+        "name": "order",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Position of the control inside parent container."
+      },
+      {
+        "name": "columnWidths",
+        "type": "List<ISize>?",
+        "required": false,
+        "default": "null",
+        "description": "Custom column widths. Applies per column index. Does NOT change number of columns. If fewer values provided, remaining columns use default size."
+      },
+      {
+        "name": "rowHeights",
+        "type": "List<ISize>?",
+        "required": false,
+        "default": "null",
+        "description": "Custom row heights. Applies per row index. Does NOT change number of rows. If fewer values provided, remaining rows use default size."
+      },
+      {
+        "name": "templateId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Palette template ID used to apply predefined default styles to the control."
+      },
+      {
+        "name": "id",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unique ID for the control."
+      },
+      {
+        "name": "boxOffsetX",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow offset X"
+      },
+      {
+        "name": "boxOffsetY",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow offset Y"
+      },
+      {
+        "name": "boxBlurRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow blur radius"
+      },
+      {
+        "name": "boxSpreadRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow spread radius"
+      },
+      {
+        "name": "boxShadowColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow color"
+      },
+      {
+        "name": "boxInset",
+        "type": "bool?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow inset"
+      },
+      {
+        "name": "textOffsetX",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow offset X"
+      },
+      {
+        "name": "textOffsetY",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow offset Y"
+      },
+      {
+        "name": "textBlurRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow blur radius"
+      },
+      {
+        "name": "textSpreadRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow spread radius"
+      },
+      {
+        "name": "textShadowColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow color"
+      },
+      {
+        "name": "textInset",
+        "type": "bool?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow inset"
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_textarea",
+    "description": "Places a multi-line text input at a grid cell. Supports multiple rows and long-form text entry.",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Unique name for referencing the control."
+      },
+      {
+        "name": "parentId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "ID of the parent container."
+      },
+      {
+        "name": "row",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid row index."
+      },
+      {
+        "name": "column",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid column index."
+      },
+      {
+        "name": "id",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unique ID for the control."
+      },
+      {
+        "name": "rowSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of rows to span."
+      },
+      {
+        "name": "columnSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of columns to span."
+      },
+      {
+        "name": "value",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Default value."
+      },
+      {
+        "name": "placeholder",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Placeholder text."
+      },
+      {
+        "name": "visible",
+        "type": "string",
+        "required": false,
+        "default": "\"Visible\"",
+        "description": "Visibility: Visible, Hidden, Collapse."
+      },
+      {
+        "name": "templateId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Palette template ID used to apply predefined default styles to the control."
+      },
+      {
+        "name": "object",
+        "type": "Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Additional TextArea properties."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_line",
+    "description": "Places a horizontal or vertical line divider at a grid cell. Useful for separating sections in a form.",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Unique name for referencing the control."
+      },
+      {
+        "name": "parentId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "ID of the parent container."
+      },
+      {
+        "name": "row",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid row index."
+      },
+      {
+        "name": "column",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid column index."
+      },
+      {
+        "name": "id",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unique ID for the control."
+      },
+      {
+        "name": "rowSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of rows to span."
+      },
+      {
+        "name": "columnSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of columns to span."
+      },
+      {
+        "name": "orientation",
+        "type": "string",
+        "required": false,
+        "default": "\"horizontal\"",
+        "description": "Orientation: horizontal or vertical."
+      },
+      {
+        "name": "strokeStyle",
+        "type": "string",
+        "required": false,
+        "default": "\"solid\"",
+        "description": "Stroke style: solid, dashed, dotted."
+      },
+      {
+        "name": "strokeCap",
+        "type": "string",
+        "required": false,
+        "default": "\"butt\"",
+        "description": "Stroke cap: butt, round, square."
+      },
+      {
+        "name": "strokeOpacity",
+        "type": "double?",
+        "required": false,
+        "default": "null",
+        "description": "Stroke opacity (0 to 1)."
+      },
+      {
+        "name": "strokeColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Stroke color (hex)."
+      },
+      {
+        "name": "visible",
+        "type": "string",
+        "required": false,
+        "default": "\"Visible\"",
+        "description": "Visibility: Visible, Hidden, Collapse."
+      },
+      {
+        "name": "templateId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Palette template ID used to apply predefined default styles to the control."
+      },
+      {
+        "name": "object",
+        "type": "Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Additional Line properties."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_image",
+    "description": "Places an image at a grid cell. Supports URL or Base64 sources with configurable size.",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Unique name for referencing the control."
+      },
+      {
+        "name": "parentId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "ID of the parent container."
+      },
+      {
+        "name": "row",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid row index."
+      },
+      {
+        "name": "column",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid column index."
+      },
+      {
+        "name": "id",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unique ID for the control."
+      },
+      {
+        "name": "rowSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of rows to span."
+      },
+      {
+        "name": "columnSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of columns to span."
+      },
+      {
+        "name": "sourceContent",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Image source content (URL or Base64 string)."
+      },
+      {
+        "name": "sourceType",
+        "type": "string",
+        "required": false,
+        "default": "\"Url\"",
+        "description": "Source type: Url or Base64."
+      },
+      {
+        "name": "alt",
+        "type": "string",
+        "required": false,
+        "default": "\"Image\"",
+        "description": "Alternate text for accessibility."
+      },
+      {
+        "name": "visible",
+        "type": "string",
+        "required": false,
+        "default": "\"Visible\"",
+        "description": "Visibility: Visible, Hidden, Collapse."
+      },
+      {
+        "name": "templateId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Palette template ID used to apply predefined default styles to the control."
+      },
+      {
+        "name": "object",
+        "type": "Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Additional Image properties."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_icon",
+    "description": "Places an icon at a grid cell. Supports icon libraries like FontAwesome.",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Unique name for referencing the control."
+      },
+      {
+        "name": "parentId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "ID of the parent container."
+      },
+      {
+        "name": "row",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid row index."
+      },
+      {
+        "name": "column",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid column index."
+      },
+      {
+        "name": "id",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unique ID for the control."
+      },
+      {
+        "name": "rowSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of rows to span."
+      },
+      {
+        "name": "columnSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of columns to span."
+      },
+      {
+        "name": "iconName",
+        "type": "string",
+        "required": false,
+        "default": "\"user\"",
+        "description": "Icon name (e.g., user)."
+      },
+      {
+        "name": "iconClass",
+        "type": "string",
+        "required": false,
+        "default": "\"fa-solid fa-user\"",
+        "description": "Icon CSS class (e.g., fa-solid fa-user)."
+      },
+      {
+        "name": "style",
+        "type": "string",
+        "required": false,
+        "default": "\"solid\"",
+        "description": "Icon style: solid, regular, brands."
+      },
+      {
+        "name": "unicode",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unicode value of the icon."
+      },
+      {
+        "name": "color",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Icon color (hex or theme variable)."
+      },
+      {
+        "name": "visible",
+        "type": "string",
+        "required": false,
+        "default": "\"Visible\"",
+        "description": "Visibility: Visible, Hidden, Collapse."
+      },
+      {
+        "name": "templateId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Palette template ID used to apply predefined default styles to the control."
+      },
+      {
+        "name": "object",
+        "type": "Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Additional Icon properties."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_inputmask",
+    "description": "Places an input field with masking support such as currency, email, phone, or custom patterns.",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Unique name for referencing the control."
+      },
+      {
+        "name": "parentId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "ID of the parent container."
+      },
+      {
+        "name": "row",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid row index."
+      },
+      {
+        "name": "column",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "The grid column index."
+      },
+      {
+        "name": "id",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unique ID for the control."
+      },
+      {
+        "name": "rowSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of rows to span."
+      },
+      {
+        "name": "columnSpan",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Number of columns to span."
+      },
+      {
+        "name": "value",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Masked value."
+      },
+      {
+        "name": "unMaskedValue",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Unmasked value."
+      },
+      {
+        "name": "maskType",
+        "type": "string",
+        "required": false,
+        "default": "\"string\"",
+        "description": "Mask type: currency, string, etc."
+      },
+      {
+        "name": "object",
+        "type": "Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Mask configuration object (dynamic)."
+      },
+      {
+        "name": "visible",
+        "type": "string",
+        "required": false,
+        "default": "\"Visible\"",
+        "description": "Visibility: Visible, Hidden, Collapse."
+      },
+      {
+        "name": "templateId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Palette template ID."
+      },
+      {
+        "name": "object",
+        "type": "Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Additional properties."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_togglebutton",
+    "description": "Places a toggle button (on/off switch) at a grid cell.",
+    "parameters": [
+      {
+        "name": "checkedValue",
+        "type": "bool",
+        "required": false,
+        "default": "false",
+        "description": "Whether the toggle is ON or OFF."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_password",
+    "description": "Places a password input field at a grid cell with masked input and optional show/hide toggle.",
+    "parameters": [
+      {
+        "name": "value",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Default password value."
+      },
+      {
+        "name": "showToggleIcon",
+        "type": "bool",
+        "required": false,
+        "default": "true",
+        "description": "Show/hide eye icon."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_richtextbox",
+    "description": "Places a rich text editor at a grid cell. Supports formatted text like bold, italic, lists, etc.",
+    "parameters": [
+      {
+        "name": "value",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Rich text content."
+      },
+      {
+        "name": "placeholder",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Placeholder text."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_slider",
+    "description": "Places a slider control for selecting a numeric value within a range.",
+    "parameters": [
+      {
+        "name": "value",
+        "type": "double",
+        "required": false,
+        "default": "0",
+        "description": "Current slider value."
+      },
+      {
+        "name": "min",
+        "type": "double",
+        "required": false,
+        "default": "0",
+        "description": "Minimum value."
+      },
+      {
+        "name": "max",
+        "type": "double",
+        "required": false,
+        "default": "100",
+        "description": "Maximum value."
+      },
+      {
+        "name": "step",
+        "type": "double",
+        "required": false,
+        "default": "1",
+        "description": "Step interval."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_richtext",
+    "description": "Places a rich text display element at a grid cell. This is read-only (not editable).",
+    "parameters": [
+      {
+        "name": "content",
+        "type": "string?",
+        "required": false,
+        "default": "\"Rich Text\"",
+        "description": "Rich text content."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_autocompletetextbox",
+    "description": "Places an autocomplete textbox that suggests options while typing.",
+    "parameters": [
+      {
+        "name": "items",
+        "type": "List<List<string>>?",
+        "required": false,
+        "default": "null",
+        "description": "Items for autocomplete. Each item contains [label, value]."
+      },
+      {
+        "name": "placeholder",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Placeholder text."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_chips",
+    "description": "Places a chips input control for entering multiple values. Supports suggestions, add/remove, and duplicate control.",
+    "parameters": [
+      {
+        "name": "items",
+        "type": "List<List<string>>?",
+        "required": false,
+        "default": "null",
+        "description": "Available items for suggestions. Each item contains [label, value, group]."
+      },
+      {
+        "name": "value",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Current input value."
+      },
+      {
+        "name": "addable",
+        "type": "bool",
+        "required": false,
+        "default": "true",
+        "description": "Allow adding new chips."
+      },
+      {
+        "name": "removable",
+        "type": "bool",
+        "required": false,
+        "default": "true",
+        "description": "Allow removing chips."
+      },
+      {
+        "name": "allowDuplicates",
+        "type": "bool",
+        "required": false,
+        "default": "false",
+        "description": "Allow duplicate values."
+      },
+      {
+        "name": "placeholder",
+        "type": "string?",
+        "required": false,
+        "default": "\"Add chips...\"",
+        "description": "Placeholder text."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_fileupload",
+    "description": "Places a file upload control supporting single/multiple files, size limits, and file type restrictions.",
+    "parameters": [
+      {
+        "name": "placeholder",
+        "type": "string",
+        "required": false,
+        "default": "\"File Upload\"",
+        "description": "Placeholder text."
+      },
+      {
+        "name": "filePattern",
+        "type": "List<string>?",
+        "required": false,
+        "default": "null",
+        "description": "Allowed file extensions (e.g., .pdf, .jpg)."
+      },
+      {
+        "name": "maxFileSize",
+        "type": "int",
+        "required": false,
+        "default": "1",
+        "description": "Maximum file size in MB."
+      },
+      {
+        "name": "allowMultipleFiles",
+        "type": "bool",
+        "required": false,
+        "default": "false",
+        "description": "Allow multiple file selection."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_formviewer",
+    "description": "Embeds another form inside the current form using Form Id and Form Name.",
+    "parameters": [
+      {
+        "name": "formId",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Form Id to load in the formviewer."
+      },
+      {
+        "name": "formName",
+        "type": "string",
+        "required": true,
+        "default": null,
+        "description": "Form Name of the form id."
+      },
+      {
+        "name": "executionFlow",
+        "type": "int",
+        "required": false,
+        "default": "0",
+        "description": "Execution flow: 0=Default, 1=Standalone."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_formrouter",
+    "description": "Places a form router that maps route paths to forms with optional arguments, default routing, and fallback handling.",
+    "parameters": [
+      {
+        "name": "object",
+        "type": "List<Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Route definitions. Each route contains routePath, formId, formName, isDefault, notMatched, allowSubPath, arguments."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_webviewer",
+    "description": "Places a web viewer (iframe-like control) to display external or internal web content via URL.",
+    "parameters": [
+      {
+        "name": "src",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Source URL to display in the web viewer (e.g., https://example.com)."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_htmlviewer",
+    "description": "Places an HTML Viewer control at a grid cell. Supports custom HTML, CSS, and JavaScript content rendered in an isolated shadow DOM.",
+    "parameters": [
+      {
+        "name": "htmlContent",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "HTML markup content to render inside the viewer."
+      },
+      {
+        "name": "cssContent",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "CSS styles scoped to the HTML viewer."
+      },
+      {
+        "name": "jsContent",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "JavaScript code executed within the viewer's shadow DOM context. Use 'context.shadowRoot' to access elements."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_tableviewer",
+    "description": "Places a TableViewer control at a grid cell. Displays tabular data with configurable columns, sorting, pagination, and border styling.",
+    "parameters": [
+      {
+        "name": "object",
+        "type": "List<Dictionary<string,",
+        "required": true,
+        "default": null,
+        "description": "Column definitions. Each column contains [ColumnName, DisplayName, WidthSize, WidthUnit, Sort, Show, Datatype]. WidthUnit: PX, FR, PCT."
+      },
+      {
+        "name": "pagination",
+        "type": "bool",
+        "required": false,
+        "default": "false",
+        "description": "Enable pagination for the table."
+      },
+      {
+        "name": "borderCollapse",
+        "type": "string",
+        "required": false,
+        "default": "\"collapse\"",
+        "description": "Border collapse style: collapse or separate."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_conditionalviewer",
+    "description": "Places a ConditionalViewer control at a grid cell. Renders different child content based on if/else if/else conditions. Each conditional branch maps to a container shown when its condition is met.",
+    "parameters": [
+      {
+        "name": "conditionId",
+        "type": "string",
+        "required": false,
+        "default": "\"\"",
+        "description": "Active condition ID that drives which branch is currently shown."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_navbar",
+    "description": "Places a Navbar control at a grid cell. Supports logo branding, hierarchical menu items with icons, submenu nesting, and configurable trigger modes.",
+    "parameters": [
+      {
+        "name": "logoContent",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Logo image content (URL or Base64 string)."
+      },
+      {
+        "name": "logoSourceType",
+        "type": "string",
+        "required": false,
+        "default": "\"Url\"",
+        "description": "Logo source type: Url or Base64."
+      },
+      {
+        "name": "logoAlt",
+        "type": "string",
+        "required": false,
+        "default": "\"Application Logo\"",
+        "description": "Alternate text for the logo image."
+      },
+      {
+        "name": "enableBranding",
+        "type": "bool",
+        "required": false,
+        "default": "true",
+        "description": "Enable branding (logo) in the navbar."
+      },
+      {
+        "name": "minWidth",
+        "type": "int",
+        "required": false,
+        "default": "280",
+        "description": "Minimum width of the navbar in PX."
+      },
+      {
+        "name": "menuItemTriggerMode",
+        "type": "string",
+        "required": false,
+        "default": "\"click\"",
+        "description": "Trigger mode for top-level menu items: click or hover."
+      },
+      {
+        "name": "submenuItemTriggerMode",
+        "type": "string",
+        "required": false,
+        "default": "\"click\"",
+        "description": "Trigger mode for submenu items: click or hover."
+      },
+      {
+        "name": "submenuIconSize",
+        "type": "int",
+        "required": false,
+        "default": "14",
+        "description": "Submenu item icon size in PX."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_header",
+    "description": "Places a Header (heading text) control at a grid cell. Supports heading levels (H1\u2013H6) with theme-aware font size variables and optional inline editing.",
+    "parameters": [
+      {
+        "name": "text",
+        "type": "string",
+        "required": false,
+        "default": "\"Header\"",
+        "description": "The heading text to display."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_hyperlink",
+    "description": "Places a Hyperlink control at a grid cell. Supports regular URLs, mailto links, and configurable link target (e.g. _blank, _self).",
+    "parameters": [
+      {
+        "name": "text",
+        "type": "string",
+        "required": false,
+        "default": "\"Link\"",
+        "description": "Display text for the hyperlink."
+      },
+      {
+        "name": "target",
+        "type": "string",
+        "required": false,
+        "default": "\"_blank\"",
+        "description": "Link open target: _blank (new tab), _self (same tab), _parent, _top."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_tab",
+    "description": "Adds or updates a tab control with multiple pages. Each tab item has label, name, and optional visible/disabled state. Set which tab is selected by default with selectedTabId. Appearance can be set when the control is created — it does not need a separate styling step. Style the whole tab with normal parameters (width, marginTop, backgroundColor, …). Style inner parts with section-prefixed parameters: tabHeader = tab bar area, tabLink = each tab label, tabPanel = page content area. Omit sectionName to apply each section style to every part that supports it. Set sectionName to tabHeader, tabLink, or tabPanel to target one part only.",
+    "parameters": [
+      {
+        "name": "boxOffsetX",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow offset X"
+      },
+      {
+        "name": "boxOffsetY",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow offset Y"
+      },
+      {
+        "name": "boxBlurRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow blur radius"
+      },
+      {
+        "name": "boxSpreadRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow spread radius"
+      },
+      {
+        "name": "boxShadowColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow color"
+      },
+      {
+        "name": "boxInset",
+        "type": "bool?",
+        "required": false,
+        "default": "null",
+        "description": "Box shadow inset"
+      },
+      {
+        "name": "textOffsetX",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow offset X"
+      },
+      {
+        "name": "textOffsetY",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow offset Y"
+      },
+      {
+        "name": "textBlurRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow blur radius"
+      },
+      {
+        "name": "textSpreadRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow spread radius"
+      },
+      {
+        "name": "textShadowColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow color"
+      },
+      {
+        "name": "textInset",
+        "type": "bool?",
+        "required": false,
+        "default": "null",
+        "description": "Text shadow inset"
+      },
+      {
+        "name": "sectionWidth",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section width."
+      },
+      {
+        "name": "sectionHeight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section height."
+      },
+      {
+        "name": "sectionMinHeight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section minimum height."
+      },
+      {
+        "name": "sectionMaxHeight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section maximum height."
+      },
+      {
+        "name": "sectionMinWidth",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section minimum width."
+      },
+      {
+        "name": "sectionMaxWidth",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section maximum width."
+      },
+      {
+        "name": "sectionOverflow",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section overflow."
+      },
+      {
+        "name": "sectionMarginTop",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section top margin."
+      },
+      {
+        "name": "sectionMarginBottom",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section bottom margin."
+      },
+      {
+        "name": "sectionMarginLeft",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section left margin."
+      },
+      {
+        "name": "sectionMarginRight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section right margin."
+      },
+      {
+        "name": "sectionPaddingTop",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section top padding."
+      },
+      {
+        "name": "sectionPaddingBottom",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section bottom padding."
+      },
+      {
+        "name": "sectionPaddingLeft",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section left padding."
+      },
+      {
+        "name": "sectionPaddingRight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section right padding."
+      },
+      {
+        "name": "sectionBorderWidth",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section border width."
+      },
+      {
+        "name": "sectionBorderRadius",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section border radius."
+      },
+      {
+        "name": "sectionBorderColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section border color."
+      },
+      {
+        "name": "sectionBorderStyle",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section border style."
+      },
+      {
+        "name": "sectionBackgroundColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section background color."
+      },
+      {
+        "name": "sectionFontSize",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section font size."
+      },
+      {
+        "name": "sectionFontWeight",
+        "type": "int?",
+        "required": false,
+        "default": "null",
+        "description": "Section font weight."
+      },
+      {
+        "name": "sectionFontFamily",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section font family."
+      },
+      {
+        "name": "sectionFontColor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section font color."
+      },
+      {
+        "name": "sectionTextAlign",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section text align."
+      },
+      {
+        "name": "sectionLetterSpacing",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section letter spacing."
+      },
+      {
+        "name": "sectionLineHeight",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section line height."
+      },
+      {
+        "name": "sectionTextIndent",
+        "type": "ISize?",
+        "required": false,
+        "default": "null",
+        "description": "Section text indent."
+      },
+      {
+        "name": "sectionCursor",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "Section cursor."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_accordion",
+    "description": "Places an Accordion control at a grid cell. Supports multiple collapsible panels, \" +\n             \"each with title, expanded state, visibility, disabled state, order, and optional content text. \" +\n             \"Set 'multiple' to true to allow several panels open at once.",
+    "parameters": [
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_carousel",
+    "description": "Places a Carousel control at a grid cell. Displays a slideshow of images \" +\n             \"with configurable auto-play, indicators, navigation controls, and looping behavior.",
+    "parameters": [
+      {
+        "name": "interval",
+        "type": "int",
+        "required": false,
+        "default": "3",
+        "description": "Auto-advance interval in seconds between slides. Default is 3."
+      },
+      {
+        "name": "circular",
+        "type": "bool",
+        "required": false,
+        "default": "true",
+        "description": "When true, the carousel loops back to the first slide after the last. Default is true."
+      },
+      {
+        "name": "showIndicators",
+        "type": "bool",
+        "required": false,
+        "default": "true",
+        "description": "Show dot indicators below the carousel. Default is true."
+      },
+      {
+        "name": "showControls",
+        "type": "bool",
+        "required": false,
+        "default": "true",
+        "description": "Show previous/next navigation arrow controls. Default is true."
+      },
+      {
+        "name": "autoPlay",
+        "type": "bool",
+        "required": false,
+        "default": "true",
+        "description": "Automatically advance slides at the specified interval. Default is true."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_repeater",
+    "description": "Places a Repeater container at a grid cell. A Repeater renders its child controls \" +\n             \"repeatedly for each record in a bound data source. Supports flex and grid layout modes \" +\n             \"with configurable content placement (direction, wrap, alignment).",
+    "parameters": [
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_validation_placeholder",
+    "description": "Places a ValidationPlaceholder control at a grid cell. A ValidationPlaceholder is the display target where validation error messages are rendered. Add one near each validated control and reference its ID in configure_validation via placeholderId. displayBehavior controls what happens when the error clears: 0 = Hide (default, collapses the placeholder), 1 = Clear (keeps the placeholder visible but empties the message text).",
+    "parameters": [
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  },
+  {
+    "tool_name": "configure_popover",
+    "description": "Places a Popover control at a grid cell. A Popover displays a floating popup panel \" +\n             \"anchored to a trigger element. Supports click or hover trigger modes, configurable \" +\n             \"positioning, offset, and close behavior.",
+    "parameters": [
+      {
+        "name": "offset",
+        "type": "int",
+        "required": false,
+        "default": "0",
+        "description": "Pixel gap between the trigger element and the popup panel. Default is 0."
+      },
+      {
+        "name": "closeOnEscape",
+        "type": "bool",
+        "required": false,
+        "default": "false",
+        "description": "When true, pressing the Escape key closes the popover. Default is false."
+      },
+      {
+        "name": "formId",
+        "type": "string?",
+        "required": false,
+        "default": "null",
+        "description": "The form ID. Optional."
+      }
+    ]
+  }
+]

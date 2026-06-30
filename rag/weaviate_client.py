@@ -14,4 +14,3 @@ client = weaviate.connect_to_weaviate_cloud(
 )
 
 print("Connected to the weaviate Successfully")
-# client.close()

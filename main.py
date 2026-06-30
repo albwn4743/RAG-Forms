@@ -1,29 +1,31 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
 
-from rag.search import search_forms
-from rag.retrieve_template import retrieve_templates
+from rag.search_tools import search_tools
 
 app = FastAPI()
+
+
 class SearchRequest(BaseModel):
     query: str
 
+
 @app.post("/rag/search")
 def search(request: SearchRequest):
-    results = search_forms(request.query)
+    results = search_tools(
+        query=request.query,
+        limit=5,
+        # min_score=0.60 
+    )
+
     if not results:
         return {
             "success": False,
-            "message": "No matching template found"
+            "message": "No matching tools found."
         }
-    templates = retrieve_templates(results)
-    response=[]
-    for result, template in zip(results,templates):
-        if result.metadata.score>=0.61:
-            response.append({
-            "form_id": result.properties["form_id"],
-            # "distance": result.metadata.distance,
-            "score": result.metadata.score,
-            "template": template
-        })
-    return response
+
+    return {
+        "success": True,
+        "count": len(results),
+        "results": results
+    }

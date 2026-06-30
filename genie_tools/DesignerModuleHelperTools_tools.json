@@ -4,7 +4,7 @@
   "tools": [
     {
       "tool_name": "get_form",
-      "description": "Returns the full JSON structure of a form including all controls and their properties. Omit formId to get the active form.",
+      "description": "Retrieves the complete structure of the active form or a specified form, including the root Form control, all child controls, control IDs, parent-child hierarchy, layouts, properties, and configuration. Required before creating or updating controls when the root control ID, existing layout, or current form structure must be identified.",
       "parameters": []
     },
     {
@@ -84,6 +84,11 @@
           "description": "The form ID to retrieve triggers for. Optional. If not provided, the active form will be used."
         }
       ]
+    },
+    {
+      "tool_name": "get_active_formId",
+      "description": "Retrieves the currently active form's name and unique form ID (module ID) from the designer. Use this tool when working with multiple forms or after creating, loading, or switching forms to identify the active form. Returns the active form's name and formId, which can be used by tools that require a form identifier.",
+      "parameters": []
     }
   ]
 }

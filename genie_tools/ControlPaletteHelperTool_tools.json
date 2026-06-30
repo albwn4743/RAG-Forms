@@ -3,10 +3,22 @@
   "tool_count": 2,
   "tools": [
     {
-      "tool_name": "list_control_types"
+      "tool_name": "list_control_types",
+      "description": "Lists all available control type names in the palette. Use to discover valid controlType values for get_control_schema.",
+      "parameters": []
     },
     {
-      "tool_name": "list_palette_templates"
+      "tool_name": "list_palette_templates",
+      "description": "Lists available visual style templates for a given control type. Use to find valid templateId values to pass to configure_* tools.",
+      "parameters": [
+        {
+          "name": "controlType",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The control type to get palette content by (e.g., 'Button')."
+        }
+      ]
     }
   ]
 }

@@ -874,7 +874,7 @@
     },
     {
       "tool_name": "configure_validation",
-      "description": "Adds or updates a validation addon on a control. Use configure_validation_placeholder first to create the placeholder control, then reference its ID here via placeholderId. Attach to a control via parentStackId.",
+      "description": "Adds or updates validation rules on a control. Use this tool to make fields required, validate email addresses, enforce password policies, apply regex validation, validate character length, number ranges, date ranges, file types, file sizes, and list-based validation. Use configure_validation_placeholder first to create the validation placeholder control, then reference its ID through placeholderId. Attach the validation to a control using parentStackId.",
       "parameters": [
         {
           "name": "controlId",

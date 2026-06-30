@@ -1,0 +1,132 @@
+{
+  "category": "DesignerAIHelperTools",
+  "tool_count": 7,
+  "tools": [
+    {
+      "tool_name": "send_ai_message",
+      "description": "Sends a message from the AI assistant to the form designer's status or notification area. Use this to keep the user informed about AI actions, such as 'I am analyzing the form layout...' or 'I have successfully applied the requested styles'.",
+      "commented_out": false,
+      "parameters": []
+    },
+    {
+  "tool_name": "list_controls",
+  "description": "Retrieves every control in the active form, returning the controlId, controlName, and controlType for each control. Used to discover existing controls, locate controls by name, identify valid control IDs, and verify the current form before configuring, styling, deleting, or adding child controls."
+},
+    {
+      "tool_name": "undo_form",
+      "description": "Reverts the most recent form modification. This includes operations like adding a control, updating properties, deleting elements, or moving controls within the layout. Use this tool when a previous action needs to be rolled back.",
+      "commented_out": false,
+      "parameters": []
+    },
+    {
+      "tool_name": "redo_form",
+      "description": "Restores the most recently undone form modification. This reapplies actions such as adding, updating, deleting, or moving controls.",
+      "commented_out": false,
+      "parameters": []
+    },
+    {
+      "tool_name": "form_compare",
+      "description": "Compares the current form state with the saved version and returns differences including added, deleted, and modified controls with detailed change information.",
+      "commented_out": false,
+      "parameters": []
+    },
+    {
+      "tool_name": "configure_workflow",
+      "description": "Adds, updates, or deletes a workflow in the active form. For add: workflowName is required. For update/delete: workflowId is required.",
+      "commented_out": false,
+      "parameters": [
+        {
+          "name": "workflowType",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow type. Accepted values: 'client' or 'server'."
+        },
+        {
+          "name": "action",
+          "type": "string",
+          "required": false,
+          "default": "\"add\"",
+          "description": "The action to perform. Accepted values: 'add', 'update', or 'delete'."
+        },
+        {
+          "name": "workflowName",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The workflow name. Required when action is 'add'. Optional when action is 'update'."
+        },
+        {
+          "name": "workflowId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The workflow ID. Required when action is 'update' or 'delete'."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_workflow_activity",
+      "description": "Adds, updates, or deletes an activity within a workflow. For add: activityType is required. For update/delete: provide activityId, or activityType to locate the activity.",
+      "commented_out": false,
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID to modify. Required."
+        },
+        {
+          "name": "action",
+          "type": "string",
+          "required": false,
+          "default": "\"add\"",
+          "description": "The action to perform. Accepted values: 'add', 'update', or 'delete'."
+        },
+        {
+          "name": "workflowType",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Optional workflow type hint: 'client' or 'server'."
+        },
+        {
+          "name": "activityType",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The activity type identifier (e.g. 'GF.ShowBusyIndicator'). Required when action is 'add'."
+        },
+        {
+          "name": "activityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "The activity ID. Required for update/delete unless activityType is provided to locate the activity."
+        },
+        {
+          "name": "label",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Display label for the activity."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string?",
+          "required": false,
+          "default": "null",
+          "description": "Parent activity ID for nested activities."
+        },
+        {
+          "name": "index",
+          "type": "int?",
+          "required": false,
+          "default": "null",
+          "description": "Insert position within the parent container."
+        }
+      ]
+    }
+  ]
+}

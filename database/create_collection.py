@@ -1,6 +1,6 @@
 from rag.weaviate_client import client
 
-collection_name = "FormTemplate"
+collection_name = "ToolLibrary"
 
 try:
     existing = client.collections.list_all()

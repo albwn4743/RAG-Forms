@@ -1,21 +1,18 @@
 import json
-from pathlib import Path
-from rag.form_analyzer import analyze_form
-from rag.retrieval_builder import build_retrieval_text
-forms_folder = Path("Genie_forms")
-for file in forms_folder.glob("*.json"):
-    form_id = file.stem
-    with open(
-        file,
-        "r",
-        encoding="utf-8"
-    ) as f:
-        form = json.load(f)
-    features = analyze_form(form)
-    retrieval_text = build_retrieval_text(
-        form_id,
-        features
-    )
-    print("\n")
+
+from rag.build_tool_retrieval import (
+    build_tool_retrieval_text
+)
+
+with open(
+    "tools/ui_tools.json",
+    encoding="utf-8"
+) as f:
+
+    tools = json.load(f)
+
+for tool in tools:
+
+    retrieval_text = build_tool_retrieval_text(tool)
     print("=" * 80)
     print(retrieval_text)

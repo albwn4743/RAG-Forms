@@ -1,10 +1,18 @@
-{
-  "category": "PermissionSetManagerTool",
-  "tools": [
-    {
-      "tool_name": "list_permission_sets",
-      "description": "Lists all permission sets in the project. Returns data.permissionSets with id and name. Use id as permissionSetId in configure_apply_permission_set.",
-      "parameters": []
-    }
-  ]
-}
+[
+  {
+    "tool_name": "list_permission_sets",
+    "description": "Retrieve all permission sets configured in the project. Returns each permission set with its id, name, assigned roles, and form permissions. Use the returned permission set id when applying a permission set to forms or controls."
+  },
+  {
+    "tool_name": "create_permission_set",
+    "description": "Create a new permission set for role-based access control. Creates a unique permission set with a name, optional roles, and form permissions. Supports configuring form access levels such as FullAccess, View, Edit, and NoAccess, along with optional control permissions and navigation forms."
+  },
+  {
+    "tool_name": "update_permission_set",
+    "description": "Update an existing permission set by id or name. Replaces the entire permission set configuration, including the permission set name, assigned roles, form permissions, control permissions, and navigation forms."
+  },
+  {
+    "tool_name": "delete_permission_set",
+    "description": "Delete an existing permission set by id or name. Removes the specified permission set from the project and returns the operation result."
+  }
+]

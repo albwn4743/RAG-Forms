@@ -3,7 +3,7 @@
   "tools": [
     {
       "tool_name": "configure_set_control_property",
-      "description": "",
+      "description": "Adds or updates a Set Control Property activity in a server workflow. Changes visual or basic properties of one or more controls, including size, spacing, borders, background, font, opacity, cursor, shadows, visibility, and other supported control properties. Specify the target property using propertyName and provide the corresponding property values. Omit activityId to add a new activity or provide it to update an existing one.",
       "parameters": [
         {
           "name": "workflowId",
