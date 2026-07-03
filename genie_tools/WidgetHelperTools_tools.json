@@ -4,16 +4,16 @@
   "tools": [
     {
       "tool_name": "list_widgets",
-      "description": "Returns all available widgets that can be placed on the form. Each widget is a pre-built group of controls (e.g. 'Contact Details', 'Address Block'). Use this before calling configure_widget to discover valid widgetId values and understand what fields each widget contains. Returns: array of { widgetId, name, description, fields[] }",
+      "description": "Retrieve all available widgets that can be added to a form. Returns widget IDs, names, descriptions, and the fields contained in each widget. Use to discover available widgets before adding or inspecting a widget.",
       "parameters": []
     },
     {
       "tool_name": "configure_widget",
-      "description": "Adds a widget onto the active form at a specific grid position inside a parent container. A widget is a pre-built group of controls added as a single unit. Before calling this: - Call list_widgets to get a valid widgetId. - Call get_form to find a valid parentId (must be a Grid container). Parameters: - widgetId: ID of the widget to add (from list_widgets). - parentId: ID of the Grid control that will contain the widget. - row: Grid row to place the widget in (1-based, default: 1). - column: Grid column to place the widget in (1-based, default: 1). - rowSpan: Number of rows the widget should span (optional). - columnSpan: Number of columns the widget should span (optional). Returns: { widgetId, widgetName, rootControlId, childControlIds[] }",
-       "dependencies": [
-    "list_widgets",
-    "get_form"
-  ],
+      "description": "Add a widget to the active form inside a Grid container. A widget is a pre-built group of controls added as a single unit. Requires a widget ID from list_widgets and a parent Grid control ID from get_form. Configures the widget position using row, column, rowSpan, and columnSpan. Returns the widget ID, widget name, root control ID, and generated child control IDs.",
+      "dependencies": [
+        "list_widgets",
+        "get_form"
+      ],
       "parameters": [
         {
           "name": "widgetId",
@@ -61,10 +61,10 @@
     },
     {
       "tool_name": "widget_controls",
-      "description": "Returns a structural preview of the controls inside a widget template. Use this to understand the layout and control types within a widget before adding it to the form. Important: The IDs returned here are template-local references, NOT real form control IDs. Do not use these IDs to target controls on the form — use get_all_control_content after adding the widget via configure_widget to get the actual form control IDs. Parameters: - widgetId: ID of the widget to inspect (from list_widgets). Returns: array of control definitions within the widget template.",
+      "description": "Retrieve the control structure of a widget template before adding it to a form. Returns the widget layout, control definitions, and control types. The returned control IDs are template-only and cannot be used as form control IDs. Use get_all_control_content after configure_widget to retrieve the actual control IDs created in the form.",
       "dependencies": [
-    "list_widgets"
-  ],
+        "list_widgets"
+      ],
       "parameters": [
         {
           "name": "widgetId",

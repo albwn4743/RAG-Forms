@@ -3,7 +3,7 @@
   "tools": [
     {
       "tool_name": "list_activities",
-      "description": "Lists all available activity types in the designer. Use type='client' to return client activities, type='server' to return server activities, or omit/type='both' to return both.",
+      "description": "Retrieve all available activity types in the designer. Use type='client' to return client activities, type='server' to return server activities, or omit/type='both' to return both.",
       "parameters": [
         {
           "name": "formId",
@@ -16,7 +16,7 @@
     },
     {
       "tool_name": "list_activities_by_workflow_id",
-      "description": "Lists activities for a specific workflow by its ID. If formId is not provided, the active form is used.",
+      "description": "Retrieve activities for a specific workflow by its ID. If formId is not provided, the active form is used.",
       "parameters": [
         {
           "name": "workflowId",
@@ -29,7 +29,7 @@
     },
     {
       "tool_name": "configure_messagebox",
-      "description": "Adds or updates a MessageBox activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'. Use messageType='constant', 'variable', or 'script'.",
+      "description": "Configure a MessageBox activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'. Use messageType='constant', 'variable', or 'script'.",
       "parameters": [
         {
           "name": "workflowId",
@@ -91,7 +91,7 @@
     },
     {
       "tool_name": "configure_assign",
-      "description": "Adds or updates an Assign activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure an Assign activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
       "parameters": [
         {
           "name": "workflowId",
@@ -167,7 +167,7 @@
     },
     {
       "tool_name": "configure_navigate_to_form",
-      "description": "Adds or updates a Navigate to Form activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a Navigate to Form activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
       "parameters": [
         {
           "name": "workflowId",
@@ -236,7 +236,7 @@
     },
     {
       "tool_name": "configure_loop",
-      "description": "Adds or updates a Loop activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a Loop activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
       "parameters": [
         {
           "name": "workflowId",
@@ -305,7 +305,7 @@
     },
     {
       "tool_name": "configure_foreach",
-      "description": "Adds or updates a ForEach activity. Loops through each item in a collection (array, list, DataTable, etc.). Use parentActivityId on other configure_* tools to add activities inside the loop body. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a ForEach activity. Loops through each item in a collection (array, list, DataTable, etc.). Use parentActivityId on other configure_* tools to add activities inside the loop body. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
       "parameters": [
         {
           "name": "workflowId",
@@ -381,7 +381,7 @@
     },
     {
       "tool_name": "configure_split_string",
-      "description": "Adds or updates a SplitString activity that splits an input string into an array using one or more separators. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a SplitString activity that splits an input string into an array using one or more separators. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
       "parameters": [
         {
           "name": "workflowId",
@@ -471,7 +471,7 @@
     },
     {
       "tool_name": "configure_substring",
-      "description": "Adds or updates a SubString activity that extracts part of a string starting at a zero-based index, optionally for a given length (extracts to the end when length is omitted). action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a SubString activity that extracts part of a string starting at a zero-based index, optionally for a given length (extracts to the end when length is omitted). action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
       "parameters": [
         {
           "name": "workflowId",
@@ -568,7 +568,7 @@
     },
     {
       "tool_name": "configure_decision",
-      "description": "Adds or updates a Decision (if/else) activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a Decision (if/else) activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
       "parameters": [
         {
           "name": "workflowId",
@@ -623,7 +623,7 @@
     },
     {
       "tool_name": "configure_load_form",
-      "description": "Adds or updates a LoadForm activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'. renderType: 0=MainFrame (default), 1=CurrentFrame, 2=Viewer (requires controlVariable). Map argument names from the target form's client arguments for client workflows, or server arguments for server workflows (resolved automatically from workflowId).",
+      "description": "Configure a LoadForm activity. action: 'add' (default) or 'update'. activityId is required when action is 'update'. renderType: 0=MainFrame (default), 1=CurrentFrame, 2=Viewer (requires controlVariable). Map argument names from the target form's client arguments for client workflows, or server arguments for server workflows (resolved automatically from workflowId).",
       "parameters": [
         {
           "name": "workflowId",
@@ -665,7 +665,7 @@
           "type": "List<Dictionary<string, object>>?",
           "required": false,
           "default": "null",
-          "description": "Arguments passed to the loaded form. Each item is an object with: argument (name, required — must match a client/server argument on the target form), value (required), valueExpressionType ('constant', 'variable', or 'script', default 'constant'), dataType (e.g. 'System.String', default 'System.String'), direction ('In', 'Out', or 'InOut', default 'In')."
+          "description": "Arguments passed to the loaded form. Each item is an object with: argument (name, required \u2014 must match a client/server argument on the target form), value (required), valueExpressionType ('constant', 'variable', or 'script', default 'constant'), dataType (e.g. 'System.String', default 'System.String'), direction ('In', 'Out', or 'InOut', default 'In')."
         },
         {
           "name": "controlVariable",
@@ -713,7 +713,7 @@
     },
     {
       "tool_name": "configure_load_popup_form",
-      "description": "Adds or updates a Load Popup Form activity, which loads a form in a popup dialog. action: 'add' (default) or 'update'. activityId is required when action is 'update'. Map argument names from the target form's client arguments for client workflows, or server arguments for server workflows (resolved automatically from workflowId).",
+      "description": "Configure a Load Popup Form activity, which loads a form in a popup dialog. action: 'add' (default) or 'update'. activityId is required when action is 'update'. Map argument names from the target form's client arguments for client workflows, or server arguments for server workflows (resolved automatically from workflowId).",
       "parameters": [
         {
           "name": "workflowId",
@@ -776,7 +776,7 @@
           "type": "List<Dictionary<string, object>>?",
           "required": false,
           "default": "null",
-          "description": "Arguments passed to the loaded form. Each item is an object with: argument (name, required — must match a client/server argument on the target form), value (required), valueExpressionType ('constant', 'variable', or 'script', default 'constant'), dataType (e.g. 'System.String', default 'System.String'), direction ('In', 'Out', or 'InOut', default 'In')."
+          "description": "Arguments passed to the loaded form. Each item is an object with: argument (name, required \u2014 must match a client/server argument on the target form), value (required), valueExpressionType ('constant', 'variable', or 'script', default 'constant'), dataType (e.g. 'System.String', default 'System.String'), direction ('In', 'Out', or 'InOut', default 'In')."
         },
         {
           "name": "activityId",
@@ -817,7 +817,7 @@
     },
     {
       "tool_name": "configure_close_popup_form",
-      "description": "Adds or updates a Close Popup Form activity, which closes an open popup form. Has no configurable inputs. The workflow type is resolved automatically. The activity must execute inside a form that was opened as a popup.",
+      "description": "Configure a Close Popup Form activity, which closes an open popup form. Has no configurable inputs. The workflow type is resolved automatically. The activity must execute inside a form that was opened as a popup.",
       "parameters": [
         {
           "name": "workflowId",
@@ -865,7 +865,7 @@
     },
     {
       "tool_name": "configure_switch",
-      "description": "Adds or updates a Decision Switch activity (switch/case). The switch evaluates 'expression' and routes to the matching ConditionActivity case. Pass 'conditions' as a list of case objects, each with: value (required — the case value to match), valueType ('constant', 'variable', or 'script', default 'constant'), conditionId (optional explicit ID for the ConditionActivity, useful for later parentActivityId references), label (optional label). A Default case is always appended automatically. After creating the switch, add child activities to a specific case by passing that case's conditionId as parentActivityId in any configure_* tool call. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a Decision Switch activity (switch/case). The switch evaluates 'expression' and routes to the matching ConditionActivity case. Pass 'conditions' as a list of case objects, each with: value (required \u2014 the case value to match), valueType ('constant', 'variable', or 'script', default 'constant'), conditionId (optional explicit ID for the ConditionActivity, useful for later parentActivityId references), label (optional label). A Default case is always appended automatically. After creating the switch, add child activities to a specific case by passing that case's conditionId as parentActivityId in any configure_* tool call. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
       "parameters": [
         {
           "name": "workflowId",
@@ -934,10 +934,10 @@
     },
     {
       "tool_name": "configure_condition",
-      "description": "Adds or updates a ConditionActivity case inside a Decision Switch. When adding, parentActivityId must be the SwitchActivity ID; the case is inserted before Default. To nest activities inside a case, pass that case's conditionId as parentActivityId in configure_* tools.",
+      "description": "Configure a ConditionActivity case inside a Decision Switch. When adding, parentActivityId must be the SwitchActivity ID; the case is inserted before Default. To nest activities inside a case, pass that case's conditionId as parentActivityId in configure_* tools.",
       "dependencies": [
-    "configure_switch"
-  ],
+        "configure_switch"
+      ],
       "parameters": [
         {
           "name": "workflowId",
@@ -999,7 +999,7 @@
     },
     {
       "tool_name": "configure_date_difference",
-      "description": "Adds or updates a DateTime Difference activity. Calculates the difference between two date expressions and stores the result in a workflow variable. interval: 0=millisecond, 1=second, 2=minute, 3=hour, 4=day, 5=week, 6=month, 7=year. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a DateTime Difference activity. Calculates the difference between two date expressions and stores the result in a workflow variable. interval: 0=millisecond, 1=second, 2=minute, 3=hour, 4=day, 5=week, 6=month, 7=year. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
       "parameters": [
         {
           "name": "workflowId",
@@ -1089,7 +1089,7 @@
     },
     {
       "tool_name": "configure_get_current_datetime",
-      "description": "Adds or updates a Get Current DateTime activity. Captures the current date/time in the specified time zone into a workflow variable. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a Get Current DateTime activity. Captures the current date/time in the specified time zone into a workflow variable. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
       "parameters": [
         {
           "name": "workflowId",
@@ -1151,7 +1151,7 @@
     },
     {
       "tool_name": "configure_get_device_info",
-      "description": "Adds or updates a Get Device Info activity. Captures device, browser and screen information into workflow variables. Provide a variable name only for each output you want to capture; omit the rest. Workflow type is resolved automatically from workflowId. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a Get Device Info activity. Captures device, browser and screen information into workflow variables. Provide a variable name only for each output you want to capture; omit the rest. Workflow type is resolved automatically from workflowId. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
       "parameters": [
         {
           "name": "workflowId",
@@ -1269,7 +1269,7 @@
     },
     {
       "tool_name": "configure_form_validation",
-      "description": "Adds or updates a FormValidation (Check Form Validation) activity. Checks form validation and stores the boolean result in a variable. Workflow type is resolved automatically from workflowId. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a FormValidation (Check Form Validation) activity. Checks form validation and stores the boolean result in a variable. Workflow type is resolved automatically from workflowId. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
       "parameters": [
         {
           "name": "workflowId",
@@ -1338,7 +1338,7 @@
     },
     {
       "tool_name": "configure_set_control_state",
-      "description": "Adds or updates a Set Control State activity. Applies a custom state to one or more controls. Workflow type is resolved automatically from workflowId. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a Set Control State activity. Applies a custom state to one or more controls. Workflow type is resolved automatically from workflowId. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
       "parameters": [
         {
           "name": "workflowId",
@@ -1400,7 +1400,7 @@
     },
     {
       "tool_name": "configure_remove_control_state",
-      "description": "Adds or updates a Remove Control State activity. Removes a custom state from one or more controls. Workflow type is resolved automatically from workflowId. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a Remove Control State activity. Removes a custom state from one or more controls. Workflow type is resolved automatically from workflowId. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
       "parameters": [
         {
           "name": "workflowId",
@@ -1462,10 +1462,10 @@
     },
     {
       "tool_name": "configure_continue",
-      "description": "Adds or updates a Continue activity. Continue skips the remaining activities in the current loop iteration. The workflow type is resolved automatically. The activity must execute inside a loop.",
+      "description": "Configure a Continue activity. Continue skips the remaining activities in the current loop iteration. The workflow type is resolved automatically. The activity must execute inside a loop.",
       "dependencies": [
-    "configure_loop"
-  ],
+        "configure_loop"
+      ],
       "parameters": [
         {
           "name": "workflowId",
@@ -1513,7 +1513,7 @@
     },
     {
       "tool_name": "configure_finally",
-      "description": "Adds or updates the scheduled Finally block of a client or server workflow. Activities nested under this block run after the main workflow, whether it succeeds or fails. Use the returned activity ID as parentActivityId when adding child activities.",
+      "description": "Configure the scheduled Finally block of a client or server workflow. Activities nested under this block run after the main workflow, whether it succeeds or fails. Use the returned activity ID as parentActivityId when adding child activities.",
       "parameters": [
         {
           "name": "workflowId",
@@ -1547,7 +1547,7 @@
     },
     {
       "tool_name": "configure_on_error",
-      "description": "Adds or updates the scheduled On Error block of a client or server workflow. Its child activities run when the main workflow throws an unhandled error. Use the returned activity ID as parentActivityId when adding child activities.",
+      "description": "Configure the scheduled On Error block of a client or server workflow. Its child activities run when the main workflow throws an unhandled error. Use the returned activity ID as parentActivityId when adding child activities.",
       "parameters": [
         {
           "name": "workflowId",
@@ -1590,6 +1590,185 @@
           "required": false,
           "default": "null",
           "description": ""
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_custom_state",
+      "description": "Create or delete a custom state on one or more controls. Use this tool to define reusable control states that can later be referenced by other features such as Selectable. Supports creating a new custom state or deleting an existing state.",
+      "parameters": [
+        {
+          "name": "controlIds",
+          "type": "string[]",
+          "required": true,
+          "default": null,
+          "description": "The unique identifiers of one or more controls to configure."
+        },
+        {
+          "name": "action",
+          "type": "string",
+          "required": false,
+          "default": "\"create\"",
+          "description": "Action to perform. Accepted values: 'create' or 'delete'. Default is 'create'."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "required": false,
+          "default": null,
+          "description": "Display name of the custom state. Required when action is 'create'."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "required": false,
+          "default": null,
+          "description": "Existing custom state name or ID. Used when action is 'delete'."
+        },
+        {
+          "name": "formId",
+          "type": "string",
+          "required": false,
+          "default": null,
+          "description": "Optional form ID. If omitted, the active form is used."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_selectable",
+      "description": "Add, update, or delete the Selectable addon on a control. Use this tool to make controls selectable, optionally grouping multiple controls so only one control in the group can remain selected. The active state must reference an existing custom state on the control.",
+      "parameters": [
+        {
+          "name": "controlId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The ID of the control to configure as selectable."
+        },
+        {
+          "name": "groupName",
+          "type": "string",
+          "required": false,
+          "default": "\"\"",
+          "description": "Selection group name shared by related controls. Required for 'add' and 'update'."
+        },
+        {
+          "name": "activeState",
+          "type": "string",
+          "required": false,
+          "default": "\"\"",
+          "description": "Existing custom state name or ID that is applied when the control is selected. Required for 'add' and 'update'."
+        },
+        {
+          "name": "action",
+          "type": "string",
+          "required": false,
+          "default": "\"add\"",
+          "description": "Action to perform. Accepted values: 'add', 'update', or 'delete'. Default is 'add'."
+        },
+        {
+          "name": "formId",
+          "type": "string",
+          "required": false,
+          "default": null,
+          "description": "Optional form ID. If omitted, the active form is used."
+        }
+      ]
+    },
+    {
+      "tool_name": "configure_add_datetime",
+      "description": "Add or update an Add DateTime workflow activity. Use this activity to add or subtract a specified amount of time from a date/time expression and store the resulting DateTime in a workflow variable. Supports milliseconds, seconds, minutes, hours, days, weeks, months, and years.",
+      "parameters": [
+        {
+          "name": "workflowId",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "The workflow ID where the activity will be created or updated."
+        },
+        {
+          "name": "interval",
+          "type": "integer",
+          "required": false,
+          "default": 7,
+          "description": "Time unit to add. Accepted values: 0=millisecond, 1=second, 2=minute, 3=hour, 4=day, 5=week, 6=month, 7=year. Default is 7 (year)."
+        },
+        {
+          "name": "dateTime",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Base date/time expression (for example, 'DatePicker1.value' or a workflow variable)."
+        },
+        {
+          "name": "dateTimeType",
+          "type": "string",
+          "required": false,
+          "default": "\"script\"",
+          "description": "Specifies how the dateTime value is interpreted. Accepted values: 'script', 'variable', or 'constant'."
+        },
+        {
+          "name": "number",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Signed amount of time to add. Use negative values to subtract."
+        },
+        {
+          "name": "numberType",
+          "type": "string",
+          "required": false,
+          "default": "\"constant\"",
+          "description": "Specifies how the number value is interpreted. Accepted values: 'constant', 'variable', or 'script'."
+        },
+        {
+          "name": "outputVariable",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Workflow variable that will store the resulting DateTime value."
+        },
+        {
+          "name": "activityId",
+          "type": "string",
+          "required": false,
+          "default": null,
+          "description": "Activity ID to update an existing Add DateTime activity. If omitted, a new activity is created."
+        },
+        {
+          "name": "parentActivityId",
+          "type": "string",
+          "required": false,
+          "default": null,
+          "description": "Optional parent Decision or Loop activity ID. Used only when creating a new activity."
+        },
+        {
+          "name": "label",
+          "type": "string",
+          "required": false,
+          "default": null,
+          "description": "Optional label displayed for the workflow activity."
+        },
+        {
+          "name": "formId",
+          "type": "string",
+          "required": false,
+          "default": null,
+          "description": "Optional form ID. If omitted, the active form is used."
+        },
+        {
+          "name": "disable",
+          "type": "boolean",
+          "required": false,
+          "default": false,
+          "description": "When true, the activity is disabled."
+        },
+        {
+          "name": "skipError",
+          "type": "boolean",
+          "required": false,
+          "default": false,
+          "description": "When true, workflow execution continues if this activity encounters an error."
         }
       ]
     }

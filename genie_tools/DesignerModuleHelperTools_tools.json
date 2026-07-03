@@ -4,15 +4,15 @@
   "tools": [
     {
       "tool_name": "get_form",
-      "description": "Retrieves the complete structure of the active form or a specified form, including the root Form control, all child controls, control IDs, parent-child hierarchy, layouts, properties, and configuration. Required before creating or updating controls when the root control ID, existing layout, or current form structure must be identified.",
+      "description": "Retrieve the complete form definition, including the root Form control, child controls, control IDs, parent-child hierarchy, layouts, properties, and configuration. Use to inspect the current form structure before creating, updating, or deleting controls.",
       "parameters": []
     },
     {
       "tool_name": "replace_form_content",
-      "description": "Replaces the entire JSON content of a form in one write. Use only for bulk structural changes — prefer configure_* tools for adding or modifying individual controls.",
+      "description": "Replace the entire JSON content of a form in a single operation. Intended for bulk form structure updates. Use configure_* tools for individual control creation or modification.",
       "dependencies": [
-    "get_active_formId"
-  ],
+        "get_active_formId"
+      ],
       "parameters": [
         {
           "name": "moduleId",
@@ -25,12 +25,12 @@
     },
     {
       "tool_name": "delete_form",
-      "description": "Permanently deletes an entire form module or folder by ID. Irreversible — always confirm with the user before calling.",
+      "description": "Delete a form module or folder by its ID. This operation permanently removes the form or folder and cannot be undone. Confirm with the user before deleting.",
       "parameters": []
     },
     {
       "tool_name": "create_form",
-      "description": "Creates a new form module. Leave moduleContentJson empty to start with a blank form.",
+      "description": "Create a new form module. Optionally provide the initial form JSON content or leave moduleContentJson empty to create a blank form.",
       "parameters": [
         {
           "name": "moduleName",
@@ -57,27 +57,27 @@
     },
     {
       "tool_name": "save_active_editor",
-      "description": "Saves the editor that is currently active/open in the designer.",
+      "description": "Save the currently active editor in the designer.",
       "parameters": []
     },
     {
       "tool_name": "save_all_editors",
-      "description": "Saves all editors currently open in the designer.",
+      "description": "Save all editors currently open in the designer.",
       "parameters": []
     },
     {
       "tool_name": "list_project_modules",
-      "description": "Returns the full project tree of forms, folders, and resources with their IDs. Use to locate a formId before calling get_form on a specific form.",
+      "description": "Retrieve the project module tree, including forms, folders, resources, and their IDs. Use to locate a form ID before retrieving or modifying a specific form.",
       "parameters": []
     },
     {
       "tool_name": "get_form_structure",
-      "description": "Returns the form structure (controls and vNodes) along with form metadata (name, type, moduleId, path). Excludes workflows and triggers. Omit formId to use the active form.",
+      "description": "Retrieve the form structure, including controls, virtual nodes (vNodes), and form metadata such as name, type, moduleId, and path. Excludes workflows and triggers. Uses the active form when formId is not provided.",
       "parameters": []
     },
     {
       "tool_name": "get_form_triggers",
-      "description": "Returns the triggers defined on a form. Use type='client' for client triggers only, type='server' for server triggers only, or omit/type='both' to return both. If formId is not provided, the active form is used.",
+      "description": "Retrieve the client and server triggers defined for a form. Filter by client, server, or both trigger types. Uses the active form when formId is not provided.",
       "parameters": [
         {
           "name": "formId",
@@ -90,7 +90,7 @@
     },
     {
       "tool_name": "get_active_formId",
-      "description": "Retrieves the currently active form's name and unique form ID (module ID) from the designer. Use this tool when working with multiple forms or after creating, loading, or switching forms to identify the active form. Returns the active form's name and formId, which can be used by tools that require a form identifier.",
+      "description": "Retrieve the active form name and form ID (module ID) from the designer. Use to identify the currently active form before retrieving, replacing, or modifying form content.",
       "parameters": []
     }
   ]

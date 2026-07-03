@@ -3,28 +3,28 @@
   "tools": [
     {
       "tool_name": "get_datalists",
-      "description": "Use this first when the user asks about available datalists or when you need a datalist ID before reading details, adding datacolumns, updating datacolumns, deleting datacolumns, or creating lookup datacolumns. Returns the datalists in the data library with the identifiers needed by the other datalist tools.",
+      "description": "Retrieve all datalists in the project. Returns datalist names and IDs required for inspecting datalists, managing datacolumns, configuring data bindings, and performing datalist operations.",
       "parameters": []
     },
     {
       "tool_name": "get_datalist_details",
-      "description": "Use this when you need to inspect one datalist before changing it, answer questions about its current datacolumns, or find a datacolumn ID for update/delete. Returns the selected datalist and its datacolumn definitions.",
+      "description": "Retrieve the definition of a datalist, including its datacolumns, column IDs, data types, and configuration. Use to inspect a datalist before adding, updating, deleting, or binding datacolumns.",
       "dependencies": [
-    "get_datalists"
-  ],
+        "get_datalists"
+      ],
       "parameters": []
     },
     {
       "tool_name": "create_datalist",
-      "description": "Use this when the user wants a new datalist. Creates an empty datalist with the requested name and returns its new datalist ID. After creating it, use add_datacolumn to add the fields the datalist should contain.",
+      "description": "Create a new datalist and return its datalist ID. Creates an empty datalist that can be populated with datacolumns using add_datacolumn.",
       "parameters": []
     },
     {
       "tool_name": "add_datacolumn",
-      "description": "Use this when the user wants to add a new field to an existing datalist. Choose the datacolumn dataType from the user's intent, then provide only the settings that matter for that type. Do not create or change the system Id datacolumn. For Lookup datacolumns, first use get_datalists and get_datalist_details so you can provide the target lookupDataListId and lookupColumnId.",
+      "description": "Add a new datacolumn to an existing datalist. Supports SingleLineText, MultiLineText, Number, Currency, DateTime, Date, YesNo, Choice, MultiChoice, Lookup, File, and JSON datacolumn types. Lookup datacolumns require the target datalist and lookup column obtained from get_datalists and get_datalist_details. The system Id datacolumn cannot be created or modified.",
       "dependencies": [
-    "get_datalists"
-  ],
+        "get_datalists","get_datalist_details","create_datalist"
+      ],
       "parameters": [
         {
           "name": "dataListId",
@@ -135,11 +135,11 @@
     },
     {
       "tool_name": "update_datacolumn",
-      "description": "Use this when the user wants to rename a datacolumn, change its label, change whether it is required or unique, change its data type, or adjust settings such as choices, text length, numeric limits, lookup target column, or file limits. First call get_datalist_details if you do not already know the datacolumn ID. Send only the values the user wants changed; omitted values stay unchanged. Do not update the system Id datacolumn.",
+      "description": "Update an existing datacolumn in a datalist. Supports renaming datacolumns, changing labels, data types, required and unique constraints, text length, numeric limits, choice values, lookup configuration, and file settings. Requires the datacolumn ID from get_datalist_details. The system Id datacolumn cannot be modified.",
       "dependencies": [
-    "get_datalists",
-    "get_datalist_details"
-  ],
+        "get_datalists",
+        "get_datalist_details"
+      ],
       "parameters": [
         {
           "name": "dataListId",
@@ -257,11 +257,11 @@
     },
     {
       "tool_name": "delete_datacolumn",
-      "description": "Use this when the user wants to remove a datacolumn from a datalist. First call get_datalist_details if you do not already know the datacolumn ID. Do not delete the system Id datacolumn.",
+      "description": "Delete a datacolumn from a datalist using its datacolumn ID. Retrieve the datacolumn ID with get_datalist_details before deleting. The system Id datacolumn cannot be deleted.",
       "dependencies": [
-    "get_datalists",
-    "get_datalist_details"
-  ],
+        "get_datalists",
+        "get_datalist_details"
+      ],
       "parameters": [
         {
           "name": "dataListId",

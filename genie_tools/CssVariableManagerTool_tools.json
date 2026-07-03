@@ -3,12 +3,12 @@
   "tools": [
     {
       "tool_name": "list_css_variables",
-      "description": "Lists all CSS variables in the project. Returns data.variables. Variables with isDefault: true are predefined — only their value can be changed.",
+      "description": "Retrieve and list all CSS variables defined in the project. Returns all predefined and custom CSS variables in data.variables. Variables with isDefault set to true are predefined and only their values can be modified.",
       "parameters": []
     },
     {
       "tool_name": "create_css_variable",
-      "description": "Creates a custom CSS variable. variableType must be color, size, or font. For size values use formats like '16px' or '100pct'.",
+      "description": "Create a custom CSS variable for project styling and theming. Supports color, size, and font variable types. Use color values (e.g. '#FF5733'), size values (e.g. '16px' or '100pct'), or font names as the variable value.",
       "parameters": [
         {
           "name": "title",
@@ -35,7 +35,7 @@
     },
     {
       "tool_name": "update_css_variable",
-      "description": "Updates a CSS variable by name or title. Predefined variables (isDefault: true) only allow value changes.",
+      "description": "Update an existing CSS variable by its name or title. Supports modifying custom CSS variables and changing the value of predefined CSS variables. Predefined variables (isDefault: true) only allow value updates.",
       "parameters": [
         {
           "name": "variableName",
@@ -69,7 +69,7 @@
     },
     {
       "tool_name": "delete_css_variable",
-      "description": "Deletes a custom CSS variable by name or title. Predefined variables cannot be deleted.",
+      "description": "Delete or remove a custom CSS variable by its name or title. Predefined CSS variables cannot be deleted and only support value updates.",
       "parameters": []
     }
   ]

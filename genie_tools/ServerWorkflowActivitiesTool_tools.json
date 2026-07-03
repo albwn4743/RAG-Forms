@@ -3,7 +3,7 @@
   "tools": [
     {
       "tool_name": "configure_set_control_property",
-      "description": "Adds or updates a Set Control Property activity in a server workflow. Changes visual or basic properties of one or more controls, including size, spacing, borders, background, font, opacity, cursor, shadows, visibility, and other supported control properties. Specify the target property using propertyName and provide the corresponding property values. Omit activityId to add a new activity or provide it to update an existing one.",
+      "description": "Configure a Set Control Property activity in a server workflow. Changes visual or basic properties of one or more controls, including size, spacing, borders, background, font, opacity, cursor, shadows, visibility, and other supported control properties. Specify the target property using propertyName and provide the corresponding property values.",
       "parameters": [
         {
           "name": "workflowId",
@@ -373,7 +373,7 @@
     },
     {
       "tool_name": "configure_add_control_item",
-      "description": "Adds or updates an AddControlItem activity in a server workflow. Populates a list/grid control with items from a variable. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a AddControlItem activity in a server workflow. Populates a list/grid control with items from a variable.",
       "parameters": [
         {
           "name": "workflowId",
@@ -435,7 +435,7 @@
     },
     {
       "tool_name": "configure_json_array_to_data_table",
-      "description": "Adds or updates a JsonArrayToDataTable activity in a server workflow. Converts a JSON array string into a DataTable using column mappings (JSON key -> DataTable column). action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a JsonArrayToDataTable activity in a server workflow. Converts a JSON array string into a DataTable using column mappings (JSON key -> DataTable column).",
       "parameters": [
         {
           "name": "workflowId",
@@ -518,7 +518,7 @@
     },
     {
       "tool_name": "configure_delete_control_item",
-      "description": "Adds or updates a DeleteControlItem activity in a server workflow. Removes a specific item from a list/grid/repeater control by index. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a DeleteControlItem activity in a server workflow. Removes a specific item from a list/grid/repeater control by index.",
       "parameters": [
         {
           "name": "workflowId",
@@ -587,7 +587,7 @@
     },
     {
       "tool_name": "configure_fill_data",
-      "description": "Adds or updates a Fill Control activity in a server workflow. Fills a list/grid/repeater/table control with items from a workflow variable. Column mappings are built automatically per control type (ListMapper, TableViewerMapper, RepeaterFillDataMapper, etc.). Omit columnMappings to map each column using value mode (source field = column name). For Repeater controls, each mapping requires column (child control ID) and propertyName. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a Fill Control activity in a server workflow. Fills a list/grid/repeater/table control with items from a workflow variable. Column mappings are built automatically per control type (ListMapper, TableViewerMapper, RepeaterFillDataMapper, etc.). Omit columnMappings to map each column using value mode (source field = column name). For Repeater controls, each mapping requires column (child control ID) and propertyName.",
       "parameters": [
         {
           "name": "workflowId",
@@ -656,7 +656,7 @@
     },
     {
       "tool_name": "configure_get_file_control_content",
-      "description": "Adds or updates a Get File Control Content activity in a server workflow. Retrieves uploaded file content from a FileUpload control and makes it available on the server. Must run before any activity that uses the file content. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a Get File Control Content activity in a server workflow. Retrieves uploaded file content from a FileUpload control and makes it available on the server. Must run before any activity that uses the file content.",
       "parameters": [
         {
           "name": "workflowId",
@@ -711,7 +711,7 @@
     },
     {
       "tool_name": "configure_export_as_excel",
-      "description": "Adds or updates an Export to Excel activity in a server workflow. Exports a DataTable to XLSX or CSV. Use outputType='download', 'variable', or 'both'. When outputType is 'variable' or 'both', outputFileVariable is required. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a Export to Excel activity in a server workflow. Exports a DataTable to XLSX or CSV. Use outputType='download', 'variable', or 'both'. When outputType is 'variable' or 'both', outputFileVariable is required.",
       "parameters": [
         {
           "name": "workflowId",
@@ -836,7 +836,7 @@
     },
     {
       "tool_name": "configure_retry_sequence",
-      "description": "Adds or updates a Retry Sequence activity in a server workflow. Place inside an On Error handler to retry the failed sequence when an error occurs. numberOfRetries: max retry attempts (0 = unlimited until success). retryInterval: delay in milliseconds between attempts (default 100). rethrow: when true, rethrows the exception after all retries are exhausted. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a Retry Sequence activity in a server workflow. Place inside an On Error handler to retry the failed sequence when an error occurs. numberOfRetries: max retry attempts (0 = unlimited until success). retryInterval: delay in milliseconds between attempts (default 100). rethrow: when true, rethrows the exception after all retries are exhausted.",
       "parameters": [
         {
           "name": "workflowId",
@@ -919,7 +919,7 @@
     },
     {
       "tool_name": "configure_throw_error",
-      "description": "Adds or updates a Throw Error activity in a server workflow. Throws either a Business error or Application error with the configured message. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a Throw Error activity in a server workflow. Throws either a Business error or Application error with the configured message.",
       "parameters": [
         {
           "name": "workflowId",
@@ -988,7 +988,7 @@
     },
     {
       "tool_name": "configure_to_upper_case",
-      "description": "Adds or updates a To UpperCase activity in a server workflow. Converts a string to uppercase and stores it in a result variable. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a To UpperCase activity in a server workflow. Converts a string to uppercase and stores it in a result variable.",
       "parameters": [
         {
           "name": "workflowId",
@@ -1057,7 +1057,7 @@
     },
     {
       "tool_name": "configure_to_lower_case",
-      "description": "Adds or updates a To LowerCase activity in a server workflow. Converts a string to lowercase and stores it in a result variable. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a To LowerCase activity in a server workflow. Converts a string to lowercase and stores it in a result variable.",
       "parameters": [
         {
           "name": "workflowId",
@@ -1126,10 +1126,10 @@
     },
     {
       "tool_name": "configure_apply_permission_set",
-      "description": "Apply Permission Set — adds or updates a server workflow activity that applies a project permission set at runtime based on the current user's roles. permissionSetId is the permission set module ID (use list_permission_sets to find it). Omit activityId to add; provide activityId to update.",
+      "description": "Configure a server workflow activity that applies a project permission set at runtime based on the current user's roles. permissionSetId is the permission set module ID (use list_permission_sets to find it). Omit activityId to add; provide activityId to update.",
       "dependencies": [
-    "list_permission_sets"
-  ],
+        "list_permission_sets"
+      ],
       "parameters": [
         {
           "name": "workflowId",

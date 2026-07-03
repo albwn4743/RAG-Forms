@@ -3,11 +3,12 @@
   "tools": [
     {
       "tool_name": "configure_data_addon",
-      "description": "Adds or updates the AData addon on an input control by binding it to a datalist column. Use get_datalists and get_datalist_details first to find listId and columnId. This configures only the AData addon; use configure_validation separately when validation placeholder/stack wiring is needed.",
+      "description": "Configure the AData addon by binding an input control to a datalist column. Creates or updates the control-to-column data binding. Requires listId and columnId from get_datalists and get_datalist_details. Configures only the AData addon; validation must be configured separately using configure_validation when validation placeholders or validation groups are required.",
       "dependencies": [
-    "get_datalists",
-    "get_datalist_details"
-  ],
+        "get_datalists",
+        "get_datalist_details",
+        "configure_validation"
+      ],
       "parameters": [
         {
           "name": "controlId",
@@ -41,11 +42,11 @@
     },
     {
       "tool_name": "configure_fill_list",
-      "description": "Adds or updates fill-data for a list-bound control. For list controls (Dropdown, ComboBox, RadioGroup, etc.): configures the AdataFillList addon with items datasource (ListMapper). For datagrid controls (TableViewer, DataGrid): configures the AdataTableViewer addon, auto-generates table columns from the datalist (ColumnName, DisplayName, Width 200px, General datatype) and maps each column to the matching datalist field (TableViewerMapper). By default maps displayMember to 'Name' and valueMember to 'Id' on list controls. Pass columnMappings to override. A server Loaded trigger is wired automatically. Only triggerControlId and triggerName are needed; workflowId, trigger id, and flushType are resolved automatically.",
+      "description": "Configure fill-data for list-bound controls using a datalist as the data source. Configures the AdataFillList addon for Dropdown, ComboBox, RadioGroup, and similar list controls, or the AdataTableViewer addon for TableViewer and DataGrid controls. Maps datalist columns to display and value members, supports column mappings, ORDER BY, TOP, and SKIP, and automatically wires a server Loaded trigger. Requires listId from get_datalists and get_datalist_details.",
       "dependencies": [
-    "get_datalists",
-    "get_datalist_details"
-  ],
+        "get_datalists",
+        "get_datalist_details"
+      ],
       "parameters": [
         {
           "name": "controlId",
@@ -128,8 +129,10 @@
     },
     {
       "tool_name": "configure_data_trigger",
-      "description": "Adds or updates the AdataTrigger addon on a button control to perform datalist actions (Select, Insert, Update, Delete). Use configure_data_addon first to bind input controls to list columns. For Insert, provide dataGroupName matching the validation groupName on bound input controls (from configure_validation). Optionally set dataClearValue to clear bound control values after a successful insert. Wire onDataTriggered workflow separately with configure_trigger when server-side logic is needed.",
-      "dependencies":["configure_data_addon"],
+      "description": "Configure the ADataTrigger addon on a button control for datalist operations including Select, Insert, Update, and Delete. Requires configure_data_addon to bind input controls to datalist columns. Insert operations require a matching validation group (dataGroupName) configured with configure_validation. Optionally clear bound control values after a successful insert using dataClearValue. Use configure_trigger to wire the onDataTriggered server workflow.",
+      "dependencies": [
+        "configure_data_addon","configure_trigger","configure_validation"
+      ],
       "parameters": [
         {
           "name": "controlId",

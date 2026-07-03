@@ -3,12 +3,12 @@
   "tools": [
     {
       "tool_name": "list_global_variables",
-      "description": "List all project-level global variables. The collection is returned in data.globalVariables.",
+      "description": "Retrieve all project-level global variables. Returns the configured global variables and their definitions in data.globalVariables.",
       "parameters": []
     },
     {
       "tool_name": "create_global_variable",
-      "description": "Create a project-level global variable.",
+      "description": "Create a project-level global variable. Defines the variable name, data type, and value expression used across workflows and forms.",
       "parameters": [
         {
           "name": "name",
@@ -35,7 +35,7 @@
     },
     {
       "tool_name": "update_global_variable",
-      "description": "Update an existing project-level global variable.",
+      "description": "Update an existing project-level global variable. Modifies the variable name, data type, or value expression used by workflows and forms.",
       "parameters": [
         {
           "name": "variableName",
@@ -62,7 +62,7 @@
     },
     {
       "tool_name": "delete_global_variable",
-      "description": "Delete a project-level global variable by name.",
+      "description": "Delete a project-level global variable by its name.",
       "parameters": []
     }
   ]

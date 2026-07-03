@@ -3,7 +3,7 @@
   "tools": [
     {
       "tool_name": "list_workflow_variables_or_arguments",
-      "description": "List workflow-local variables or form-level workflow arguments for the workflow ID. Set target='variable' to return variables defined only on that workflow. Set target='argument' to return the shared argument collection for that workflow's type in the parent form. The selected collection is returned in data.content.",
+      "description": "Retrieve workflow-local variables or form-level workflow arguments for a workflow. Returns workflow variables or the shared client/server argument collection in data.content.",
       "parameters": [
         {
           "name": "workflowId",
@@ -16,7 +16,7 @@
     },
     {
       "tool_name": "create_workflow_variable_or_argument",
-      "description": "Create a workflow-local variable or a form-level workflow argument. Use target='variable' for a variable available only inside the selected workflow. Use target='argument' for an argument shared by workflows of the same type in the parent form.",
+      "description": "Create a workflow-local variable or a form-level workflow argument. Workflow variables are available only within the selected workflow. Workflow arguments are shared across client or server workflows in the parent form. Configures the variable or argument name, data type, direction, and value expression.",
       "parameters": [
         {
           "name": "workflowId",
@@ -71,7 +71,7 @@
     },
     {
       "tool_name": "update_workflow_variable_or_argument",
-      "description": "Update a workflow-local variable or a form-level workflow argument. For variables, the update affects only the selected workflow. For arguments, the update affects the shared client/server argument collection in the parent form.",
+      "description": "Update a workflow-local variable or a form-level workflow argument. Modifies the variable or argument name, data type, direction, and value expression. Workflow variable updates apply only to the selected workflow. Workflow argument updates apply to the shared client or server argument collection in the parent form.",
       "parameters": [
         {
           "name": "workflowId",
@@ -126,7 +126,7 @@
     },
     {
       "tool_name": "delete_workflow_variable_or_argument",
-      "description": "Delete a workflow-local variable or a form-level workflow argument. Use target='variable' for a variable on the selected workflow only. Use target='argument' for a shared client/server argument in the parent form.",
+      "description": "Delete a workflow-local variable or a form-level workflow argument. Removes a variable from the selected workflow or a shared client/server workflow argument from the parent form.",
       "parameters": [
         {
           "name": "workflowId",

@@ -3,12 +3,12 @@
   "tools": [
     {
       "tool_name": "list_connections",
-      "description": "List all project-level datasource connections. The collection is returned in data.connections.",
+      "description": "Retrieve and list all project-level datasource connections. Returns all configured database and REST API connections for the current project, including SQL Server, PostgreSQL, and REST API connection definitions. The collection is returned in data.connections.",
       "parameters": []
     },
     {
       "tool_name": "create_connection",
-      "description": "Create a project-level datasource connection. Returns updated collection in data.connections.",
+      "description": "Create a new project-level datasource connection for SQL Server (SSMS), PostgreSQL, or a REST API. Configure database server details, authentication, credentials, timeout, REST endpoint URL, headers, and other connection settings. Returns the updated collection of datasource connections in data.connections.",
       "parameters": [
         {
           "name": "name",
@@ -105,7 +105,7 @@
     },
     {
       "tool_name": "update_connection",
-      "description": "Update an existing project-level datasource connection, identified by its current name. Replaces the whole connection: supply every field you want to keep, because omitted values reset to their defaults. Returns updated collection in data.connections.",
+      "description": "Update an existing project-level datasource connection identified by its name. Supports modifying SQL Server, PostgreSQL, or REST API connection settings, including server details, database, authentication, credentials, timeout, endpoint URL, headers, and query parameters. Replaces the entire connection configuration, so all fields that should be retained must be provided. Returns the updated collection in data.connections.",
       "parameters": [
         {
           "name": "name",
@@ -209,7 +209,7 @@
     },
     {
       "tool_name": "delete_connection",
-      "description": "Delete a project-level datasource connection by its name. Returns updated collection in data.connections.",
+      "description": "Delete or remove a project-level datasource connection by its name. Use this tool to remove SQL Server, PostgreSQL, or REST API connection configurations from the project. Returns the updated collection of datasource connections in data.connections.",
       "parameters": []
     }
   ]

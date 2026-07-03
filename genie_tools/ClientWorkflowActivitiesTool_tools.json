@@ -3,7 +3,7 @@
   "tools": [
     {
       "tool_name": "configure_set_dynamic_control_property",
-      "description": "Adds or updates a SetDynamicControlProperty activity in a client workflow. Sets a property on a control referenced by a variable at runtime. The value shape depends on the property editor: use valueType='json' for complex objects (size, background, border) or valueType='constant'/'variable'/'script' for expression-backed values (text, visible). Use valueType='raw' to pass a pre-built value/expression JSON object. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a Set Dynamic Control Property activity in a client workflow to dynamically update a control property at runtime using a control reference variable. Supports setting properties such as text, visible, enabled, size, background, border, and other control properties. Accepts constant, variable, script, JSON, or raw values depending on the property type. Supports adding a new activity or updating an existing workflow activity. Requires workflowId, controlVariable, controlType, propertyName, editorId, and property value. activityId is required for updates.",
       "parameters": [
         {
           "name": "workflowId",
@@ -100,7 +100,7 @@
     },
     {
       "tool_name": "configure_url_encode_decode",
-      "description": "Adds or updates a UrlEncodeDecode activity in a client workflow. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a URL Encode/Decode activity in a client workflow to encode or decode URL text. Supports Encode and Decode operations, using constant, variable, or script expressions as input, and stores the result in a workflow variable or target expression. Supports adding a new activity or updating an existing workflow activity. Requires workflowId, operation, input text, and result target. activityId is required for updates.",
       "parameters": [
         {
           "name": "workflowId",
@@ -183,7 +183,7 @@
     },
     {
       "tool_name": "configure_delay",
-      "description": "Adds or updates a Delay activity in a client workflow. action: 'add' (default) or 'update'. activityId is required when action is 'update'.",
+      "description": "Configure a Delay activity in a client workflow to pause workflow execution for a specified duration in milliseconds. The delay value can be provided as a constant, workflow variable, or script expression. Supports adding a new activity or updating an existing workflow activity. Requires workflowId and delay duration. activityId is required for updates.",
       "parameters": [
         {
           "name": "workflowId",

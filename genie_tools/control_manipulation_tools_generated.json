@@ -2,7 +2,8 @@
   {
     "category": "ControlManipulationTools",
     "tool_name": "configure_textbox",
-    "description": "Places a single-line text input at a grid cell. For multi-line text entry, use configure_textarea.",
+    "description": "Configure a single-line text input at a grid cell. For multi-line text entry, use configure_textarea.",
+    "dependencies":["configure_textarea"],
     "parameters": [
       {
         "name": "name",
@@ -106,7 +107,7 @@
   },
   {
     "tool_name": "configure_button",
-    "description": "Places a clickable button at a grid cell. Omit id to create new; provide id to update an existing button.",
+    "description": "Configure a clickable button at a grid cell. Omit id to create new; provide id to update an existing button.",
     "parameters": [
       {
         "name": "name",
@@ -196,7 +197,8 @@
   },
   {
     "tool_name": "configure_label",
-    "description": "Places a field label (with optional required-field marker) at a grid cell. For standalone display text with no field association, use configure_textblock.",
+    "description": "Configure a field label (with optional required-field marker) at a grid cell. For standalone display text with no field association, use configure_textblock.",
+    "dependencies":["configure_textblock"],
     "parameters": [
       {
         "name": "name",
@@ -293,7 +295,8 @@
   },
   {
     "tool_name": "configure_textblock",
-    "description": "Places a read-only display text element at a grid cell. For labeling an input field (with required marker support), use configure_label instead.",
+    "description": "Configure a read-only display text element at a grid cell. For labeling an input field (with required marker support), use configure_label instead.",
+    "dependencies":["configure_label"],
     "parameters": [
       {
         "name": "name",
@@ -383,7 +386,8 @@
   },
   {
     "tool_name": "configure_checkbox",
-    "description": "Places a single on/off checkbox at a grid cell. For multiple related options as one control, use configure_checkboxgroup.",
+    "description": "Configure a single on/off checkbox at a grid cell. For multiple related options as one control, use configure_checkboxgroup.",
+    "dependencies":["configure_checkboxgroup"],
     "parameters": [
       {
         "name": "name",
@@ -473,7 +477,8 @@
   },
   {
     "tool_name": "configure_checkboxgroup",
-    "description": "Adds or updates a checkbox group — several checkboxes in one control. Each item has label, value, selected, and disabled. Use configure_checkbox for a single checkbox only. Set layout (items, direction, gaps) and appearance in one call; the control appears on the form already styled. Style the whole group with normal parameters (width, marginTop, backgroundColor, borderColor, …). Style inner parts with section-prefixed parameters (sectionMarginTop, sectionFontColor, …): label = group heading, checkbox = the square, checkBoxItem = each option row. Part-specific settings: checkboxBoxSize, checkBoxItemLabelPosition, checkboxFillColor, checkboxCheckedColor. Omit sectionName to apply each section style to every part that supports it. Set sectionName to label, checkbox, or checkBoxItem to target one part only.",
+    "description": "Configure a checkbox group — several checkboxes in one control. Each item has label, value, selected, and disabled. Use configure_checkbox for a single checkbox only. Set layout (items, direction, gaps) and appearance in one call; the control appears on the form already styled. Style the whole group with normal parameters (width, marginTop, backgroundColor, borderColor, …). Style inner parts with section-prefixed parameters (sectionMarginTop, sectionFontColor, …): label = group heading, checkbox = the square, checkBoxItem = each option row. Part-specific settings: checkboxBoxSize, checkBoxItemLabelPosition, checkboxFillColor, checkboxCheckedColor. Omit sectionName to apply each section style to every part that supports it. Set sectionName to label, checkbox, or checkBoxItem to target one part only.",
+    "dependencies":["configure_checkbox"],
     "parameters": [
       {
         "name": "name",
@@ -927,7 +932,8 @@
   },
   {
     "tool_name": "configure_radio",
-    "description": "Places a single radio button at a grid cell. Use groupName to link multiple radios. When all options are known upfront, prefer configure_radiogroup.",
+    "description": "Configure a single radio button at a grid cell. Use groupName to link multiple radios. When all options are known upfront, prefer configure_radiogroup.",
+    "dependencies":["configure_radiogroup"],
     "parameters": [
       {
         "name": "name",
@@ -1024,7 +1030,8 @@
   },
   {
     "tool_name": "configure_radiogroup",
-    "description": "Places a full set of mutually exclusive radio options as one control. Preferred over multiple configure_radio calls when adding all options together.",
+    "description": "Configure a full set of mutually exclusive radio options as one control. Preferred over multiple configure_radio calls when adding all options together.",
+    "dependencies":["configure_radio"],
     "parameters": [
       {
         "name": "name",
@@ -1128,7 +1135,7 @@
   },
   {
     "tool_name": "configure_datepicker",
-    "description": "Adds or updates a date or datetime picker. Set value, format, placeholder, and whether the user can clear the date. Appearance can be set when the control is created — it does not need a separate styling step. Style the whole picker with normal parameters (width, marginTop, backgroundColor, …). Style inner parts with section-prefixed parameters: calendar popup, icons, day cells, time fields, month/year headers, prev/next buttons, clear icon. Use sectionColor, sectionIconSize, and sectionCalendarBorderColor for icon and calendar details. Omit sectionName to spread each section style to every matching part. Set sectionName to calendar, icon, day, hour, minute, dayHead, timePeriodButtons, prevButton, nextButton, month, year, or clearIcon to target one part only.",
+    "description": "Configure a date or datetime picker. Set value, format, placeholder, and whether the user can clear the date. Appearance can be set when the control is created — it does not need a separate styling step. Style the whole picker with normal parameters (width, marginTop, backgroundColor, …). Style inner parts with section-prefixed parameters: calendar popup, icons, day cells, time fields, month/year headers, prev/next buttons, clear icon. Use sectionColor, sectionIconSize, and sectionCalendarBorderColor for icon and calendar details. Omit sectionName to spread each section style to every matching part. Set sectionName to calendar, icon, day, hour, minute, dayHead, timePeriodButtons, prevButton, nextButton, month, year, or clearIcon to target one part only.",
     "parameters": [
       {
         "name": "name",
@@ -1547,7 +1554,7 @@
   },
   {
     "tool_name": "configure_dropdown",
-    "description": "Places a dropdown select control with predefined options at a grid cell. Supports single/multi-select, search, placeholder text, and disabled values.",
+    "description": "Configure a dropdown select control with predefined options at a grid cell. Supports single/multi-select, search, placeholder text, and disabled values.",
     "parameters": [
       {
         "name": "name",
@@ -1679,7 +1686,8 @@
   },
   {
     "tool_name": "configure_stackpanel",
-    "description": "Adds or updates a stack panel — a flexible row or column container for stacking child controls side by side or vertically. Use configure_grid instead when you need a table layout (e.g. labels in one column, fields in the next). Set direction, alignment, wrap, and gaps for layout. Set margins, colors, borders, and sizing in the same call so the panel appears styled immediately (width, marginTop, backgroundColor, …). This control has no inner sections — only whole-control styling applies.",
+    "description": "Configure a stack panel — a flexible row or column container for stacking child controls side by side or vertically. Use configure_grid instead when you need a table layout (e.g. labels in one column, fields in the next). Set direction, alignment, wrap, and gaps for layout. Set margins, colors, borders, and sizing in the same call so the panel appears styled immediately (width, marginTop, backgroundColor, …). This control has no inner sections — only whole-control styling applies.",
+    "dependencies":["configure_grid"],
     "parameters": [
       {
         "name": "name",
@@ -1881,7 +1889,7 @@
   },
   {
     "tool_name": "configure_grid",
-    "description": "Adds or updates a grid — a table-like layout with rows and columns. Best for forms: labels in one column, inputs in the next. Set row and column count, default sizes, and custom row heights or column widths. When updating an existing grid (provide id), pass numRows and numColumns to add or remove rows and columns. Set margins, colors, borders, and sizing in the same call so the grid appears styled immediately (width, marginTop, backgroundColor, …). This control has no inner sections — only whole-control styling applies.",
+    "description": "Configure a grid — a table-like layout with rows and columns. Best for forms: labels in one column, inputs in the next. Set row and column count, default sizes, and custom row heights or column widths. When updating an existing grid (provide id), pass numRows and numColumns to add or remove rows and columns. Set margins, colors, borders, and sizing in the same call so the grid appears styled immediately (width, marginTop, backgroundColor, …). This control has no inner sections — only whole-control styling applies.",
     "parameters": [
       {
         "name": "name",
@@ -2083,7 +2091,7 @@
   },
   {
     "tool_name": "configure_textarea",
-    "description": "Places a multi-line text input at a grid cell. Supports multiple rows and long-form text entry.",
+    "description": "Configure a multi-line text input at a grid cell. Supports multiple rows and long-form text entry.",
     "parameters": [
       {
         "name": "name",
@@ -2180,7 +2188,7 @@
   },
   {
     "tool_name": "configure_line",
-    "description": "Places a horizontal or vertical line divider at a grid cell. Useful for separating sections in a form.",
+    "description": "Configure a horizontal or vertical line divider at a grid cell. Useful for separating sections in a form.",
     "parameters": [
       {
         "name": "name",
@@ -2298,7 +2306,7 @@
   },
   {
     "tool_name": "configure_image",
-    "description": "Places an image at a grid cell. Supports URL or Base64 sources with configurable size.",
+    "description": "Configure an image at a grid cell. Supports URL or Base64 sources with configurable size.",
     "parameters": [
       {
         "name": "name",
@@ -2402,7 +2410,7 @@
   },
   {
     "tool_name": "configure_icon",
-    "description": "Places an icon at a grid cell. Supports icon libraries like FontAwesome.",
+    "description": "Configure an icon at a grid cell. Supports icon libraries like FontAwesome.",
     "parameters": [
       {
         "name": "name",
@@ -2520,7 +2528,7 @@
   },
   {
     "tool_name": "configure_inputmask",
-    "description": "Places an input field with masking support such as currency, email, phone, or custom patterns.",
+    "description": "Configure an input field with masking support such as currency, email, phone, or custom patterns.",
     "parameters": [
       {
         "name": "name",
@@ -2631,7 +2639,7 @@
   },
   {
     "tool_name": "configure_togglebutton",
-    "description": "Places a toggle button (on/off switch) at a grid cell.",
+    "description": "Configure a toggle button (on/off switch) at a grid cell.",
     "parameters": [
       {
         "name": "checkedValue",
@@ -2651,7 +2659,8 @@
   },
   {
     "tool_name": "configure_password",
-    "description": "Places a password input field at a grid cell with masked input and optional show/hide toggle.",
+    "description": "Configure a password input field at a grid cell with masked input and optional show/hide toggle.",
+    "dependencies":["configure_password_toggle", "configure_parent_properties", "configure_styles"],
     "parameters": [
       {
         "name": "value",
@@ -2678,7 +2687,7 @@
   },
   {
     "tool_name": "configure_richtextbox",
-    "description": "Places a rich text editor at a grid cell. Supports formatted text like bold, italic, lists, etc.",
+    "description": "Configure a rich text editor at a grid cell. Supports formatted text like bold, italic, lists, etc.",
     "parameters": [
       {
         "name": "value",
@@ -2705,7 +2714,7 @@
   },
   {
     "tool_name": "configure_slider",
-    "description": "Places a slider control for selecting a numeric value within a range.",
+    "description": "Configure a slider control for selecting a numeric value within a range.",
     "parameters": [
       {
         "name": "value",
@@ -2746,7 +2755,7 @@
   },
   {
     "tool_name": "configure_richtext",
-    "description": "Places a rich text display element at a grid cell. This is read-only (not editable).",
+    "description": "Configure a rich text display element at a grid cell. This is read-only (not editable).",
     "parameters": [
       {
         "name": "content",
@@ -2766,7 +2775,7 @@
   },
   {
     "tool_name": "configure_autocompletetextbox",
-    "description": "Places an autocomplete textbox that suggests options while typing.",
+    "description": "Configure an autocomplete textbox that suggests options while typing.",
     "parameters": [
       {
         "name": "items",
@@ -2793,7 +2802,7 @@
   },
   {
     "tool_name": "configure_chips",
-    "description": "Places a chips input control for entering multiple values. Supports suggestions, add/remove, and duplicate control.",
+    "description": "Configure a chips input control for entering multiple values. Supports suggestions, add/remove, and duplicate control.",
     "parameters": [
       {
         "name": "items",
@@ -2848,7 +2857,7 @@
   },
   {
     "tool_name": "configure_fileupload",
-    "description": "Places a file upload control supporting single/multiple files, size limits, and file type restrictions.",
+    "description": "Configure a file upload control supporting single/multiple files, size limits, and file type restrictions.",
     "parameters": [
       {
         "name": "placeholder",
@@ -2916,7 +2925,7 @@
   },
   {
     "tool_name": "configure_formrouter",
-    "description": "Places a form router that maps route paths to forms with optional arguments, default routing, and fallback handling.",
+    "description": "Configure a form router that maps route paths to forms with optional arguments, default routing, and fallback handling.",
     "parameters": [
       {
         "name": "object",
@@ -2936,7 +2945,7 @@
   },
   {
     "tool_name": "configure_webviewer",
-    "description": "Places a web viewer (iframe-like control) to display external or internal web content via URL.",
+    "description": "Configure a web viewer (iframe-like control) to display external or internal web content via URL.",
     "parameters": [
       {
         "name": "src",
@@ -2956,7 +2965,7 @@
   },
   {
     "tool_name": "configure_htmlviewer",
-    "description": "Places an HTML Viewer control at a grid cell. Supports custom HTML, CSS, and JavaScript content rendered in an isolated shadow DOM.",
+    "description": "Configure an HTML Viewer control at a grid cell. Supports custom HTML, CSS, and JavaScript content rendered in an isolated shadow DOM.",
     "parameters": [
       {
         "name": "htmlContent",
@@ -2990,7 +2999,7 @@
   },
   {
     "tool_name": "configure_tableviewer",
-    "description": "Places a TableViewer control at a grid cell. Displays tabular data with configurable columns, sorting, pagination, and border styling.",
+    "description": "Configure a TableViewer control at a grid cell. Displays tabular data with configurable columns, sorting, pagination, and border styling.",
     "parameters": [
       {
         "name": "object",
@@ -3024,7 +3033,7 @@
   },
   {
     "tool_name": "configure_conditionalviewer",
-    "description": "Places a ConditionalViewer control at a grid cell. Renders different child content based on if/else if/else conditions. Each conditional branch maps to a container shown when its condition is met.",
+    "description": "Configure a ConditionalViewer control at a grid cell. Renders different child content based on if/else if/else conditions. Each conditional branch maps to a container shown when its condition is met.",
     "parameters": [
       {
         "name": "conditionId",
@@ -3044,7 +3053,7 @@
   },
   {
     "tool_name": "configure_navbar",
-    "description": "Places a Navbar control at a grid cell. Supports logo branding, hierarchical menu items with icons, submenu nesting, and configurable trigger modes.",
+    "description": "Configure a Navbar control at a grid cell. Supports logo branding, hierarchical menu items with icons, submenu nesting, and configurable trigger modes.",
     "parameters": [
       {
         "name": "logoContent",
@@ -3113,7 +3122,7 @@
   },
   {
     "tool_name": "configure_header",
-    "description": "Places a Header (heading text) control at a grid cell. Supports heading levels (H1\u2013H6) with theme-aware font size variables and optional inline editing.",
+    "description": "Configure a Header (heading text) control at a grid cell. Supports heading levels (H1–H6) with theme-aware font size variables and optional inline editing.",
     "parameters": [
       {
         "name": "text",
@@ -3133,7 +3142,7 @@
   },
   {
     "tool_name": "configure_hyperlink",
-    "description": "Places a Hyperlink control at a grid cell. Supports regular URLs, mailto links, and configurable link target (e.g. _blank, _self).",
+    "description": "Configure a Hyperlink control at a grid cell. Supports regular URLs, mailto links, and configurable link target (e.g. _blank, _self).",
     "parameters": [
       {
         "name": "text",
@@ -3160,7 +3169,7 @@
   },
   {
     "tool_name": "configure_tab",
-    "description": "Adds or updates a tab control with multiple pages. Each tab item has label, name, and optional visible/disabled state. Set which tab is selected by default with selectedTabId. Appearance can be set when the control is created — it does not need a separate styling step. Style the whole tab with normal parameters (width, marginTop, backgroundColor, …). Style inner parts with section-prefixed parameters: tabHeader = tab bar area, tabLink = each tab label, tabPanel = page content area. Omit sectionName to apply each section style to every part that supports it. Set sectionName to tabHeader, tabLink, or tabPanel to target one part only.",
+    "description": "Configure a tab control with multiple pages. Each tab item has label, name, and optional visible/disabled state. Set which tab is selected by default with selectedTabId. Appearance can be set when the control is created — it does not need a separate styling step. Style the whole tab with normal parameters (width, marginTop, backgroundColor, …). Style inner parts with section-prefixed parameters: tabHeader = tab bar area, tabLink = each tab label, tabPanel = page content area. Omit sectionName to apply each section style to every part that supports it. Set sectionName to tabHeader, tabLink, or tabPanel to target one part only.",
     "parameters": [
       {
         "name": "boxOffsetX",
@@ -3460,7 +3469,7 @@
   },
   {
     "tool_name": "configure_accordion",
-    "description": "Places an Accordion control at a grid cell. Supports multiple collapsible panels, \" +\n             \"each with title, expanded state, visibility, disabled state, order, and optional content text. \" +\n             \"Set 'multiple' to true to allow several panels open at once.",
+    "description": "Configure an Accordion control at a grid cell. Supports multiple collapsible panels, \" +\n             \"each with title, expanded state, visibility, disabled state, order, and optional content text. \" +\n             \"Set 'multiple' to true to allow several panels open at once.",
     "parameters": [
       {
         "name": "formId",
@@ -3473,7 +3482,7 @@
   },
   {
     "tool_name": "configure_carousel",
-    "description": "Places a Carousel control at a grid cell. Displays a slideshow of images \" +\n             \"with configurable auto-play, indicators, navigation controls, and looping behavior.",
+    "description": "Configure a Carousel control at a grid cell. Displays a slideshow of images \" +\n             \"with configurable auto-play, indicators, navigation controls, and looping behavior.",
     "parameters": [
       {
         "name": "interval",
@@ -3521,7 +3530,7 @@
   },
   {
     "tool_name": "configure_repeater",
-    "description": "Places a Repeater container at a grid cell. A Repeater renders its child controls \" +\n             \"repeatedly for each record in a bound data source. Supports flex and grid layout modes \" +\n             \"with configurable content placement (direction, wrap, alignment).",
+    "description": "Configure a Repeater container at a grid cell. A Repeater renders its child controls \" +\n             \"repeatedly for each record in a bound data source. Supports flex and grid layout modes \" +\n             \"with configurable content placement (direction, wrap, alignment).",
     "parameters": [
       {
         "name": "formId",
@@ -3534,7 +3543,8 @@
   },
   {
     "tool_name": "configure_validation_placeholder",
-    "description": "Places a ValidationPlaceholder control at a grid cell. A ValidationPlaceholder is the display target where validation error messages are rendered. Add one near each validated control and reference its ID in configure_validation via placeholderId. displayBehavior controls what happens when the error clears: 0 = Hide (default, collapses the placeholder), 1 = Clear (keeps the placeholder visible but empties the message text).",
+    "description": "Configure a ValidationPlaceholder control at a grid cell. A ValidationPlaceholder is the display target where validation error messages are rendered. Add one near each validated control and reference its ID in configure_validation via placeholderId. displayBehavior controls what happens when the error clears: 0 = Hide (default, collapses the placeholder), 1 = Clear (keeps the placeholder visible but empties the message text).",
+    "dependencies":["configure_validation"],
     "parameters": [
       {
         "name": "formId",
@@ -3547,7 +3557,7 @@
   },
   {
     "tool_name": "configure_popover",
-    "description": "Places a Popover control at a grid cell. A Popover displays a floating popup panel \" +\n             \"anchored to a trigger element. Supports click or hover trigger modes, configurable \" +\n             \"positioning, offset, and close behavior.",
+    "description": "Configure a Popover control at a grid cell. A Popover displays a floating popup panel \" +\n             \"anchored to a trigger element. Supports click or hover trigger modes, configurable \" +\n             \"positioning, offset, and close behavior.",
     "parameters": [
       {
         "name": "offset",

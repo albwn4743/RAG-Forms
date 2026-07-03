@@ -1,0 +1,57 @@
+{
+  "category": "SecurityTools",
+  "tools": [
+    {
+      "tool_name": "list_available_authentications",
+      "description": "Retrieve and list all available OpenID Connect authentication projects that can be used as Security > Auth Provider for the current project. Returns authentication project details including id, displayName, clientId, and status. Use the returned id as genieApplicationId in configure_security_auth.",
+      "parameters": [
+        {
+          "name": "searchTerm",
+          "type": "string",
+          "required": false,
+          "default": null,
+          "description": "Optional search term used to filter authentication projects."
+        },
+        {
+          "name": "skip",
+          "type": "integer",
+          "required": false,
+          "default": 0,
+          "description": "Number of records to skip for pagination. Default is 0."
+        },
+        {
+          "name": "take",
+          "type": "integer",
+          "required": false,
+          "default": 25,
+          "description": "Maximum number of records to return. Default is 25."
+        }
+      ]
+    },
+    {
+      "tool_name": "get_security_auth",
+      "description": "Retrieve the current Security authentication configuration for the project. Returns the configured authentication provider (such as 'none' or 'openid connect') and the associated genieApplicationId when authentication is enabled.",
+      "parameters": []
+    },
+    {
+      "tool_name": "configure_security_auth",
+      "description": "Configure the Security > Auth Provider settings for the current project. Use authProvider='none' to disable authentication, or authProvider='openid connect' together with a genieApplicationId obtained from list_available_authentications to enable OpenID Connect authentication.",
+      "parameters": [
+        {
+          "name": "authProvider",
+          "type": "string",
+          "required": true,
+          "default": null,
+          "description": "Authentication provider. Accepted values are 'none' or 'openid connect'."
+        },
+        {
+          "name": "genieApplicationId",
+          "type": "string",
+          "required": false,
+          "default": null,
+          "description": "OpenID Connect authentication project ID returned by list_available_authentications. Required when authProvider is 'openid connect'. Omit when authProvider is 'none'."
+        }
+      ]
+    }
+  ]
+}

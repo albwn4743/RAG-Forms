@@ -4,17 +4,17 @@
   "tools": [
     {
       "tool_name": "get_preview_html_css",
-      "description": "Gets the exact browser-rendered HTML and CSS for the active form from the silent preview runtime. Use this after creating or styling controls when you need AI to inspect the final DOM/CSS. Returns separate html and css fields, including rendered child form content and font/icon support. If the result reports success=false or a loading/timeout preview error, retry this tool once because the silent preview may still be rendering.",
+      "description": "Retrieve the browser-rendered HTML and CSS of the active form from the preview runtime. Returns the rendered DOM, CSS, child form content, fonts, and icons. Retry once if the preview is still rendering or returns a timeout.",
       "parameters": []
     },
     {
       "tool_name": "get_preview_screenshot",
-      "description": "Captures a full-content PNG screenshot of the active form from the silent preview runtime and returns it as an image data URL. Use this when AI needs a visual check of layout, spacing, colors, fonts, and icons after changes. If the result reports success=false or a loading/timeout preview error, retry this tool once because the silent preview may still be rendering.",
+      "description": "Capture a full-page PNG screenshot of the active form from the preview runtime. Returns an image data URL for visual inspection of layout, spacing, colors, typography, icons, and rendered controls. Retry once if the preview is still rendering or returns a timeout.",
       "parameters": []
     },
     {
       "tool_name": "get_control",
-      "description": "Returns the full JSON definition of a single control by its ID. Use to inspect a specific control's current properties.",
+      "description": "Retrieve the complete JSON definition of a control by its control ID, including all properties, configuration, and current state.",
       "parameters": [
         {
           "name": "controlId",
@@ -27,17 +27,17 @@
     },
     {
       "tool_name": "list_control_ids",
-      "description": "Returns the IDs of every control in the active form. Use as a quick inventory before calling get_control on a specific one.",
+      "description": "Retrieve the control IDs of all controls in the active form. Use to identify valid control IDs before retrieving, updating, styling, or deleting controls.",
       "parameters": []
     },
     {
       "tool_name": "list_controls",
-      "description": "Returns basic details for every control in the active form: controlId, controlName, and controlType.",
+      "description": "Retrieve all controls in the active form, including each control's controlId, controlName, and controlType.",
       "parameters": []
     },
     {
       "tool_name": "get_control_schema",
-      "description": "Returns the raw JSON schema for a control type — a developer reference tool. Not needed during normal form building; the configure* tools already encode all required parameters.",
+      "description": "Retrieve the JSON schema for a control type. Returns the control definition, supported properties, and configuration schema for the specified control type.",
       "parameters": [
         {
           "name": "controlType",
@@ -50,7 +50,7 @@
     },
     {
       "tool_name": "list_control_section_properties",
-      "description": "Lists the section names and section property metadata for a control type. Use this before configuring section styles or section properties so AI can understand what each section property changes and whether it is a style or a regular property.",
+      "description": "Retrieve section names and section property metadata for a control type. Returns available control sections, supported properties, and style properties for each section.",
       "parameters": [
         {
           "name": "controlType",
@@ -63,7 +63,7 @@
     },
     {
       "tool_name": "delete_control",
-      "description": "Deletes one or more controls from the current form using their control IDs.",
+      "description": "Delete one or more controls from the active form using their control IDs.",
       "parameters": [
         {
           "name": "controlIds",
@@ -76,12 +76,12 @@
     },
     {
       "tool_name": "get_all_control_content",
-      "description": "Returns all controls with id, name, parentId, order, row, and column.",
+      "description": "Retrieve all controls with their control ID, control name, parent ID, layout order, row, and column information.",
       "parameters": []
     },
     {
       "tool_name": "configure_styles",
-      "description": "Configures the same styles on one or more controls. Unsupported style groups are skipped per control by the client.",
+      "description": "Configure common style properties for one or more controls. Updates layout, sizing, spacing, borders, background, typography, opacity, cursor, box shadow, and text shadow properties. Unsupported style groups are skipped for incompatible controls.",
       "parameters": [
         {
           "name": "controlIds",
@@ -388,7 +388,7 @@
     },
     {
       "tool_name": "configure_section_styles",
-      "description": "Configures styles on a named section inside one or more controls, such as the checkbox or label section of a CheckBoxGroup. Use list_control_section_properties first to find valid section names and which section properties have type 'style'.",
+      "description": "Configure style properties for a specific section of one or more controls. Requires a valid section name from list_control_section_properties. Supports section-specific layout, spacing, border, background, typography, shadow, and additional style properties.",
       "parameters": [
         {
           "name": "controlIds",
@@ -709,7 +709,7 @@
     },
     {
       "tool_name": "clear_styles",
-      "description": "Clears style properties from one or more controls. When includeSectionStyles is true, also clears style properties inside control sections.",
+      "description": "Clear style properties from one or more controls. Optionally clears style properties from control sections.",
       "parameters": [
         {
           "name": "controlIds",
@@ -729,7 +729,7 @@
     },
     {
       "tool_name": "configure_parent_properties",
-      "description": "Preferred tool for moving or repositioning an existing control inside a parent container. This updates the control's parent container context and parentProperties in one operation, using placement rules that match the immediate parentType. Use it to place a control in Grid, StackPanel, Form, Tab, Accordion, ConditionalViewer, or Popover. Supply the target parentId and parentType, then provide only the parameter group for that parent type: Grid uses row/column/span/alignment, StackPanel/Form uses order and flex, Tab uses tabId, Accordion uses panelId, ConditionalViewer uses conditionId, and Popover uses popoverSection. Leave all parameters for other parent types null.",
+      "description": "Configure the parent container and layout properties of an existing control. Repositions controls within Grid, StackPanel, Form, Tab, Accordion, ConditionalViewer, or Popover containers by updating parent relationships and parent-specific placement properties.",
       "parameters": [
         {
           "name": "controlId",
@@ -847,7 +847,7 @@
     },
     {
       "tool_name": "configure_tooltip",
-      "description": "Adds or updates a Tooltip addon on a control. Displays a hint message when the user hovers over the control.",
+      "description": "Configure a Tooltip addon on a control. Sets the tooltip text and display position shown when users hover over the control.",
       "parameters": [
         {
           "name": "controlId",
@@ -874,7 +874,7 @@
     },
     {
       "tool_name": "configure_validation",
-      "description": "Adds or updates validation rules on a control. Use this tool to make fields required, validate email addresses, enforce password policies, apply regex validation, validate character length, number ranges, date ranges, file types, file sizes, and list-based validation. Use configure_validation_placeholder first to create the validation placeholder control, then reference its ID through placeholderId. Attach the validation to a control using parentStackId.",
+      "description": "Configure validation rules on a control. Supports required validation, email validation, regular expressions, password policies, character length, numeric ranges, date ranges, file type validation, file size validation, list validation, validation groups, and validation placeholders.",
       "parameters": [
         {
           "name": "controlId",
@@ -915,7 +915,7 @@
     },
     {
       "tool_name": "configure_menu",
-      "description": "Adds or updates a Menu addon on a control. Defines a list of menu items and their display position.",
+      "description": "Configure a Menu addon on a control. Defines menu items, item identifiers, and menu display position.",
       "parameters": [
         {
           "name": "controlId",
@@ -942,7 +942,7 @@
     },
     {
       "tool_name": "get_supported_addons",
-      "description": "Returns the addons that can be attached to a control, filtered by the control's categories (e.g. AData for inputs, AdataTrigger for buttons).",
+      "description": "Retrieve the addons supported by a control based on its control type and category. Returns available addons such as AData, ADataTrigger, Tooltip, Validation, Menu, and related addons.",
       "parameters": [
         {
           "name": "controlId",
@@ -955,7 +955,7 @@
     },
     {
       "tool_name": "get_configured_addons",
-      "description": "Returns the addons currently configured on a control, including their properties.",
+      "description": "Retrieve the addons currently configured on a control, including their configuration properties.",
       "parameters": [
         {
           "name": "controlId",
@@ -968,7 +968,7 @@
     },
     {
       "tool_name": "configure_control_addon",
-      "description": "Adds, updates, or deletes a control addon using the designer addon pipeline. Use get_supported_addons first to find valid addon names for the control type. Known addons include Tooltip, Validation, Menu, AData, AdataTrigger, AdataFillList/AdataTableViewer (use configure_fill_list), and AdataListActions.",
+      "description": "Configure a control addon by adding, updating, or deleting addon configuration. Requires a supported addon name obtained from get_supported_addons.",
       "parameters": [
         {
           "name": "controlId",
@@ -1002,7 +1002,7 @@
     },
     {
       "tool_name": "get_supported_triggers",
-      "description": "Returns the supported triggers for a control.",
+      "description": "Retrieve the client and server triggers supported by a control.",
       "parameters": [
         {
           "name": "controlId",
@@ -1022,7 +1022,7 @@
     },
     {
       "tool_name": "get_configured_triggers",
-      "description": "Returns the configured triggers for a control.",
+      "description": "Retrieve the client and server triggers currently configured on a control.",
       "parameters": [
         {
           "name": "controlId",
@@ -1042,7 +1042,7 @@
     },
     {
       "tool_name": "configure_trigger",
-      "description": "Adds, updates, or deletes a trigger on a control. For add: workflowId and triggerName are required. For update/delete: provide triggerId, or workflowId with triggerName.",
+      "description": "Configure a client or server trigger on a control by adding, updating, or deleting trigger definitions. Associates workflow execution with control events such as Clicked and other supported trigger events.",
       "parameters": [
         {
           "name": "controlId",
@@ -1132,7 +1132,7 @@
     },
     {
       "tool_name": "get_control_property",
-      "description": "Retrieves a property value on a control. Supports section-scoped properties if section is provided.",
+      "description": "Retrieve the value of a control property. Supports section-specific properties, control states, and responsive breakpoints.",
       "parameters": [
         {
           "name": "controlId",
@@ -1173,7 +1173,7 @@
     },
     {
       "tool_name": "set_control_property",
-      "description": "Sets a property value on a control. Supports section-scoped properties if section is provided.",
+      "description": "Set the value of a control property. Supports section-specific properties, control states, responsive breakpoints, and JSON property values.",
       "parameters": [
         {
           "name": "controlId",

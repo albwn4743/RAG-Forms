@@ -4,13 +4,16 @@
   "tools": [
     {
       "tool_name": "list_control_types",
-      "description": "Lists all available control type names in the palette. Use to discover valid controlType values for get_control_schema.",
+      "description": "Retrieve and list all available control types in the control palette. Use this tool to discover valid controlType values before calling get_control_schema to retrieve a control schema.",
+      "dependencies":["get_control_schema"],
       "parameters": []
     },
     {
       "tool_name": "list_palette_templates",
-      "description": "Lists available visual style templates for a given control type. Use to find valid templateId values to pass to configure_* tools.",
-      "dependencies":["list_control_types"],
+      "description": "Retrieve and list all available visual style templates for a specific control type. Use this tool to discover valid templateId values for a control before applying them with configure_* tools.",
+      "dependencies": [
+        "list_control_types"
+      ],
       "parameters": [
         {
           "name": "controlType",

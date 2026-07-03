@@ -3,12 +3,12 @@
   "tools": [
     {
       "tool_name": "list_routes",
-      "description": "List all project-level routing configurations. The collection is returned in data.routes.",
+      "description": "Retrieve all project-level route configurations. Returns the configured routes, route paths, target forms, and routing settings in data.routes.",
       "parameters": []
     },
     {
       "tool_name": "create_route",
-      "description": "Create a project-level route mapping a path to a form. Returns updated collection in data.routes.",
+      "description": "Create a project-level route that maps a URL route path to a form. Configures route paths, target forms, default routes, not-found routes, sub-path routing, and anonymous access.",
       "parameters": [
         {
           "name": "routePath",
@@ -56,7 +56,7 @@
     },
     {
       "tool_name": "update_route",
-      "description": "Update an existing project-level route, identified by its current routePath. Replaces the whole route: supply every field you want to keep, because omitted boolean flags reset to false and omitted arguments are cleared. Returns updated collection in data.routes.",
+      "description": "Update an existing project-level route identified by its route path. Modifies route mappings, target forms, default and not-found routes, sub-path routing, anonymous access, and route arguments. Replaces the complete route configuration.",
       "parameters": [
         {
           "name": "routePath",
@@ -111,7 +111,7 @@
     },
     {
       "tool_name": "delete_route",
-      "description": "Delete a project-level route by its routePath. The default route cannot be deleted. Returns updated collection in data.routes.",
+      "description": "Delete a project-level route by its route path. The default route cannot be deleted. Removes the route configuration from the project.",
       "parameters": []
     }
   ]

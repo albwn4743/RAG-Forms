@@ -3,7 +3,7 @@
   "tools": [
     {
       "tool_name": "list_workflows",
-      "description": "Lists workflows associated with a form. Use type='client' to return only client workflows, type='server' to return only server workflows, or omit/type='both' to return both. If formId is not provided, the active form is used.",
+      "description": "Retrieve the workflows defined for a form. Returns client workflows, server workflows, or both. Uses the active form when formId is not provided.",
       "parameters": [
         {
           "name": "formId",
@@ -16,10 +16,10 @@
     },
     {
       "tool_name": "delete_workflow_activity",
-      "description": "Deletes an activity from a workflow by workflow ID and activity ID. If formId is not provided, the workflow is resolved from the active form or by workflow module node.",
+      "description": "Delete an activity from a workflow using the workflow ID and activity ID. Retrieve the activity ID with list_activities_by_workflow_id before deleting. Uses the active form to resolve the workflow when formId is not provided.",
       "dependencies": [
-    "list_activities_by_workflow_id"
-  ],
+        "list_activities_by_workflow_id"
+      ],
       "parameters": [
         {
           "name": "workflowId",

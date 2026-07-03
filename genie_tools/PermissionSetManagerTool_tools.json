@@ -1,18 +1,18 @@
 [
   {
     "tool_name": "list_permission_sets",
-    "description": "Retrieve all permission sets configured in the project. Returns each permission set with its id, name, assigned roles, and form permissions. Use the returned permission set id when applying a permission set to forms or controls."
+    "description": "Retrieve all permission sets configured in the project. Returns permission set IDs, names, assigned roles, form permissions, control permissions, and navigation forms. Use the permission set ID when applying permission sets to forms or controls."
   },
   {
     "tool_name": "create_permission_set",
-    "description": "Create a new permission set for role-based access control. Creates a unique permission set with a name, optional roles, and form permissions. Supports configuring form access levels such as FullAccess, View, Edit, and NoAccess, along with optional control permissions and navigation forms."
+    "description": "Create a new permission set for role-based access control. Configures the permission set name, assigned roles, form permissions, control permissions, navigation forms, and form access levels including FullAccess, View, Edit, and NoAccess."
   },
   {
     "tool_name": "update_permission_set",
-    "description": "Update an existing permission set by id or name. Replaces the entire permission set configuration, including the permission set name, assigned roles, form permissions, control permissions, and navigation forms."
+    "description": "Update an existing permission set by its ID or name. Modifies the permission set name, assigned roles, form permissions, control permissions, navigation forms, and form access levels. Replaces the complete permission set configuration."
   },
   {
     "tool_name": "delete_permission_set",
-    "description": "Delete an existing permission set by id or name. Removes the specified permission set from the project and returns the operation result."
+    "description": "Delete an existing permission set by its ID or name. Removes the permission set from the project."
   }
 ]

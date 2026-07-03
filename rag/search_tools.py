@@ -3,7 +3,7 @@ from rag.embedding import embed_text
 from rag.weaviate_client import client
 
 
-def search_tools(query: str, limit: int = 8) -> set[str]:
+def search_tools(query: str, limit: int = 25) -> set[str]:
     collection = client.collections.get("ToolLibrary")
 
     query_vector = embed_text(query)

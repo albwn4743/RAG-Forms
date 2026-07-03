@@ -3,11 +3,11 @@
   "tools": [
     {
       "tool_name": "get_datalist_data",
-      "description": "Use this to read row data from a datalist. Call get_datalist_details first when you need column names or data types. Returns rows keyed by datacolumn name, including the system Id used for updates and deletes.",
+      "description": "Retrieve row data from a datalist. Returns rows keyed by datacolumn name, including the system Id required for row updates and deletes. Use get_datalists to retrieve the datalist and get_datalist_details to obtain datacolumn names and data types before reading data.",
       "dependencies": [
-    "get_datalists",
-    "get_datalist_details"
-  ],
+        "get_datalists",
+        "get_datalist_details"
+      ],
       "parameters": [
         {
           "name": "dataListId",
@@ -41,11 +41,11 @@
     },
     {
       "tool_name": "add_datalist_data",
-      "description": "Use this to add one row of data to a datalist. Call get_datalist_details first to know the datacolumn names and data types. For File datacolumns, pass an object with fileName, contentType, size, and contentBase64.",
+      "description": "Add a new row to a datalist. Use get_datalists to retrieve the datalist and get_datalist_details to obtain datacolumn names and data types before inserting data. File datacolumns require fileName, contentType, size, and contentBase64.",
       "dependencies": [
-    "get_datalists",
-    "get_datalist_details"
-  ],
+        "get_datalists",
+        "get_datalist_details"
+      ],
       "parameters": [
         {
           "name": "dataListId",
@@ -58,12 +58,12 @@
     },
     {
       "tool_name": "update_datalist_data",
-      "description": "Use this to update row data in a datalist. First call get_datalist_rows to find the row Id, and get_datalist_details if you need datacolumn names. Send only the values to change; the system Id is supplied separately as rowId. For File datacolumns, pass an object with fileName, contentType, size, and contentBase64, or an existing file value string to preserve it.",
+      "description": "Update an existing row in a datalist. Requires the system row Id obtained from get_datalist_data. Use get_datalist_details to retrieve datacolumn names and data types before updating values. Send only the fields to modify. File datacolumns accept fileName, contentType, size, and contentBase64, or an existing file value string to preserve the current file.",
       "dependencies": [
-    "get_datalists",
-    "get_datalist_details",
-    "get_datalist_data"
-  ],
+        "get_datalists",
+        "get_datalist_details",
+        "get_datalist_data"
+      ],
       "parameters": [
         {
           "name": "dataListId",
@@ -77,17 +77,17 @@
           "type": "int",
           "required": true,
           "default": null,
-          "description": "The system Id of the row to update. Get this from get_datalist_rows."
+          "description": "The system Id of the row to update. Get this from get_datalist_data."
         }
       ]
     },
     {
       "tool_name": "delete_datalist_data",
-      "description": "Use this to delete one row of data from a datalist. First call get_datalist_rows to find the row Id.",
+      "description": "Delete a row from a datalist using its system row Id. Retrieve the row Id with get_datalist_data before deleting the row.",
       "dependencies": [
-    "get_datalists",
-    "get_datalist_data"
-  ],
+        "get_datalists",
+        "get_datalist_data"
+      ],
       "parameters": [
         {
           "name": "dataListId",
